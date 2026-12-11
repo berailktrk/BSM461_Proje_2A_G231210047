@@ -1,0 +1,14 @@
+════ delta: 1) tam yazma (sürüm 1) ════
+✓ yazma tamamlandı: delta sürüm 1
+tam yazma 47 s sürdü → ikinci yazma 23. saniyede SIGINT ile kesilecek
+════ delta: 2) ikinci yazma (sürüm 2) — yarıda kesiliyor ════
+çıkış kodu: 124 (124 = timeout kesti)
+════ parquet: 1) tam yazma (sürüm 1) ════
+✓ yazma tamamlandı: parquet sürüm 1
+tam yazma 45 s sürdü → ikinci yazma 22. saniyede SIGINT ile kesilecek
+════ parquet: 2) ikinci yazma (sürüm 2) — yarıda kesiliyor ════
+çıkış kodu: 124 (124 = timeout kesti)
+════ 3) kesmeden sonra durum ════
+[kesme_sonrasi] delta    okunabildi · 17,953,404 satır · içindeki yazma sürümleri [1] · diskte 48 .parquet dosyası
+           delta geçmişi: v0 WRITE
+[kesme_sonrasi] parquet  okunabildi · 17,953,404 satır · içindeki yazma sürümleri [1] · diskte 48 .parquet dosyası

@@ -1,0 +1,9 @@
+%4|1796562357.322|GETPID|rdkafka#producer-1| [thrd:main]: Failed to acquire idempotence PID from broker kafka:29092/1: Broker: Coordinator load in progress: retrying
+%3|1796562417.326|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.21.0.3:29092 failed: Connection refused (after 0ms in state CONNECT)
+%3|1796562417.500|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.21.0.3:29092 failed: Connection refused (after 0ms in state CONNECT, 1 identical error(s) suppressed)
+%3|1796562426.501|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': Name or service not known (after 7941ms in state CONNECT)
+%3|1796562449.447|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.21.0.3:29092 failed: Connection refused (after 4001ms in state CONNECT)
+%3|1796562459.447|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.21.0.3:29092 failed: Connection refused (after 0ms in state CONNECT, 1 identical error(s) suppressed)
+→ Kafka 'web-loglari' · acks=all · idempotent=açık
+→ Kafka 'web-loglari' konusuna saniyede ~2000 olay · geç oranı 0.01 (en fazla 2 dk) · Ctrl+C ile dur
+BufferError: Local: Queue full

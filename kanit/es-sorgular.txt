@@ -1,0 +1,17 @@
+log-olaylar belge sayısı: 9000000  ·  tekrar 200 (+5 ısınma)
+
+## arama_bot_urun
+sorgu: {"size": 3, "track_total_hits": true, "_source": ["olay_zamani", "yol", "ajan", "durum"], "query": {"bool": {"must": [{"match": {"ajan": "googlebot"}}], "filter": [{"term": {"yol.parca": "/urun"}}]}}}
+arama_bot_urun: p50 17.6 ms · p99 22.0 ms · max 22.1 ms · ES took p99 20 ms
+sonuç: {"hits": 1498153, "aggs": null, "ornek": [{"olay_zamani": "2026-12-08T11:52:30.391Z", "yol": "/urun/229", "durum": 200, "ajan": "Googlebot/2.1"}, {"olay_zamani": "2026-12-08T11:52:30.409Z", "yol": "/urun/392", "durum": 200, "ajan": "Googlebot/2.1"}, {"olay_zamani": "2026-12-08T11:52:30.411Z", "yol": "/urun/145", "durum": 200, "ajan": "Googlebot/2.1"}]}
+
+## toplama_5xx_yol
+sorgu: {"size": 0, "query": {"range": {"durum": {"gte": 500}}}, "aggs": {"yol": {"terms": {"field": "yol_sablon", "size": 5}, "aggs": {"ort_ms": {"avg": {"field": "sure_ms"}}}}}}
+toplama_5xx_yol: p50 1.8 ms · p99 6.7 ms · max 7.4 ms · ES took p99 3 ms
+sonuç: {"hits": 10000, "aggs": {"yol": {"doc_count_error_upper_bound": 0, "sum_other_doc_count": 974252, "buckets": [{"key": "/urun/{id}", "doc_count": 914783, "ort_ms": {"value": 162.2448728963062}}, {"key": "/kampanya", "doc_count": 122489, "ort_ms": {"value": 127.14999142457653}}, {"key": "/", "doc_count": 122432, "ort_ms": {"value": 127.07501391066526}}, {"key": "/sepet", "doc_count": 122275, "ort_ms": {"value": 126.75038121168129}}, {"key": "/urunler", "doc_count": 122138, "ort_ms": {"value": 445.1214315685836}}]}}, "ornek": []}
+
+## pano_dakikalik
+sorgu: {"size": 0, "query": {"range": {"olay_zamani": {"gte": "now-30m"}}}, "aggs": {"dk": {"date_histogram": {"field": "olay_zamani", "fixed_interval": "1m"}}}}
+pano_dakikalik: p50 39.0 ms · p99 76.8 ms · max 89.4 ms · ES took p99 66 ms
+sonuç: {"hits": 10000, "aggs": {"dk": {"buckets": [{"key_as_string": "2026-12-08T11:57:00.000Z", "key": 1796731020000, "doc_count": 233919}, {"key_as_string": "2026-12-08T11:58:00.000Z", "key": 1796731080000, "doc_count": 246096}, {"key_as_string": "2026-12-08T11:59:00.000Z", "key": 1796731140000, "doc_count": 251761}, {"key_as_string": "2026-12-08T12:00:00.000Z", "key": 1796731200000, "doc_count": 246083}, {"key_as_string": "2026-12-08T12:01:00.000Z", "key": 1796731260000, "doc_count": 246119}, {"key_as_string": "2026-12-08T12:02:00.000Z", "key": 1796731320000, "doc_count": 251997}, {"key_as_string": "2026-12-08T12:03:00.000Z", "key": 1796731380000, "doc_count": 255932}, {"key_as_string": "2026-12-08T12:04:00.000Z", "key": 1796731440000, "doc_count": 253969}, {"key_as_string": "2026-12-08T12:05:00.000Z", "key": 1796731500000, "doc_count": 246068}, {"key_as_string": "2026-12-08T12:06:00.000Z", "key": 1796731560000, "doc_count": 252374}, {"key_as_string": "2026-12-08T12:07:00.000Z", "key": 1796731620000, "doc_count": 239633}, {"key_as_string": "2026-12-08T12:08:00.000Z", "key": 1796731680000, "doc_count": 251844}, {"key_as_string": "2026-12-08T12:09:00.000Z", "key": 1796731740000, "doc_count": 252131}, {"key_as_string": "2026-12-08T12:10:00.000Z", "key": 1796731800000, "doc_count": 246033}, {"key_as_string": "2026-12-08T12:11:00.000Z", "key": 1796731860000, "doc_count": 254762}, {"key_as_string": "2026-12-08T12:12:00.000Z", "key": 1796731920000, "doc_count": 249230}, {"key_as_string"
+

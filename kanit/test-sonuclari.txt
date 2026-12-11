@@ -1,0 +1,7 @@
+testler/test_veri_kalitesi.py
+✅ T1 satır hesabı: 3000000 = 1691 karantina + 6075 tekrar + 2992234 temiz
+✅ T2 tekrar farkı: üretici 6076 = geçerli kayıtlardaki 6075 + karantinadaki 1
+✅ T3 temiz tablo: 2992234 satır, kritik boş 0, birebir tekrar 0
+✅ T4 KVKK: ham IP yok: 3 tabloda 'ip' sütunu yok, metin sütunlarında IPv4 deseni 0
+✅ T5 takma ad: 2000 farklı IP ↔ 2000 farklı takma ad (çakışma yok)
+✅ T6 Parquet = Delta: 2992234 = 2992234

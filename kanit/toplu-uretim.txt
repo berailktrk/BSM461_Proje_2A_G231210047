@@ -1,0 +1,18 @@
+uretim_tarihi_utc=2026-12-06T01:08:48Z
+  s3://ham/boyut/log/ip_bilgisi.csv  (2000 satır · boyut tablosu)
+  s3://ham/log/tarih=2026-11-22/parca-a5a798c2.jsonl  (214.285 olay)
+  s3://ham/log/tarih=2026-11-23/parca-d8062122.jsonl  (214.285 olay)
+  s3://ham/log/tarih=2026-11-24/parca-80e64c58.jsonl  (214.285 olay)
+  s3://ham/log/tarih=2026-11-25/parca-25b8b554.jsonl  (214.285 olay)
+  s3://ham/log/tarih=2026-11-26/parca-9e52a568.jsonl  (214.285 olay)
+  s3://ham/log/tarih=2026-11-27/parca-06c70d4d.jsonl  (214.285 olay)
+  s3://ham/log/tarih=2026-11-28/parca-a65b98cf.jsonl  (214.285 olay)
+  s3://ham/log/tarih=2026-11-29/parca-7136355c.jsonl  (214.285 olay)
+  s3://ham/log/tarih=2026-11-30/parca-9258fd2d.jsonl  (214.285 olay)
+  s3://ham/log/tarih=2026-12-01/parca-97a5926b.jsonl  (214.285 olay)
+  s3://ham/log/tarih=2026-12-02/parca-410ca9c6.jsonl  (214.285 olay)
+  s3://ham/log/tarih=2026-12-03/parca-3080eef8.jsonl  (214.285 olay)
+  s3://ham/log/tarih=2026-12-04/parca-2d174096.jsonl  (214.285 olay)
+  s3://ham/log/tarih=2026-12-05/parca-1bad43cb.jsonl  (214.295 olay)
+✓ toplam 3.000.000 satır S3'e yazıldı (içinde 6.076 tekrar) · grup G231210047
+sure_s=66

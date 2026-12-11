@@ -1,0 +1,292 @@
+zaman_utc,olcum,degisken,tekrar,deger,birim,veri,makine,not
+2026-12-06T01:10:56Z,kirli_veri,ham_satir,1,3000000,satır,"3000000 ham olay, 14 gün",docker 24 cpu / 15.5 GB,
+2026-12-06T01:10:56Z,kirli_veri,karantina_kritik_eksik,1,1691,satır,"3000000 ham olay, 14 gün",docker 24 cpu / 15.5 GB,
+2026-12-06T01:10:56Z,kirli_veri,tekrar_atilan,1,6075,satır,"3000000 ham olay, 14 gün",docker 24 cpu / 15.5 GB,
+2026-12-06T01:10:56Z,kirli_veri,temiz_satir,1,2992234,satır,"3000000 ham olay, 14 gün",docker 24 cpu / 15.5 GB,
+2026-12-06T01:10:56Z,kirli_veri,bos_ip,1,810,satır,"3000000 ham olay, 14 gün",docker 24 cpu / 15.5 GB,
+2026-12-06T01:10:56Z,kirli_veri,bos_yontem,1,796,satır,"3000000 ham olay, 14 gün",docker 24 cpu / 15.5 GB,
+2026-12-06T01:10:56Z,kirli_veri,bos_bayt,1,884,satır,"3000000 ham olay, 14 gün",docker 24 cpu / 15.5 GB,
+2026-12-06T01:10:56Z,kirli_veri,bos_sure_ms,1,856,satır,"3000000 ham olay, 14 gün",docker 24 cpu / 15.5 GB,
+2026-12-06T01:10:56Z,kirli_veri,bos_ajan,1,881,satır,"3000000 ham olay, 14 gün",docker 24 cpu / 15.5 GB,
+2026-12-06T01:10:56Z,etl_sure,parquet_yazma,1,17.176,s,"3000000 ham olay, 14 gün",docker 24 cpu / 15.5 GB,
+2026-12-06T01:10:56Z,etl_sure,delta_yazma,1,8.5279,s,"3000000 ham olay, 14 gün",docker 24 cpu / 15.5 GB,
+2026-12-06T01:11:24Z,toplu_sorgu_sure,t1_saatlik_trafik,1,0.8955,s,"Delta, 14 gün",docker 24 cpu / 15.5 GB,ilk çalıştırma (ısınma dahil); tekrarlı ölçüm is/perf_log.py'de
+2026-12-06T01:11:25Z,toplu_sorgu_sure,t2_hata_yollari,1,0.8101,s,"Delta, 14 gün",docker 24 cpu / 15.5 GB,ilk çalıştırma (ısınma dahil); tekrarlı ölçüm is/perf_log.py'de
+2026-12-06T01:11:27Z,toplu_sorgu_sure,t2_gun_saat_hata,1,1.7927,s,"Delta, 14 gün",docker 24 cpu / 15.5 GB,ilk çalıştırma (ısınma dahil); tekrarlı ölçüm is/perf_log.py'de
+2026-12-06T01:12:20Z,toplu_sorgu_sure,t1_saatlik_trafik,1,0.8979,s,"Delta, 14 gün",docker 24 cpu / 15.5 GB,ilk çalıştırma (ısınma dahil); tekrarlı ölçüm is/perf_log.py'de
+2026-12-06T01:12:21Z,toplu_sorgu_sure,t2_hata_yollari,1,0.7737,s,"Delta, 14 gün",docker 24 cpu / 15.5 GB,ilk çalıştırma (ısınma dahil); tekrarlı ölçüm is/perf_log.py'de
+2026-12-06T01:12:22Z,toplu_sorgu_sure,t2_gun_saat_hata,1,1.7209,s,"Delta, 14 gün",docker 24 cpu / 15.5 GB,ilk çalıştırma (ısınma dahil); tekrarlı ölçüm is/perf_log.py'de
+2026-12-06T01:14:39Z,esik_analizi,esik_0.1,1,1008,yanlış alarm penceresi,"40320 pencere (5 dk/30 s), 14 gün",docker 24 cpu / 15.5 GB,aşan=1331 yakalanan_gün=13
+2026-12-06T01:14:39Z,esik_analizi,esik_0.12,1,299,yanlış alarm penceresi,"40320 pencere (5 dk/30 s), 14 gün",docker 24 cpu / 15.5 GB,aşan=615 yakalanan_gün=12
+2026-12-06T01:14:39Z,esik_analizi,esik_0.15,1,97,yanlış alarm penceresi,"40320 pencere (5 dk/30 s), 14 gün",docker 24 cpu / 15.5 GB,aşan=400 yakalanan_gün=11
+2026-12-06T01:14:39Z,esik_analizi,esik_0.18,1,76,yanlış alarm penceresi,"40320 pencere (5 dk/30 s), 14 gün",docker 24 cpu / 15.5 GB,aşan=371 yakalanan_gün=11
+2026-12-06T01:14:39Z,esik_analizi,esik_0.2,1,75,yanlış alarm penceresi,"40320 pencere (5 dk/30 s), 14 gün",docker 24 cpu / 15.5 GB,aşan=365 yakalanan_gün=11
+2026-12-06T01:14:39Z,esik_analizi,esik_0.25,1,71,yanlış alarm penceresi,"40320 pencere (5 dk/30 s), 14 gün",docker 24 cpu / 15.5 GB,aşan=345 yakalanan_gün=11
+2026-12-06T01:14:39Z,esik_analizi,esik_0.3,1,68,yanlış alarm penceresi,"40320 pencere (5 dk/30 s), 14 gün",docker 24 cpu / 15.5 GB,aşan=324 yakalanan_gün=11
+2026-12-06T01:14:39Z,esik_analizi,esik_0.4,1,59,yanlış alarm penceresi,"40320 pencere (5 dk/30 s), 14 gün",docker 24 cpu / 15.5 GB,aşan=288 yakalanan_gün=11
+2026-12-06T01:14:53Z,esik_analizi,esik_0.1,1,933,yanlış alarm penceresi,"40320 pencere (5 dk/30 s), 14 gün",docker 24 cpu / 15.5 GB,aşan=1331 yakalanan_gün=14
+2026-12-06T01:14:53Z,esik_analizi,esik_0.12,1,220,yanlış alarm penceresi,"40320 pencere (5 dk/30 s), 14 gün",docker 24 cpu / 15.5 GB,aşan=615 yakalanan_gün=14
+2026-12-06T01:14:53Z,esik_analizi,esik_0.15,1,17,yanlış alarm penceresi,"40320 pencere (5 dk/30 s), 14 gün",docker 24 cpu / 15.5 GB,aşan=400 yakalanan_gün=14
+2026-12-06T01:14:53Z,esik_analizi,esik_0.18,1,0,yanlış alarm penceresi,"40320 pencere (5 dk/30 s), 14 gün",docker 24 cpu / 15.5 GB,aşan=371 yakalanan_gün=14
+2026-12-06T01:14:53Z,esik_analizi,esik_0.2,1,0,yanlış alarm penceresi,"40320 pencere (5 dk/30 s), 14 gün",docker 24 cpu / 15.5 GB,aşan=365 yakalanan_gün=14
+2026-12-06T01:14:53Z,esik_analizi,esik_0.25,1,0,yanlış alarm penceresi,"40320 pencere (5 dk/30 s), 14 gün",docker 24 cpu / 15.5 GB,aşan=345 yakalanan_gün=14
+2026-12-06T01:14:54Z,esik_analizi,esik_0.3,1,0,yanlış alarm penceresi,"40320 pencere (5 dk/30 s), 14 gün",docker 24 cpu / 15.5 GB,aşan=324 yakalanan_gün=14
+2026-12-06T01:14:54Z,esik_analizi,esik_0.4,1,0,yanlış alarm penceresi,"40320 pencere (5 dk/30 s), 14 gün",docker 24 cpu / 15.5 GB,aşan=288 yakalanan_gün=14
+2026-12-06T01:17:18Z,bicim_boyut,json_ham,1,538.1004,MB,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,
+2026-12-06T01:17:18Z,dosya_duzeni,json_ham_dosya_sayisi,1,14,dosya,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,
+2026-12-06T01:17:18Z,dosya_duzeni,json_ham_ort_dosya,1,38.4357,MB,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,
+2026-12-06T01:17:18Z,bicim_boyut,parquet_snappy_tarih_bolumlu,1,50.2222,MB,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,
+2026-12-06T01:17:18Z,dosya_duzeni,parquet_snappy_tarih_bolumlu_dosya_sayisi,1,14,dosya,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,
+2026-12-06T01:17:18Z,dosya_duzeni,parquet_snappy_tarih_bolumlu_ort_dosya,1,3.5873,MB,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,
+2026-12-06T01:17:23Z,bicim_sorgu_sure,json,1,1.1247,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,5xx'leri yola göre say; 1 ısınma hariç
+2026-12-06T01:17:23Z,bicim_sorgu_sure,json,2,1.1198,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,5xx'leri yola göre say; 1 ısınma hariç
+2026-12-06T01:17:23Z,bicim_sorgu_sure,json,3,1.0112,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,5xx'leri yola göre say; 1 ısınma hariç
+2026-12-06T01:17:25Z,bicim_sorgu_sure,parquet_snappy,1,0.4807,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,5xx'leri yola göre say; 1 ısınma hariç
+2026-12-06T01:17:25Z,bicim_sorgu_sure,parquet_snappy,2,0.199,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,5xx'leri yola göre say; 1 ısınma hariç
+2026-12-06T01:17:25Z,bicim_sorgu_sure,parquet_snappy,3,0.2175,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,5xx'leri yola göre say; 1 ısınma hariç
+2026-12-06T01:17:47Z,kodek_yazma_sure,snappy,1,4.8174,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,1 ısınma hariç
+2026-12-06T01:17:47Z,kodek_yazma_sure,snappy,2,4.3594,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,1 ısınma hariç
+2026-12-06T01:17:47Z,kodek_yazma_sure,snappy,3,4.7014,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,1 ısınma hariç
+2026-12-06T01:17:47Z,kodek_boyut,snappy,1,50.2229,MB,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,
+2026-12-06T01:17:47Z,kodek_okuma_sure,snappy,1,0.1646,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,aynı sorgu; 1 ısınma hariç
+2026-12-06T01:17:47Z,kodek_okuma_sure,snappy,2,0.1756,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,aynı sorgu; 1 ısınma hariç
+2026-12-06T01:17:47Z,kodek_okuma_sure,snappy,3,0.1905,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,aynı sorgu; 1 ısınma hariç
+2026-12-06T01:18:05Z,kodek_yazma_sure,zstd,1,4.402,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,1 ısınma hariç
+2026-12-06T01:18:05Z,kodek_yazma_sure,zstd,2,4.5207,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,1 ısınma hariç
+2026-12-06T01:18:05Z,kodek_yazma_sure,zstd,3,4.4786,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,1 ısınma hariç
+2026-12-06T01:18:06Z,kodek_boyut,zstd,1,42.1259,MB,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,
+2026-12-06T01:18:06Z,kodek_okuma_sure,zstd,1,0.1599,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,aynı sorgu; 1 ısınma hariç
+2026-12-06T01:18:06Z,kodek_okuma_sure,zstd,2,0.1461,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,aynı sorgu; 1 ısınma hariç
+2026-12-06T01:18:06Z,kodek_okuma_sure,zstd,3,0.2375,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,aynı sorgu; 1 ısınma hariç
+2026-12-06T01:18:27Z,kodek_yazma_sure,gzip,1,4.9219,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,1 ısınma hariç
+2026-12-06T01:18:27Z,kodek_yazma_sure,gzip,2,5.2306,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,1 ısınma hariç
+2026-12-06T01:18:27Z,kodek_yazma_sure,gzip,3,5.2223,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,1 ısınma hariç
+2026-12-06T01:18:27Z,kodek_boyut,gzip,1,42.2572,MB,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,
+2026-12-06T01:18:27Z,kodek_okuma_sure,gzip,1,0.1476,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,aynı sorgu; 1 ısınma hariç
+2026-12-06T01:18:27Z,kodek_okuma_sure,gzip,2,0.1416,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,aynı sorgu; 1 ısınma hariç
+2026-12-06T01:18:27Z,kodek_okuma_sure,gzip,3,0.157,s,3000000 ham satır JSON / 2992234 temiz satır Parquet,docker 24 cpu / 15.5 GB,aynı sorgu; 1 ısınma hariç
+2026-12-06T01:18:51Z,bolum_denge,ip_takma,1,3.373,en_dolu/ortalama,2992234 temiz satır,docker 24 cpu / 15.5 GB,"8 bölüm; kovalar=[1261596, 385657, 384824, 307068, 240259, 161865, 144901, 106064]"
+2026-12-06T01:18:51Z,bolum_aday_en_buyuk_pay,ip_takma,1,0.2448,oran,2992234 temiz satır,docker 24 cpu / 15.5 GB,farklı değer=2001
+2026-12-06T01:18:51Z,bolum_denge,yol_sablon,1,3.8934,en_dolu/ortalama,2992234 temiz satır,docker 24 cpu / 15.5 GB,"8 bölüm; kovalar=[1456262, 615543, 461383, 153521, 152866, 152659, 0, 0]"
+2026-12-06T01:18:51Z,bolum_aday_en_buyuk_pay,yol_sablon,1,0.3843,oran,2992234 temiz satır,docker 24 cpu / 15.5 GB,farklı değer=13
+2026-12-06T01:18:52Z,bolum_denge,yol,1,1.6642,en_dolu/ortalama,2992234 temiz satır,docker 24 cpu / 15.5 GB,"8 bölüm; kovalar=[622478, 604093, 466544, 327635, 310262, 309864, 176217, 175141]"
+2026-12-06T01:18:52Z,bolum_aday_en_buyuk_pay,yol,1,0.0515,oran,2992234 temiz satır,docker 24 cpu / 15.5 GB,farklı değer=1011
+2026-12-06T01:18:53Z,bolum_denge,tarih,1,2.2857,en_dolu/ortalama,2992234 temiz satır,docker 24 cpu / 15.5 GB,"8 bölüm; kovalar=[854926, 641190, 427526, 427451, 427414, 213727, 0, 0]"
+2026-12-06T01:18:53Z,bolum_aday_en_buyuk_pay,tarih,1,0.0714,oran,2992234 temiz satır,docker 24 cpu / 15.5 GB,farklı değer=14
+2026-12-06T01:18:54Z,bolum_denge,saat_tr,1,1.7134,en_dolu/ortalama,2992234 temiz satır,docker 24 cpu / 15.5 GB,"8 bölüm; kovalar=[640846, 624860, 606144, 422492, 294017, 221315, 182560, 0]"
+2026-12-06T01:18:54Z,bolum_aday_en_buyuk_pay,saat_tr,1,0.0799,oran,2992234 temiz satır,docker 24 cpu / 15.5 GB,farklı değer=24
+2026-12-06T01:18:54Z,bolum_ilk10_ip_payi,ip_takma,1,0.5852,oran,2992234 temiz satır,docker 24 cpu / 15.5 GB,
+2026-12-06T01:18:54Z,bolum_denge,ip_takma_tuzsuz,1,3.373,en_dolu/ortalama,2992234 temiz satır,docker 24 cpu / 15.5 GB,"8 bölüm; kovalar=[1261596, 385657, 384824, 307068, 240259, 161865, 144901, 106064]"
+2026-12-06T01:18:54Z,bolum_denge,ip_takma_tuzlu_K8,1,1.4265,en_dolu/ortalama,2992234 temiz satır,docker 24 cpu / 15.5 GB,"8 bölüm; kovalar=[533561, 437181, 425704, 375052, 357410, 356688, 296641, 209997]"
+2026-12-06T01:18:56Z,tuzlama_sure,tuzsuz,1,0.1962,s,2992234 temiz satır,docker 24 cpu / 15.5 GB,groupBy ip; AQE kapalı; 8 shuffle bölümü; 1 ısınma hariç
+2026-12-06T01:18:56Z,tuzlama_sure,tuzsuz,2,0.1221,s,2992234 temiz satır,docker 24 cpu / 15.5 GB,groupBy ip; AQE kapalı; 8 shuffle bölümü; 1 ısınma hariç
+2026-12-06T01:18:56Z,tuzlama_sure,tuzsuz,3,0.1219,s,2992234 temiz satır,docker 24 cpu / 15.5 GB,groupBy ip; AQE kapalı; 8 shuffle bölümü; 1 ısınma hariç
+2026-12-06T01:18:57Z,tuzlama_sure,tuzlu_K8,1,0.2852,s,2992234 temiz satır,docker 24 cpu / 15.5 GB,groupBy ip; AQE kapalı; 8 shuffle bölümü; 1 ısınma hariç
+2026-12-06T01:18:57Z,tuzlama_sure,tuzlu_K8,2,0.2428,s,2992234 temiz satır,docker 24 cpu / 15.5 GB,groupBy ip; AQE kapalı; 8 shuffle bölümü; 1 ısınma hariç
+2026-12-06T01:18:57Z,tuzlama_sure,tuzlu_K8,3,0.2389,s,2992234 temiz satır,docker 24 cpu / 15.5 GB,groupBy ip; AQE kapalı; 8 shuffle bölümü; 1 ısınma hariç
+2026-12-06T01:19:19Z,perf_join,broadcast,1,0.6691,s,"2992234 temiz satır (Delta, snappy)",docker 24 cpu / 15.5 GB,AQE açık; 1 ısınma hariç
+2026-12-06T01:19:19Z,perf_join,broadcast,2,0.6967,s,"2992234 temiz satır (Delta, snappy)",docker 24 cpu / 15.5 GB,AQE açık; 1 ısınma hariç
+2026-12-06T01:19:19Z,perf_join,broadcast,3,0.646,s,"2992234 temiz satır (Delta, snappy)",docker 24 cpu / 15.5 GB,AQE açık; 1 ısınma hariç
+2026-12-06T01:19:26Z,perf_join,sort_merge,1,1.4101,s,"2992234 temiz satır (Delta, snappy)",docker 24 cpu / 15.5 GB,AQE açık; autoBroadcastJoinThreshold=-1; 1 ısınma hariç
+2026-12-06T01:19:26Z,perf_join,sort_merge,2,1.1983,s,"2992234 temiz satır (Delta, snappy)",docker 24 cpu / 15.5 GB,AQE açık; autoBroadcastJoinThreshold=-1; 1 ısınma hariç
+2026-12-06T01:19:26Z,perf_join,sort_merge,3,1.1221,s,"2992234 temiz satır (Delta, snappy)",docker 24 cpu / 15.5 GB,AQE açık; autoBroadcastJoinThreshold=-1; 1 ısınma hariç
+2026-12-06T01:19:31Z,perf_shuffle,200_bolum_aqe_kapali,1,0.9694,s,"2992234 temiz satır (Delta, snappy)",docker 24 cpu / 15.5 GB,T2 gün×saat hata oranı; 1 ısınma hariç
+2026-12-06T01:19:31Z,perf_shuffle,200_bolum_aqe_kapali,2,0.9184,s,"2992234 temiz satır (Delta, snappy)",docker 24 cpu / 15.5 GB,T2 gün×saat hata oranı; 1 ısınma hariç
+2026-12-06T01:19:31Z,perf_shuffle,200_bolum_aqe_kapali,3,0.8731,s,"2992234 temiz satır (Delta, snappy)",docker 24 cpu / 15.5 GB,T2 gün×saat hata oranı; 1 ısınma hariç
+2026-12-06T01:19:34Z,perf_shuffle,8_bolum_aqe_kapali,1,0.7241,s,"2992234 temiz satır (Delta, snappy)",docker 24 cpu / 15.5 GB,T2 gün×saat hata oranı; 1 ısınma hariç
+2026-12-06T01:19:34Z,perf_shuffle,8_bolum_aqe_kapali,2,0.8349,s,"2992234 temiz satır (Delta, snappy)",docker 24 cpu / 15.5 GB,T2 gün×saat hata oranı; 1 ısınma hariç
+2026-12-06T01:19:34Z,perf_shuffle,8_bolum_aqe_kapali,3,0.756,s,"2992234 temiz satır (Delta, snappy)",docker 24 cpu / 15.5 GB,T2 gün×saat hata oranı; 1 ısınma hariç
+2026-12-06T01:19:37Z,perf_shuffle,24_bolum_aqe_kapali,1,0.613,s,"2992234 temiz satır (Delta, snappy)",docker 24 cpu / 15.5 GB,T2 gün×saat hata oranı; 1 ısınma hariç
+2026-12-06T01:19:37Z,perf_shuffle,24_bolum_aqe_kapali,2,0.6111,s,"2992234 temiz satır (Delta, snappy)",docker 24 cpu / 15.5 GB,T2 gün×saat hata oranı; 1 ısınma hariç
+2026-12-06T01:19:37Z,perf_shuffle,24_bolum_aqe_kapali,3,0.6482,s,"2992234 temiz satır (Delta, snappy)",docker 24 cpu / 15.5 GB,T2 gün×saat hata oranı; 1 ısınma hariç
+2026-12-06T01:19:39Z,perf_shuffle,200_bolum_aqe_acik,1,0.5166,s,"2992234 temiz satır (Delta, snappy)",docker 24 cpu / 15.5 GB,AQE küçük bölümleri birleştirir; 1 ısınma hariç
+2026-12-06T01:19:39Z,perf_shuffle,200_bolum_aqe_acik,2,0.5163,s,"2992234 temiz satır (Delta, snappy)",docker 24 cpu / 15.5 GB,AQE küçük bölümleri birleştirir; 1 ısınma hariç
+2026-12-06T01:19:39Z,perf_shuffle,200_bolum_aqe_acik,3,0.5066,s,"2992234 temiz satır (Delta, snappy)",docker 24 cpu / 15.5 GB,AQE küçük bölümleri birleştirir; 1 ısınma hariç
+2026-12-06T01:20:13Z,delta_zaman_yolculugu,yontem_bos_eski_surum,1,794,satır,Delta tablosu sürüm 0→1,docker 24 cpu / 15.5 GB,
+2026-12-06T01:20:13Z,delta_zaman_yolculugu,yontem_bos_yeni_surum,1,0,satır,Delta tablosu sürüm 0→1,docker 24 cpu / 15.5 GB,
+2026-12-06T01:21:43Z,kesme_deneyi,kesme_sonrasi_delta_satir,1,-1,satır,temiz tablo × 6,docker 24 cpu / 15.5 GB,OKUNAMADI: AnalysisException: [DELTA_TABLE_NOT_FOUND] Delta table `s3a://tablolar/kesme_delta` doesn't exist.
+2026-12-06T01:21:43Z,kesme_deneyi,kesme_sonrasi_delta_dosya,1,0,dosya,temiz tablo × 6,docker 24 cpu / 15.5 GB,
+2026-12-06T01:21:44Z,kesme_deneyi,kesme_sonrasi_parquet_satir,1,-1,satır,temiz tablo × 6,docker 24 cpu / 15.5 GB,OKUNAMADI: AnalysisException: [PATH_NOT_FOUND] Path does not exist: s3a://islenmis/kesme_parquet.
+2026-12-06T01:21:44Z,kesme_deneyi,kesme_sonrasi_parquet_dosya,1,0,dosya,temiz tablo × 6,docker 24 cpu / 15.5 GB,
+2026-12-06T01:24:53Z,kesme_deneyi,kesme_sonrasi_delta_satir,1,17953404,satır,temiz tablo × 6,docker 24 cpu / 15.5 GB,"okunabildi · 17,953,404 satır · içindeki yazma sürümleri [1]"
+2026-12-06T01:24:53Z,kesme_deneyi,kesme_sonrasi_delta_dosya,1,48,dosya,temiz tablo × 6,docker 24 cpu / 15.5 GB,
+2026-12-06T01:24:55Z,kesme_deneyi,kesme_sonrasi_parquet_satir,1,17953404,satır,temiz tablo × 6,docker 24 cpu / 15.5 GB,"okunabildi · 17,953,404 satır · içindeki yazma sürümleri [1]"
+2026-12-06T01:24:55Z,kesme_deneyi,kesme_sonrasi_parquet_dosya,1,48,dosya,temiz tablo × 6,docker 24 cpu / 15.5 GB,
+2026-12-06T01:24:57Z,duckdb_sorgu_sure,q1_5xx_yol,1,0.0701,s,2992234 temiz satır Parquet (S3),docker 24 cpu / 15.5 GB,1011 sonuç satırı; 1 ısınma hariç
+2026-12-06T01:24:57Z,duckdb_sorgu_sure,q1_5xx_yol,2,0.0697,s,2992234 temiz satır Parquet (S3),docker 24 cpu / 15.5 GB,1011 sonuç satırı; 1 ısınma hariç
+2026-12-06T01:24:57Z,duckdb_sorgu_sure,q1_5xx_yol,3,0.0754,s,2992234 temiz satır Parquet (S3),docker 24 cpu / 15.5 GB,1011 sonuç satırı; 1 ısınma hariç
+2026-12-06T01:24:57Z,duckdb_sorgu_sure,q2_gun_saat_oran,1,0.1071,s,2992234 temiz satır Parquet (S3),docker 24 cpu / 15.5 GB,336 sonuç satırı; 1 ısınma hariç
+2026-12-06T01:24:57Z,duckdb_sorgu_sure,q2_gun_saat_oran,2,0.1249,s,2992234 temiz satır Parquet (S3),docker 24 cpu / 15.5 GB,336 sonuç satırı; 1 ısınma hariç
+2026-12-06T01:24:57Z,duckdb_sorgu_sure,q2_gun_saat_oran,3,0.1033,s,2992234 temiz satır Parquet (S3),docker 24 cpu / 15.5 GB,336 sonuç satırı; 1 ısınma hariç
+2026-12-06T01:29:53Z,kesme_deneyi,kesme_sonrasi_delta_satir,1,17953404,satır,temiz tablo × 6,docker 24 cpu / 15.5 GB,"okunabildi · 17,953,404 satır · içindeki yazma sürümleri [2]"
+2026-12-06T01:29:53Z,kesme_deneyi,kesme_sonrasi_delta_dosya,1,144,dosya,temiz tablo × 6,docker 24 cpu / 15.5 GB,
+2026-12-06T01:29:55Z,kesme_deneyi,kesme_sonrasi_parquet_satir,1,17953404,satır,temiz tablo × 6,docker 24 cpu / 15.5 GB,"okunabildi · 17,953,404 satır · içindeki yazma sürümleri [2]"
+2026-12-06T01:29:55Z,kesme_deneyi,kesme_sonrasi_parquet_dosya,1,48,dosya,temiz tablo × 6,docker 24 cpu / 15.5 GB,
+2026-12-06T01:33:46Z,kesme_deneyi,kesme_sonrasi_delta_satir,1,17953404,satır,temiz tablo × 6,docker 24 cpu / 15.5 GB,"okunabildi · 17,953,404 satır · içindeki yazma sürümleri [1]"
+2026-12-06T01:33:46Z,kesme_deneyi,kesme_sonrasi_delta_dosya,1,192,dosya,temiz tablo × 6,docker 24 cpu / 15.5 GB,
+2026-12-06T01:33:48Z,kesme_deneyi,kesme_sonrasi_parquet_satir,1,17953404,satır,temiz tablo × 6,docker 24 cpu / 15.5 GB,"okunabildi · 17,953,404 satır · içindeki yazma sürümleri [1]"
+2026-12-06T01:33:48Z,kesme_deneyi,kesme_sonrasi_parquet_dosya,1,48,dosya,temiz tablo × 6,docker 24 cpu / 15.5 GB,
+2026-12-06T01:37:57Z,kesme_deneyi,kesme_sonrasi_delta_satir,1,17953404,satır,temiz tablo × 6,docker 24 cpu / 15.5 GB,"okunabildi · 17,953,404 satır · içindeki yazma sürümleri [1]"
+2026-12-06T01:37:57Z,kesme_deneyi,kesme_sonrasi_delta_dosya,1,248,dosya,temiz tablo × 6,docker 24 cpu / 15.5 GB,
+2026-12-06T01:37:58Z,kesme_deneyi,kesme_sonrasi_parquet_satir,1,-1,satır,temiz tablo × 6,docker 24 cpu / 15.5 GB,OKUNAMADI: AnalysisException: [UNABLE_TO_INFER_SCHEMA] Unable to infer schema for Parquet. It must be specified manually.
+2026-12-06T01:37:59Z,kesme_deneyi,kesme_sonrasi_parquet_dosya,1,0,dosya,temiz tablo × 6,docker 24 cpu / 15.5 GB,
+2026-12-06T01:42:53Z,kafka_bolum_dagilim,web-loglari,1,2.6305,en_dolu/ortalama,1082204 mesaj,docker 24 cpu / 15.5 GB,"bölüm başına=[271219, 474463, 84646, 111562, 78833, 61481]"
+2026-12-06T01:48:48Z,kafka_bolum_dagilim,web-loglari,1,2.6276,en_dolu/ortalama,1082162 mesaj,docker 24 cpu / 15.5 GB,"bölüm başına=[271540, 473915, 84712, 111932, 78780, 61283]"
+2026-12-06T01:49:04Z,akis_tetikleme_ms,v1-dort-tekillestirme_bronz_p50,1,4410,ms,1082204 girdi satırı,docker 24 cpu / 15.5 GB,8 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T01:49:04Z,akis_tetikleme_ms,v1-dort-tekillestirme_bronz_p95,1,12178,ms,1082204 girdi satırı,docker 24 cpu / 15.5 GB,8 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T01:49:04Z,akis_tetikleme_ms,v1-dort-tekillestirme_bronz_max,1,12178,ms,1082204 girdi satırı,docker 24 cpu / 15.5 GB,8 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T01:49:04Z,akis_tetikleme_ms,v1-dort-tekillestirme_dakika_sayim_p50,1,8875,ms,1082204 girdi satırı,docker 24 cpu / 15.5 GB,8 dolu batch; en çok durum satırı=1080004; geç atılan=0
+2026-12-06T01:49:04Z,akis_tetikleme_ms,v1-dort-tekillestirme_dakika_sayim_p95,1,9878,ms,1082204 girdi satırı,docker 24 cpu / 15.5 GB,8 dolu batch; en çok durum satırı=1080004; geç atılan=0
+2026-12-06T01:49:04Z,akis_tetikleme_ms,v1-dort-tekillestirme_dakika_sayim_max,1,9878,ms,1082204 girdi satırı,docker 24 cpu / 15.5 GB,8 dolu batch; en çok durum satırı=1080004; geç atılan=0
+2026-12-06T01:49:04Z,akis_tetikleme_ms,v1-dort-tekillestirme_es_olay_p50,1,5305,ms,1082204 girdi satırı,docker 24 cpu / 15.5 GB,38 dolu batch; en çok durum satırı=1080000; geç atılan=0
+2026-12-06T01:49:04Z,akis_tetikleme_ms,v1-dort-tekillestirme_es_olay_p95,1,9751,ms,1082204 girdi satırı,docker 24 cpu / 15.5 GB,38 dolu batch; en çok durum satırı=1080000; geç atılan=0
+2026-12-06T01:49:04Z,akis_tetikleme_ms,v1-dort-tekillestirme_es_olay_max,1,15029,ms,1082204 girdi satırı,docker 24 cpu / 15.5 GB,38 dolu batch; en çok durum satırı=1080000; geç atılan=0
+2026-12-06T01:49:04Z,akis_tetikleme_ms,v1-dort-tekillestirme_uyari_p50,1,8110,ms,1082204 girdi satırı,docker 24 cpu / 15.5 GB,27 dolu batch; en çok durum satırı=1080016; geç atılan=0
+2026-12-06T01:49:04Z,akis_tetikleme_ms,v1-dort-tekillestirme_uyari_p95,1,11214,ms,1082204 girdi satırı,docker 24 cpu / 15.5 GB,27 dolu batch; en çok durum satırı=1080016; geç atılan=0
+2026-12-06T01:49:04Z,akis_tetikleme_ms,v1-dort-tekillestirme_uyari_max,1,14712,ms,1082204 girdi satırı,docker 24 cpu / 15.5 GB,27 dolu batch; en çok durum satırı=1080016; geç atılan=0
+2026-12-06T01:49:04Z,akis_tetikleme_ms,v1-dort-tekillestirme_yavas_yol_p50,1,6960,ms,1082204 girdi satırı,docker 24 cpu / 15.5 GB,34 dolu batch; en çok durum satırı=1080056; geç atılan=0
+2026-12-06T01:49:04Z,akis_tetikleme_ms,v1-dort-tekillestirme_yavas_yol_p95,1,9803,ms,1082204 girdi satırı,docker 24 cpu / 15.5 GB,34 dolu batch; en çok durum satırı=1080056; geç atılan=0
+2026-12-06T01:49:04Z,akis_tetikleme_ms,v1-dort-tekillestirme_yavas_yol_max,1,11875,ms,1082204 girdi satırı,docker 24 cpu / 15.5 GB,34 dolu batch; en çok durum satırı=1080056; geç atılan=0
+2026-12-06T01:49:05Z,akis_tetikleme_ms,ana_bronz_p50,1,4577,ms,1082162 girdi satırı,docker 24 cpu / 15.5 GB,8 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T01:49:05Z,akis_tetikleme_ms,ana_bronz_p95,1,6396,ms,1082162 girdi satırı,docker 24 cpu / 15.5 GB,8 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T01:49:05Z,akis_tetikleme_ms,ana_bronz_max,1,6396,ms,1082162 girdi satırı,docker 24 cpu / 15.5 GB,8 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T01:49:05Z,akis_tetikleme_ms,ana_dakika_sayim_p50,1,8008,ms,991977 girdi satırı,docker 24 cpu / 15.5 GB,7 dolu batch; en çok durum satırı=990005; geç atılan=0
+2026-12-06T01:49:05Z,akis_tetikleme_ms,ana_dakika_sayim_p95,1,11838,ms,991977 girdi satırı,docker 24 cpu / 15.5 GB,7 dolu batch; en çok durum satırı=990005; geç atılan=0
+2026-12-06T01:49:05Z,akis_tetikleme_ms,ana_dakika_sayim_max,1,11838,ms,991977 girdi satırı,docker 24 cpu / 15.5 GB,7 dolu batch; en çok durum satırı=990005; geç atılan=0
+2026-12-06T01:49:05Z,akis_tetikleme_ms,ana_es_olay_p50,1,2551,ms,1046088 girdi satırı,docker 24 cpu / 15.5 GB,41 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T01:49:05Z,akis_tetikleme_ms,ana_es_olay_p95,1,4413,ms,1046088 girdi satırı,docker 24 cpu / 15.5 GB,41 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T01:49:05Z,akis_tetikleme_ms,ana_es_olay_max,1,6904,ms,1046088 girdi satırı,docker 24 cpu / 15.5 GB,41 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T01:49:05Z,akis_tetikleme_ms,ana_uyari_p50,1,4711,ms,1082162 girdi satırı,docker 24 cpu / 15.5 GB,43 dolu batch; en çok durum satırı=17; geç atılan=0
+2026-12-06T01:49:05Z,akis_tetikleme_ms,ana_uyari_p95,1,6505,ms,1082162 girdi satırı,docker 24 cpu / 15.5 GB,43 dolu batch; en çok durum satırı=17; geç atılan=0
+2026-12-06T01:49:05Z,akis_tetikleme_ms,ana_uyari_max,1,6806,ms,1082162 girdi satırı,docker 24 cpu / 15.5 GB,43 dolu batch; en çok durum satırı=17; geç atılan=0
+2026-12-06T01:49:05Z,akis_tetikleme_ms,ana_yavas_yol_p50,1,3392,ms,1082162 girdi satırı,docker 24 cpu / 15.5 GB,43 dolu batch; en çok durum satırı=70; geç atılan=0
+2026-12-06T01:49:05Z,akis_tetikleme_ms,ana_yavas_yol_p95,1,4590,ms,1082162 girdi satırı,docker 24 cpu / 15.5 GB,43 dolu batch; en çok durum satırı=70; geç atılan=0
+2026-12-06T01:49:05Z,akis_tetikleme_ms,ana_yavas_yol_max,1,6576,ms,1082162 girdi satırı,docker 24 cpu / 15.5 GB,43 dolu batch; en çok durum satırı=70; geç atılan=0
+2026-12-06T01:54:35Z,kafka_bolum_dagilim,web-loglari,1,2.635,en_dolu/ortalama,480973 mesaj,docker 24 cpu / 15.5 GB,"bölüm başına=[120312, 211230, 37803, 49565, 35011, 27052]"
+2026-12-06T10:58:52Z,akis_teslim,son_kayip,1,0,mesaj,etiket=wm_kart; konu 480973 mesaj,docker 24 cpu / 15.5 GB,bronz=480973
+2026-12-06T10:58:52Z,akis_teslim,son_cift_yazim,1,0,mesaj,etiket=wm_kart; konu 480973 mesaj,docker 24 cpu / 15.5 GB,bronz=480973
+2026-12-06T10:58:52Z,akis_tekrar,son_uretici_tekrari,1,973,mesaj,etiket=wm_kart; konu 480973 mesaj,docker 24 cpu / 15.5 GB,"aynı değer iki kez gönderilmiş (üreticinin %0,2 tekrarı) — ES/pencerelerde ayıklanır"
+2026-12-06T10:58:57Z,akis_watermark,son_disarida_kalan,1,0,olay,etiket=wm_kart; konu 480973 mesaj,docker 24 cpu / 15.5 GB,kapsam=69511 pencere_toplami=69511 son_kapanan=2026-12-06 01:50:00
+2026-12-06T10:58:57Z,akis_watermark,son_disarida_kalan_orani,1,0.0,oran,etiket=wm_kart; konu 480973 mesaj,docker 24 cpu / 15.5 GB,
+2026-12-06T11:03:48Z,kafka_bolum_dagilim,web-loglari,1,2.6275,en_dolu/ortalama,481026 mesaj,docker 24 cpu / 15.5 GB,"bölüm başına=[120934, 210649, 37677, 49546, 34984, 27236]"
+2026-12-06T11:04:58Z,akis_teslim,son_kayip,1,0,mesaj,etiket=wm_gec30; konu 481026 mesaj,docker 24 cpu / 15.5 GB,bronz=481026
+2026-12-06T11:04:58Z,akis_teslim,son_cift_yazim,1,0,mesaj,etiket=wm_gec30; konu 481026 mesaj,docker 24 cpu / 15.5 GB,bronz=481026
+2026-12-06T11:04:58Z,akis_tekrar,son_uretici_tekrari,1,1026,mesaj,etiket=wm_gec30; konu 481026 mesaj,docker 24 cpu / 15.5 GB,"aynı değer iki kez gönderilmiş (üreticinin %0,2 tekrarı) — ES/pencerelerde ayıklanır"
+2026-12-06T11:05:04Z,akis_watermark,son_disarida_kalan,1,0,olay,etiket=wm_gec30; konu 481026 mesaj,docker 24 cpu / 15.5 GB,kapsam=87255 pencere_toplami=87255 son_kapanan=2026-12-06 10:59:00
+2026-12-06T11:05:04Z,akis_watermark,son_disarida_kalan_orani,1,0.0,oran,etiket=wm_gec30; konu 481026 mesaj,docker 24 cpu / 15.5 GB,
+2026-12-06T11:09:49Z,kafka_bolum_dagilim,web-loglari,1,2.6253,en_dolu/ortalama,480985 mesaj,docker 24 cpu / 15.5 GB,"bölüm başına=[120651, 210455, 37847, 49737, 35072, 27223]"
+2026-12-06T11:10:51Z,akis_teslim,son_kayip,1,0,mesaj,etiket=wm_gec30_6dk; konu 480985 mesaj,docker 24 cpu / 15.5 GB,bronz=480985
+2026-12-06T11:10:51Z,akis_teslim,son_cift_yazim,1,0,mesaj,etiket=wm_gec30_6dk; konu 480985 mesaj,docker 24 cpu / 15.5 GB,bronz=480985
+2026-12-06T11:10:51Z,akis_tekrar,son_uretici_tekrari,1,985,mesaj,etiket=wm_gec30_6dk; konu 480985 mesaj,docker 24 cpu / 15.5 GB,"aynı değer iki kez gönderilmiş (üreticinin %0,2 tekrarı) — ES/pencerelerde ayıklanır"
+2026-12-06T11:10:56Z,akis_watermark,son_disarida_kalan,1,46396,olay,etiket=wm_gec30_6dk; konu 480985 mesaj,docker 24 cpu / 15.5 GB,kapsam=142213 pencere_toplami=95817 son_kapanan=2026-12-06 11:05:00
+2026-12-06T11:10:56Z,akis_watermark,son_disarida_kalan_orani,1,0.3262,oran,etiket=wm_gec30_6dk; konu 480985 mesaj,docker 24 cpu / 15.5 GB,
+2026-12-06T11:11:08Z,akis_tetikleme_ms,wm_kart_bronz_p50,1,3565,ms,480973 girdi satırı,docker 24 cpu / 15.5 GB,10 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T11:11:08Z,akis_tetikleme_ms,wm_kart_bronz_p95,1,7536,ms,480973 girdi satırı,docker 24 cpu / 15.5 GB,10 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T11:11:08Z,akis_tetikleme_ms,wm_kart_bronz_max,1,7536,ms,480973 girdi satırı,docker 24 cpu / 15.5 GB,10 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T11:11:08Z,akis_tetikleme_ms,wm_kart_dakika_sayim_p50,1,9074,ms,480973 girdi satırı,docker 24 cpu / 15.5 GB,10 dolu batch; en çok durum satırı=480001; geç atılan=0
+2026-12-06T11:11:08Z,akis_tetikleme_ms,wm_kart_dakika_sayim_p95,1,10515,ms,480973 girdi satırı,docker 24 cpu / 15.5 GB,10 dolu batch; en çok durum satırı=480001; geç atılan=0
+2026-12-06T11:11:08Z,akis_tetikleme_ms,wm_kart_dakika_sayim_max,1,10515,ms,480973 girdi satırı,docker 24 cpu / 15.5 GB,10 dolu batch; en çok durum satırı=480001; geç atılan=0
+2026-12-06T11:11:08Z,akis_tetikleme_ms,wm_kart_es_olay_p50,1,1154,ms,480973 girdi satırı,docker 24 cpu / 15.5 GB,51 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T11:11:08Z,akis_tetikleme_ms,wm_kart_es_olay_p95,1,3228,ms,480973 girdi satırı,docker 24 cpu / 15.5 GB,51 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T11:11:08Z,akis_tetikleme_ms,wm_kart_es_olay_max,1,4084,ms,480973 girdi satırı,docker 24 cpu / 15.5 GB,51 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T11:11:08Z,akis_tetikleme_ms,wm_kart_uyari_p50,1,5371,ms,480973 girdi satırı,docker 24 cpu / 15.5 GB,50 dolu batch; en çok durum satırı=17; geç atılan=0
+2026-12-06T11:11:08Z,akis_tetikleme_ms,wm_kart_uyari_p95,1,6837,ms,480973 girdi satırı,docker 24 cpu / 15.5 GB,50 dolu batch; en çok durum satırı=17; geç atılan=0
+2026-12-06T11:11:08Z,akis_tetikleme_ms,wm_kart_uyari_max,1,7596,ms,480973 girdi satırı,docker 24 cpu / 15.5 GB,50 dolu batch; en çok durum satırı=17; geç atılan=0
+2026-12-06T11:11:08Z,akis_tetikleme_ms,wm_kart_yavas_yol_p50,1,4414,ms,474963 girdi satırı,docker 24 cpu / 15.5 GB,50 dolu batch; en çok durum satırı=70; geç atılan=0
+2026-12-06T11:11:08Z,akis_tetikleme_ms,wm_kart_yavas_yol_p95,1,6417,ms,474963 girdi satırı,docker 24 cpu / 15.5 GB,50 dolu batch; en çok durum satırı=70; geç atılan=0
+2026-12-06T11:11:08Z,akis_tetikleme_ms,wm_kart_yavas_yol_max,1,7662,ms,474963 girdi satırı,docker 24 cpu / 15.5 GB,50 dolu batch; en çok durum satırı=70; geç atılan=0
+2026-12-06T11:11:09Z,akis_tetikleme_ms,wm_gec30_bronz_p50,1,2571,ms,481026 girdi satırı,docker 24 cpu / 15.5 GB,9 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T11:11:09Z,akis_tetikleme_ms,wm_gec30_bronz_p95,1,6912,ms,481026 girdi satırı,docker 24 cpu / 15.5 GB,9 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T11:11:09Z,akis_tetikleme_ms,wm_gec30_bronz_max,1,6912,ms,481026 girdi satırı,docker 24 cpu / 15.5 GB,9 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T11:11:09Z,akis_tetikleme_ms,wm_gec30_dakika_sayim_p50,1,6681,ms,481026 girdi satırı,docker 24 cpu / 15.5 GB,9 dolu batch; en çok durum satırı=480004; geç atılan=0
+2026-12-06T11:11:10Z,akis_tetikleme_ms,wm_gec30_dakika_sayim_p95,1,9891,ms,481026 girdi satırı,docker 24 cpu / 15.5 GB,9 dolu batch; en çok durum satırı=480004; geç atılan=0
+2026-12-06T11:11:10Z,akis_tetikleme_ms,wm_gec30_dakika_sayim_max,1,9891,ms,481026 girdi satırı,docker 24 cpu / 15.5 GB,9 dolu batch; en çok durum satırı=480004; geç atılan=0
+2026-12-06T11:11:10Z,akis_tetikleme_ms,wm_gec30_es_olay_p50,1,1283,ms,481026 girdi satırı,docker 24 cpu / 15.5 GB,51 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T11:11:10Z,akis_tetikleme_ms,wm_gec30_es_olay_p95,1,3070,ms,481026 girdi satırı,docker 24 cpu / 15.5 GB,51 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T11:11:10Z,akis_tetikleme_ms,wm_gec30_es_olay_max,1,4058,ms,481026 girdi satırı,docker 24 cpu / 15.5 GB,51 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T11:11:10Z,akis_tetikleme_ms,wm_gec30_uyari_p50,1,4932,ms,481026 girdi satırı,docker 24 cpu / 15.5 GB,49 dolu batch; en çok durum satırı=17; geç atılan=0
+2026-12-06T11:11:10Z,akis_tetikleme_ms,wm_gec30_uyari_p95,1,6872,ms,481026 girdi satırı,docker 24 cpu / 15.5 GB,49 dolu batch; en çok durum satırı=17; geç atılan=0
+2026-12-06T11:11:10Z,akis_tetikleme_ms,wm_gec30_uyari_max,1,7213,ms,481026 girdi satırı,docker 24 cpu / 15.5 GB,49 dolu batch; en çok durum satırı=17; geç atılan=0
+2026-12-06T11:11:10Z,akis_tetikleme_ms,wm_gec30_yavas_yol_p50,1,4559,ms,481026 girdi satırı,docker 24 cpu / 15.5 GB,52 dolu batch; en çok durum satırı=70; geç atılan=0
+2026-12-06T11:11:10Z,akis_tetikleme_ms,wm_gec30_yavas_yol_p95,1,6383,ms,481026 girdi satırı,docker 24 cpu / 15.5 GB,52 dolu batch; en çok durum satırı=70; geç atılan=0
+2026-12-06T11:11:10Z,akis_tetikleme_ms,wm_gec30_yavas_yol_max,1,6910,ms,481026 girdi satırı,docker 24 cpu / 15.5 GB,52 dolu batch; en çok durum satırı=70; geç atılan=0
+2026-12-06T11:11:11Z,akis_tetikleme_ms,wm_gec30_6dk_bronz_p50,1,2653,ms,480985 girdi satırı,docker 24 cpu / 15.5 GB,9 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T11:11:11Z,akis_tetikleme_ms,wm_gec30_6dk_bronz_p95,1,5333,ms,480985 girdi satırı,docker 24 cpu / 15.5 GB,9 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T11:11:11Z,akis_tetikleme_ms,wm_gec30_6dk_bronz_max,1,5333,ms,480985 girdi satırı,docker 24 cpu / 15.5 GB,9 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T11:11:11Z,akis_tetikleme_ms,wm_gec30_6dk_dakika_sayim_p50,1,9327,ms,480985 girdi satırı,docker 24 cpu / 15.5 GB,9 dolu batch; en çok durum satırı=413008; geç atılan=46503
+2026-12-06T11:11:11Z,akis_tetikleme_ms,wm_gec30_6dk_dakika_sayim_p95,1,10151,ms,480985 girdi satırı,docker 24 cpu / 15.5 GB,9 dolu batch; en çok durum satırı=413008; geç atılan=46503
+2026-12-06T11:11:11Z,akis_tetikleme_ms,wm_gec30_6dk_dakika_sayim_max,1,10151,ms,480985 girdi satırı,docker 24 cpu / 15.5 GB,9 dolu batch; en çok durum satırı=413008; geç atılan=46503
+2026-12-06T11:11:11Z,akis_tetikleme_ms,wm_gec30_6dk_es_olay_p50,1,1074,ms,480985 girdi satırı,docker 24 cpu / 15.5 GB,51 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T11:11:11Z,akis_tetikleme_ms,wm_gec30_6dk_es_olay_p95,1,2841,ms,480985 girdi satırı,docker 24 cpu / 15.5 GB,51 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T11:11:11Z,akis_tetikleme_ms,wm_gec30_6dk_es_olay_max,1,3147,ms,480985 girdi satırı,docker 24 cpu / 15.5 GB,51 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T11:11:11Z,akis_tetikleme_ms,wm_gec30_6dk_uyari_p50,1,5553,ms,480985 girdi satırı,docker 24 cpu / 15.5 GB,49 dolu batch; en çok durum satırı=22; geç atılan=271
+2026-12-06T11:11:11Z,akis_tetikleme_ms,wm_gec30_6dk_uyari_p95,1,5850,ms,480985 girdi satırı,docker 24 cpu / 15.5 GB,49 dolu batch; en çok durum satırı=22; geç atılan=271
+2026-12-06T11:11:11Z,akis_tetikleme_ms,wm_gec30_6dk_uyari_max,1,6818,ms,480985 girdi satırı,docker 24 cpu / 15.5 GB,49 dolu batch; en çok durum satırı=22; geç atılan=271
+2026-12-06T11:11:11Z,akis_tetikleme_ms,wm_gec30_6dk_yavas_yol_p50,1,4772,ms,480985 girdi satırı,docker 24 cpu / 15.5 GB,52 dolu batch; en çok durum satırı=91; geç atılan=1862
+2026-12-06T11:11:11Z,akis_tetikleme_ms,wm_gec30_6dk_yavas_yol_p95,1,6193,ms,480985 girdi satırı,docker 24 cpu / 15.5 GB,52 dolu batch; en çok durum satırı=91; geç atılan=1862
+2026-12-06T11:11:11Z,akis_tetikleme_ms,wm_gec30_6dk_yavas_yol_max,1,7306,ms,480985 girdi satırı,docker 24 cpu / 15.5 GB,52 dolu batch; en çok durum satırı=91; geç atılan=1862
+2026-12-06T11:17:21Z,akis_teslim,yeniden_baslatma_sonrasi_kayip,1,0,mesaj,etiket=yb; konu 480993 mesaj,docker 24 cpu / 15.5 GB,bronz=480993
+2026-12-06T11:17:21Z,akis_teslim,yeniden_baslatma_sonrasi_cift_yazim,1,0,mesaj,etiket=yb; konu 480993 mesaj,docker 24 cpu / 15.5 GB,bronz=480993
+2026-12-06T11:17:21Z,akis_tekrar,yeniden_baslatma_sonrasi_uretici_tekrari,1,993,mesaj,etiket=yb; konu 480993 mesaj,docker 24 cpu / 15.5 GB,"aynı değer iki kez gönderilmiş (üreticinin %0,2 tekrarı) — ES/pencerelerde ayıklanır"
+2026-12-06T11:17:26Z,akis_watermark,yeniden_baslatma_sonrasi_disarida_kalan,1,0,olay,etiket=yb; konu 480993 mesaj,docker 24 cpu / 15.5 GB,kapsam=131510 pencere_toplami=131510 son_kapanan=2026-12-06 11:12:00
+2026-12-06T11:17:26Z,akis_watermark,yeniden_baslatma_sonrasi_disarida_kalan_orani,1,0.0,oran,etiket=yb; konu 480993 mesaj,docker 24 cpu / 15.5 GB,
+2026-12-06T13:08:24Z,akis_teslim,kafka_kesintisi_sonrasi_kayip,1,0,mesaj,etiket=kk; konu 114226 mesaj,docker 24 cpu / 15.5 GB,bronz=114226
+2026-12-06T13:08:24Z,akis_teslim,kafka_kesintisi_sonrasi_cift_yazim,1,0,mesaj,etiket=kk; konu 114226 mesaj,docker 24 cpu / 15.5 GB,bronz=114226
+2026-12-06T13:08:24Z,akis_tekrar,kafka_kesintisi_sonrasi_uretici_tekrari,1,226,mesaj,etiket=kk; konu 114226 mesaj,docker 24 cpu / 15.5 GB,"aynı değer iki kez gönderilmiş (üreticinin %0,2 tekrarı) — ES/pencerelerde ayıklanır"
+2026-12-06T13:08:27Z,akis_watermark,kafka_kesintisi_sonrasi_disarida_kalan,1,0,olay,etiket=kk; konu 114226 mesaj,docker 24 cpu / 15.5 GB,kapsam=0 pencere_toplami=0 son_kapanan=None
+2026-12-06T13:08:27Z,akis_watermark,kafka_kesintisi_sonrasi_disarida_kalan_orani,1,0.0,oran,etiket=kk; konu 114226 mesaj,docker 24 cpu / 15.5 GB,
+2026-12-06T13:13:27Z,akis_teslim,s3_kesintisi_sonrasi_kayip,1,0,mesaj,etiket=s3k; konu 360743 mesaj,docker 24 cpu / 15.5 GB,bronz=360743
+2026-12-06T13:13:27Z,akis_teslim,s3_kesintisi_sonrasi_cift_yazim,1,0,mesaj,etiket=s3k; konu 360743 mesaj,docker 24 cpu / 15.5 GB,bronz=360743
+2026-12-06T13:13:27Z,akis_tekrar,s3_kesintisi_sonrasi_uretici_tekrari,1,743,mesaj,etiket=s3k; konu 360743 mesaj,docker 24 cpu / 15.5 GB,"aynı değer iki kez gönderilmiş (üreticinin %0,2 tekrarı) — ES/pencerelerde ayıklanır"
+2026-12-06T13:13:31Z,akis_watermark,s3_kesintisi_sonrasi_disarida_kalan,1,0,olay,etiket=s3k; konu 360743 mesaj,docker 24 cpu / 15.5 GB,kapsam=1445 pencere_toplami=1445 son_kapanan=2026-12-06 13:08:00
+2026-12-06T13:13:31Z,akis_watermark,s3_kesintisi_sonrasi_disarida_kalan_orani,1,0.0,oran,etiket=s3k; konu 360743 mesaj,docker 24 cpu / 15.5 GB,
+2026-12-06T13:19:00Z,akis_teslim,tepe_yuk_sonrasi_kayip,1,0,mesaj,etiket=tepe; konu 1442873 mesaj,docker 24 cpu / 15.5 GB,bronz=1442873
+2026-12-06T13:19:00Z,akis_teslim,tepe_yuk_sonrasi_cift_yazim,1,0,mesaj,etiket=tepe; konu 1442873 mesaj,docker 24 cpu / 15.5 GB,bronz=1442873
+2026-12-06T13:19:00Z,akis_tekrar,tepe_yuk_sonrasi_uretici_tekrari,1,2873,mesaj,etiket=tepe; konu 1442873 mesaj,docker 24 cpu / 15.5 GB,"aynı değer iki kez gönderilmiş (üreticinin %0,2 tekrarı) — ES/pencerelerde ayıklanır"
+2026-12-06T13:19:06Z,akis_watermark,tepe_yuk_sonrasi_disarida_kalan,1,0,olay,etiket=tepe; konu 1442873 mesaj,docker 24 cpu / 15.5 GB,kapsam=1467 pencere_toplami=1467 son_kapanan=2026-12-06 13:12:00
+2026-12-06T13:19:06Z,akis_watermark,tepe_yuk_sonrasi_disarida_kalan_orani,1,0.0,oran,etiket=tepe; konu 1442873 mesaj,docker 24 cpu / 15.5 GB,
+2026-12-06T13:19:10Z,akis_tetikleme_ms,tepe_bronz_p50,1,3401,ms,1442873 girdi satırı,docker 24 cpu / 15.5 GB,8 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T13:19:10Z,akis_tetikleme_ms,tepe_bronz_p95,1,8042,ms,1442873 girdi satırı,docker 24 cpu / 15.5 GB,8 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T13:19:10Z,akis_tetikleme_ms,tepe_bronz_max,1,8042,ms,1442873 girdi satırı,docker 24 cpu / 15.5 GB,8 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T13:19:10Z,akis_tetikleme_ms,tepe_dakika_sayim_p50,1,7890,ms,1442873 girdi satırı,docker 24 cpu / 15.5 GB,8 dolu batch; en çok durum satırı=1440004; geç atılan=0
+2026-12-06T13:19:10Z,akis_tetikleme_ms,tepe_dakika_sayim_p95,1,9615,ms,1442873 girdi satırı,docker 24 cpu / 15.5 GB,8 dolu batch; en çok durum satırı=1440004; geç atılan=0
+2026-12-06T13:19:10Z,akis_tetikleme_ms,tepe_dakika_sayim_max,1,9615,ms,1442873 girdi satırı,docker 24 cpu / 15.5 GB,8 dolu batch; en çok durum satırı=1440004; geç atılan=0
+2026-12-06T13:19:10Z,akis_tetikleme_ms,tepe_es_olay_p50,1,3317,ms,1442873 girdi satırı,docker 24 cpu / 15.5 GB,32 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T13:19:10Z,akis_tetikleme_ms,tepe_es_olay_p95,1,5509,ms,1442873 girdi satırı,docker 24 cpu / 15.5 GB,32 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T13:19:10Z,akis_tetikleme_ms,tepe_es_olay_max,1,6066,ms,1442873 girdi satırı,docker 24 cpu / 15.5 GB,32 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-06T13:19:10Z,akis_tetikleme_ms,tepe_uyari_p50,1,5619,ms,1442873 girdi satırı,docker 24 cpu / 15.5 GB,29 dolu batch; en çok durum satırı=17; geç atılan=0
+2026-12-06T13:19:10Z,akis_tetikleme_ms,tepe_uyari_p95,1,6705,ms,1442873 girdi satırı,docker 24 cpu / 15.5 GB,29 dolu batch; en çok durum satırı=17; geç atılan=0
+2026-12-06T13:19:10Z,akis_tetikleme_ms,tepe_uyari_max,1,7158,ms,1442873 girdi satırı,docker 24 cpu / 15.5 GB,29 dolu batch; en çok durum satırı=17; geç atılan=0
+2026-12-06T13:19:10Z,akis_tetikleme_ms,tepe_yavas_yol_p50,1,3704,ms,1442873 girdi satırı,docker 24 cpu / 15.5 GB,32 dolu batch; en çok durum satırı=60; geç atılan=0
+2026-12-06T13:19:10Z,akis_tetikleme_ms,tepe_yavas_yol_p95,1,5455,ms,1442873 girdi satırı,docker 24 cpu / 15.5 GB,32 dolu batch; en çok durum satırı=60; geç atılan=0
+2026-12-06T13:19:10Z,akis_tetikleme_ms,tepe_yavas_yol_max,1,6865,ms,1442873 girdi satırı,docker 24 cpu / 15.5 GB,32 dolu batch; en çok durum satırı=60; geç atılan=0
+2026-12-08T12:24:35Z,kafka_bolum_dagilim,web-loglari,1,2.6275,en_dolu/ortalama,9017931 mesaj,docker 24 cpu / 15.5 GB,"bölüm başına=[2256951, 3949133, 711199, 932509, 659333, 508806]"
+2026-12-08T12:26:24Z,akis_teslim,patlama_kayip,1,0,mesaj,etiket=ana; konu 9017931 mesaj,docker 24 cpu / 15.5 GB,bronz=9017931
+2026-12-08T12:26:24Z,akis_teslim,patlama_cift_yazim,1,0,mesaj,etiket=ana; konu 9017931 mesaj,docker 24 cpu / 15.5 GB,bronz=9017931
+2026-12-08T12:26:24Z,akis_tekrar,patlama_uretici_tekrari,1,17931,mesaj,etiket=ana; konu 9017931 mesaj,docker 24 cpu / 15.5 GB,"aynı değer iki kez gönderilmiş (üreticinin %0,2 tekrarı) — ES/pencerelerde ayıklanır"
+2026-12-08T12:26:48Z,akis_watermark,patlama_disarida_kalan,1,0,olay,etiket=ana; konu 9017931 mesaj,docker 24 cpu / 15.5 GB,kapsam=7875892 pencere_toplami=7875892 son_kapanan=2026-12-08 12:20:00
+2026-12-08T12:26:48Z,akis_watermark,patlama_disarida_kalan_orani,1,0.0,oran,etiket=ana; konu 9017931 mesaj,docker 24 cpu / 15.5 GB,
+2026-12-08T12:26:55Z,es_sorgu_ms,arama_bot_urun_p50,200,17.5798,ms,log-olaylar 9000000 belge,docker 24 cpu / 15.5 GB,istemci tarafı; 5 ısınma hariç
+2026-12-08T12:26:55Z,es_sorgu_ms,arama_bot_urun_p99,200,21.9696,ms,log-olaylar 9000000 belge,docker 24 cpu / 15.5 GB,istemci tarafı; 5 ısınma hariç
+2026-12-08T12:26:56Z,es_sorgu_ms,toplama_5xx_yol_p50,200,1.7823,ms,log-olaylar 9000000 belge,docker 24 cpu / 15.5 GB,istemci tarafı; 5 ısınma hariç
+2026-12-08T12:26:56Z,es_sorgu_ms,toplama_5xx_yol_p99,200,6.6727,ms,log-olaylar 9000000 belge,docker 24 cpu / 15.5 GB,istemci tarafı; 5 ısınma hariç
+2026-12-08T12:27:05Z,es_sorgu_ms,pano_dakikalik_p50,200,39.0392,ms,log-olaylar 9000000 belge,docker 24 cpu / 15.5 GB,istemci tarafı; 5 ısınma hariç
+2026-12-08T12:27:05Z,es_sorgu_ms,pano_dakikalik_p99,200,76.8192,ms,log-olaylar 9000000 belge,docker 24 cpu / 15.5 GB,istemci tarafı; 5 ısınma hariç
+2026-12-08T12:27:06Z,akis_tetikleme_ms,patlama_bronz_p50,1,8608,ms,9017931 girdi satırı,docker 24 cpu / 15.5 GB,69 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-08T12:27:06Z,akis_tetikleme_ms,patlama_bronz_p95,1,12640,ms,9017931 girdi satırı,docker 24 cpu / 15.5 GB,69 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-08T12:27:06Z,akis_tetikleme_ms,patlama_bronz_max,1,15127,ms,9017931 girdi satırı,docker 24 cpu / 15.5 GB,69 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-08T12:27:06Z,akis_tetikleme_ms,patlama_dakika_sayim_p50,1,11476,ms,9017931 girdi satırı,docker 24 cpu / 15.5 GB,70 dolu batch; en çok durum satırı=2054060; geç atılan=0
+2026-12-08T12:27:06Z,akis_tetikleme_ms,patlama_dakika_sayim_p95,1,17262,ms,9017931 girdi satırı,docker 24 cpu / 15.5 GB,70 dolu batch; en çok durum satırı=2054060; geç atılan=0
+2026-12-08T12:27:06Z,akis_tetikleme_ms,patlama_dakika_sayim_max,1,19973,ms,9017931 girdi satırı,docker 24 cpu / 15.5 GB,70 dolu batch; en çok durum satırı=2054060; geç atılan=0
+2026-12-08T12:27:06Z,akis_tetikleme_ms,patlama_es_olay_p50,1,3226,ms,8936424 girdi satırı,docker 24 cpu / 15.5 GB,395 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-08T12:27:06Z,akis_tetikleme_ms,patlama_es_olay_p95,1,8094,ms,8936424 girdi satırı,docker 24 cpu / 15.5 GB,395 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-08T12:27:06Z,akis_tetikleme_ms,patlama_es_olay_max,1,15790,ms,8936424 girdi satırı,docker 24 cpu / 15.5 GB,395 dolu batch; en çok durum satırı=0; geç atılan=0
+2026-12-08T12:27:06Z,akis_tetikleme_ms,patlama_uyari_p50,1,4523,ms,9017931 girdi satırı,docker 24 cpu / 15.5 GB,406 dolu batch; en çok durum satırı=17; geç atılan=0
+2026-12-08T12:27:06Z,akis_tetikleme_ms,patlama_uyari_p95,1,7129,ms,9017931 girdi satırı,docker 24 cpu / 15.5 GB,406 dolu batch; en çok durum satırı=17; geç atılan=0
+2026-12-08T12:27:06Z,akis_tetikleme_ms,patlama_uyari_max,1,9625,ms,9017931 girdi satırı,docker 24 cpu / 15.5 GB,406 dolu batch; en çok durum satırı=17; geç atılan=0
+2026-12-08T12:27:06Z,akis_tetikleme_ms,patlama_yavas_yol_p50,1,3110,ms,8968768 girdi satırı,docker 24 cpu / 15.5 GB,406 dolu batch; en çok durum satırı=70; geç atılan=0
+2026-12-08T12:27:06Z,akis_tetikleme_ms,patlama_yavas_yol_p95,1,5451,ms,8968768 girdi satırı,docker 24 cpu / 15.5 GB,406 dolu batch; en çok durum satırı=70; geç atılan=0
+2026-12-08T12:27:06Z,akis_tetikleme_ms,patlama_yavas_yol_max,1,9424,ms,8968768 girdi satırı,docker 24 cpu / 15.5 GB,406 dolu batch; en çok durum satırı=70; geç atılan=0
+2026-12-08T12:30:49Z,uyari_ilk_gecikme_s,patlama_p50,1,1.6,s,28 pencere / 692 uyarı satırı,docker 24 cpu / 15.5 GB,pencere sonundan ilk basılışa
+2026-12-08T12:30:49Z,uyari_ilk_gecikme_s,patlama_p95,1,3.7,s,28 pencere / 692 uyarı satırı,docker 24 cpu / 15.5 GB,pencere sonundan ilk basılışa
+2026-12-08T12:30:49Z,uyari_ilk_gecikme_s,patlama_max,1,4.8,s,28 pencere / 692 uyarı satırı,docker 24 cpu / 15.5 GB,pencere sonundan ilk basılışa

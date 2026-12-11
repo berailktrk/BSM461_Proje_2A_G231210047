@@ -1,0 +1,18 @@
+════ delta: 1) tam yazma (sürüm 1) ════
+yazma aşaması 37 s sürdü → ikinci yazmada YAZMA_BASLADI'dan 18 s sonra SIGINT
+════ delta: 2) ikinci yazma (sürüm 2) — yarıda kesiliyor ════
+SIGINT gönderildi (yazma başladıktan 18 s sonra)
+çıkış kodu: 0
+✓ yazma tamamlandı: delta sürüm 2 1796520482.9
+════ parquet: 1) tam yazma (sürüm 1) ════
+yazma aşaması 33 s sürdü → ikinci yazmada YAZMA_BASLADI'dan 16 s sonra SIGINT
+════ parquet: 2) ikinci yazma (sürüm 2) — yarıda kesiliyor ════
+SIGINT gönderildi (yazma başladıktan 16 s sonra)
+çıkış kodu: 0
+✓ yazma tamamlandı: parquet sürüm 2 1796520574.0
+════ 3) kesmeden sonra durum ════
+[kesme_sonrasi] delta    okunabildi · 17,953,404 satır · içindeki yazma sürümleri [2] · diskte 144 .parquet dosyası
+           delta geçmişi: v2 WRITE
+           delta geçmişi: v1 WRITE
+           delta geçmişi: v0 WRITE
+[kesme_sonrasi] parquet  okunabildi · 17,953,404 satır · içindeki yazma sürümleri [2] · diskte 48 .parquet dosyası

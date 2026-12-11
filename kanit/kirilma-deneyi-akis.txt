@@ -1,0 +1,52 @@
+[11:11:20] ════ yeniden başlatma: 2000/s × 240 s, 100. saniyede akış işi SIGKILL ════
+[11:13:31] akış işi öldürüldü (SIGKILL)
+[11:13:52] akış işi aynı checkpoint ile yeniden başlatıldı
+[11:16:02] üretici: → Kafka 'web-loglari' · acks=all · idempotent=açık → Kafka 'web-loglari' konusuna saniyede ~2000 olay · geç oranı 0.01 (en fazla 2 dk) · Ctrl+C ile dur ✓ toplam 480.000 olay 
+    akış işi Kafka'yı boşalttı
+    K1 Kafka mesajı 480993 · bronz satırı 480993 · bronzda farklı (bölüm,ofset) 480993
+       → kayıp 0 · çift yazılan 0
+    K2 kapanmış pencerelerin kapsadığı tekil olay 131510 · dakika_sayim toplamı 131510 → watermark'ın dışarıda bıraktığı 0 (%0.000); zamanı bozuk 0
+[11:17:28] ES log-olaylar belge sayısı: 480000  (tekil olay sayısına eşit olmalı: _id = olay_id)
+[11:17:29] ════ Kafka kesintisi: 2000/s × 180 s, 60. saniyede Kafka 30 s durur ════
+[11:19:02] Kafka durduruldu
+[11:19:33] Kafka başlatıldı
+[11:19:33] ⚠ deney bu noktada yarıda kaldı: Windows oturumu kapandı (bash fork 0xC000026B), Docker Desktop durdu. Kafka senaryosu geçersiz; aşağıda baştan koşuldu.
+[12:22:40] ════ Kafka kesintisi: 2000/s × 180 s, 60. saniyede Kafka 30 s durur ════
+[12:24:13] Kafka durduruldu
+[12:24:43] Kafka başlatıldı
+[12:25:30] ⚠ ikinci deneme de geçersiz: betikteki Kafka hazır-bekleme komutu Git Bash yol dönüşümüne takıldı (MSYS_NO_PATHCONV eksikti), sonsuz döngü. Bulgu: kitin üreticisi Kafka kesintisinde 'BufferError: Local: Queue full' ile çöktü. Düzeltilip baştan koşuldu.
+[13:05:26] ════ Kafka kesintisi: 2000/s × 180 s, 60. saniyede Kafka 30 s durur ════
+[13:06:58] Kafka durduruldu
+[13:07:29] Kafka başlatıldı
+[13:07:44] Kafka yeniden hizmette
+[13:07:48] üretici: %4|1796562357.322|GETPID|rdkafka#producer-1| [thrd:main]: Failed to acquire idempotence PID from broker kafka:29092/1: Broker: Coordinator load in progress: retrying %3|1796562417.326|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.21.0.3:29092 failed: Connection refused (after 0ms in state CONNECT) %3|1796562417.500|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.21.0.3:29092 failed: Connection refused (after 0ms in state CONNECT, 1 identical error(s) suppressed) %3|1796562426.501|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': Name or service not known (after 7941ms in state CONNECT) %3|1796562449.447|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.21.0.3:29092 failed: Connection refused (after 4001ms in state CONNECT) %3|1796562459.447|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.21.0.3:29092 failed: Connection refused (after 0ms in state CONNECT, 1 identical error(s) suppressed) → Kafka 'web-loglari' · acks=all · idempotent=açık → Kafka 'web-loglari' konusuna saniyede ~2000 olay · geç oranı 0.01 (en fazla 2 dk) · Ctrl+C ile dur BufferError: Local: Queue full 
+    akış işi Kafka'yı boşalttı
+    K1 Kafka mesajı 114226 · bronz satırı 114226 · bronzda farklı (bölüm,ofset) 114226
+       → kayıp 0 · çift yazılan 0
+    K2 kapanmış pencerelerin kapsadığı tekil olay 0 · dakika_sayim toplamı 0 → watermark'ın dışarıda bıraktığı 0 (%0.000); zamanı bozuk 0
+[13:08:28] ES log-olaylar belge sayısı: 114000  (tekil olay sayısına eşit olmalı: _id = olay_id)
+[13:08:29] ════ S3 kesintisi: 2000/s × 180 s, 60. saniyede S3 30 s durur ════
+[13:10:10] S3 durduruldu
+[13:10:41] S3 başlatıldı
+[13:10:54] S3 sağlıklı
+[13:11:04] akış işi durumu: ayakta
+[13:12:08] üretici: %4|1796562540.093|GETPID|rdkafka#producer-1| [thrd:main]: Failed to acquire idempotence PID from broker kafka:29092/1: Broker: Coordinator load in progress: retrying → Kafka 'web-loglari' · acks=all · idempotent=açık → Kafka 'web-loglari' konusuna saniyede ~2000 olay · geç oranı 0.01 (en fazla 2 dk) · Ctrl+C ile dur ✓ toplam 360.000 olay 
+    akış işi Kafka'yı boşalttı
+    K1 Kafka mesajı 360743 · bronz satırı 360743 · bronzda farklı (bölüm,ofset) 360743
+       → kayıp 0 · çift yazılan 0
+    K2 kapanmış pencerelerin kapsadığı tekil olay 1445 · dakika_sayim toplamı 1445 → watermark'ın dışarıda bıraktığı 0 (%0.000); zamanı bozuk 0
+[13:13:32] ES log-olaylar belge sayısı: 360000  (tekil olay sayısına eşit olmalı: _id = olay_id)
+[13:13:33] ════ tepe yük: 12000/s × 120 s ════
+[13:16:42] üretici duvar süresi 157 s
+[13:16:42] üretici: → Kafka 'web-loglari' · acks=all · idempotent=açık → Kafka 'web-loglari' konusuna saniyede ~12000 olay · geç oranı 0.01 (en fazla 2 dk) · Ctrl+C ile dur ✓ toplam 1.440.000 olay 
+    akış işi Kafka'yı boşalttı
+    K1 Kafka mesajı 1442873 · bronz satırı 1442873 · bronzda farklı (bölüm,ofset) 1442873
+       → kayıp 0 · çift yazılan 0
+    K2 kapanmış pencerelerin kapsadığı tekil olay 1467 · dakika_sayim toplamı 1467 → watermark'ın dışarıda bıraktığı 0 (%0.000); zamanı bozuk 0
+[13:19:08] ES log-olaylar belge sayısı: 1440000  (tekil olay sayısına eşit olmalı: _id = olay_id)
+    sorgu         batch     girdi  p50 ms  p95 ms  max ms  en çok durum geç atılan
+    bronz             8   1442873    3401    8042    8042             0          0
+    dakika_sayim      8   1442873    7890    9615    9615       1440004          0
+    es_olay          32   1442873    3317    5509    6066             0          0
+    uyari            29   1442873    5619    6705    7158            17          0
+    yavas_yol        32   1442873    3704    5455    6865            60          0

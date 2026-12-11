@@ -1,0 +1,13 @@
+Tue Dec  8 12:29:01 UTC 2026
+bsm461-log-araclar-1 Up 48 minutes
+bsm461-log-elasticsearch-1 Up 48 minutes (healthy)
+bsm461-log-kafka-1 Up 48 minutes (healthy)
+bsm461-log-kibana-1 Up 48 minutes
+bsm461-log-s3-1 Up 48 minutes (healthy)
+bsm461-log-spark-1 Up 48 minutes
+bsm461-log-kibana-1 1.89% 597.1MiB / 15.48GiB
+bsm461-log-elasticsearch-1 0.87% 2.162GiB / 15.48GiB
+bsm461-log-spark-1 0.30% 5.125GiB / 15.48GiB
+bsm461-log-s3-1 0.32% 2.064GiB / 15.48GiB
+bsm461-log-araclar-1 0.00% 23.3MiB / 15.48GiB
+bsm461-log-kafka-1 0.68% 780.8MiB / 15.48GiB

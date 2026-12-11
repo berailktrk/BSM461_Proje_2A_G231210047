@@ -1,0 +1,18 @@
+════ delta: 1) tam yazma (sürüm 1) ════
+════ delta: 2) ikinci yazma (sürüm 2) — dosyalar yazılırken öldürülüyor ════
+değişti: +['part-00000-2bd89cdd-24d6-410a-b415-e7f885f2323d-c000.snappy.parquet', 'part-00001-a81607bc-c50a-4904-9cf3-46b07e637116-c000.snappy.parquet', 'part-00002-72320acf-f65f-4a67-b799-3eeba968a1d3-c000.snappy.parquet'] −[] (toplam 241→249)
+SIGKILL gönderildi (hedef klasör değiştikten 1 s sonra)
+çıkış kodu: 137 (137 = SIGKILL ile öldü)
+════ parquet: 1) tam yazma (sürüm 1) ════
+════ parquet: 2) ikinci yazma (sürüm 2) — dosyalar yazılırken öldürülüyor ════
+değişti: +[] −['_SUCCESS', 'part-00000-4efa2900-af8b-4667-aa10-85e31e7fd678-c000.snappy.parquet', 'part-00001-4efa2900-af8b-4667-aa10-85e31e7fd678-c000.snappy.parquet'] (toplam 50→1)
+SIGKILL gönderildi (hedef klasör değiştikten 1 s sonra)
+çıkış kodu: 137 (137 = SIGKILL ile öldü)
+════ 3) kesmeden sonra durum ════
+[kesme_sonrasi] delta    okunabildi · 17,953,404 satır · içindeki yazma sürümleri [1] · diskte 248 .parquet dosyası
+           delta geçmişi: v4 WRITE
+           delta geçmişi: v3 WRITE
+           delta geçmişi: v2 WRITE
+           delta geçmişi: v1 WRITE
+           delta geçmişi: v0 WRITE
+[kesme_sonrasi] parquet  OKUNAMADI: AnalysisException: [UNABLE_TO_INFER_SCHEMA] Unable to infer schema for Parquet. It must be specified manually. · diskte 0 .parquet dosyası

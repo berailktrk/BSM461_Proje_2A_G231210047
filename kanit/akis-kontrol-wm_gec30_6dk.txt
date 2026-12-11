@@ -1,0 +1,3 @@
+K1 Kafka mesajı 480985 · bronz satırı 480985 · bronzda farklı (bölüm,ofset) 480985
+   → kayıp 0 · çift yazılan 0
+K2 kapanmış pencerelerin kapsadığı tekil olay 142213 · dakika_sayim toplamı 95817 → watermark'ın dışarıda bıraktığı 46396 (%32.624); zamanı bozuk 0

@@ -1,0 +1,80 @@
+# ETL planı: JSON okuma → tekrar ayıklama (Exchange) → ip_bilgisi ile broadcast join
+
+== Physical Plan ==
+AdaptiveSparkPlan (12)
++- Project (11)
+   +- BroadcastHashJoin LeftOuter BuildRight (10)
+      :- HashAggregate (6)
+      :  +- Exchange (5)
+      :     +- HashAggregate (4)
+      :        +- Project (3)
+      :           +- Filter (2)
+      :              +- Scan json  (1)
+      +- BroadcastExchange (9)
+         +- Filter (8)
+            +- Scan csv  (7)
+
+
+(1) Scan json 
+Output [9]: [olay_zamani#0, ip#1, yontem#2, yol#3, durum#4, bayt#5L, sure_ms#6, ajan#7, tarih#8]
+Batched: false
+Location: InMemoryFileIndex [s3a://ham/log]
+PushedFilters: [IsNotNull(olay_zamani), IsNotNull(yol), IsNotNull(durum)]
+ReadSchema: struct<olay_zamani:string,ip:string,yontem:string,yol:string,durum:int,bayt:bigint,sure_ms:double,ajan:string>
+
+(2) Filter
+Input [9]: [olay_zamani#0, ip#1, yontem#2, yol#3, durum#4, bayt#5L, sure_ms#6, ajan#7, tarih#8]
+Condition : (((isnotnull(olay_zamani#0) AND isnotnull(yol#3)) AND isnotnull(durum#4)) AND isnotnull(cast(olay_zamani#0 as timestamp)))
+
+(3) Project
+Output [9]: [olay_zamani#0, ip#1, yontem#2, yol#3, durum#4, bayt#5L, sure_ms#6, ajan#7, cast(olay_zamani#0 as timestamp) AS zaman#18]
+Input [9]: [olay_zamani#0, ip#1, yontem#2, yol#3, durum#4, bayt#5L, sure_ms#6, ajan#7, tarih#8]
+
+(4) HashAggregate
+Input [9]: [olay_zamani#0, ip#1, yontem#2, yol#3, durum#4, bayt#5L, sure_ms#6, ajan#7, zaman#18]
+Keys [8]: [ip#1, bayt#5L, olay_zamani#0, yontem#2, knownfloatingpointnormalized(normalizenanandzero(sure_ms#6)) AS sure_ms#6, durum#4, ajan#7, yol#3]
+Functions [1]: [partial_first(zaman#18, false)]
+Aggregate Attributes [2]: [first#298, valueSet#299]
+Results [10]: [ip#1, bayt#5L, olay_zamani#0, yontem#2, sure_ms#6, durum#4, ajan#7, yol#3, first#300, valueSet#301]
+
+(5) Exchange
+Input [10]: [ip#1, bayt#5L, olay_zamani#0, yontem#2, sure_ms#6, durum#4, ajan#7, yol#3, first#300, valueSet#301]
+Arguments: hashpartitioning(ip#1, bayt#5L, olay_zamani#0, yontem#2, sure_ms#6, durum#4, ajan#7, yol#3, 8), ENSURE_REQUIREMENTS, [plan_id=179]
+
+(6) HashAggregate
+Input [10]: [ip#1, bayt#5L, olay_zamani#0, yontem#2, sure_ms#6, durum#4, ajan#7, yol#3, first#300, valueSet#301]
+Keys [8]: [ip#1, bayt#5L, olay_zamani#0, yontem#2, sure_ms#6, durum#4, ajan#7, yol#3]
+Functions [1]: [first(zaman#18, false)]
+Aggregate Attributes [1]: [first(zaman#18)()#296]
+Results [8]: [ip#1, yontem#2, yol#3, durum#4, bayt#5L, sure_ms#6, ajan#7, first(zaman#18)()#296 AS zaman#297]
+
+(7) Scan csv 
+Output [3]: [ip#172, ulke#173, kurum_turu#174]
+Batched: false
+Location: InMemoryFileIndex [s3a://ham/boyut/log/ip_bilgisi.csv]
+PushedFilters: [IsNotNull(ip)]
+ReadSchema: struct<ip:string,ulke:string,kurum_turu:string>
+
+(8) Filter
+Input [3]: [ip#172, ulke#173, kurum_turu#174]
+Condition : isnotnull(ip#172)
+
+(9) BroadcastExchange
+Input [3]: [ip#172, ulke#173, kurum_turu#174]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=182]
+
+(10) BroadcastHashJoin
+Left keys [1]: [ip#1]
+Right keys [1]: [ip#172]
+Join type: LeftOuter
+Join condition: None
+
+(11) Project
+Output [14]: [yontem#2, yol#3, durum#4, bayt#5L, sure_ms#6, ajan#7, cast(zaman#297 as date) AS tarih#219, zaman#297, ulke#173, kurum_turu#174, CASE WHEN isnotnull(ip#1) THEN substring(sha2(cast(concat(<TUZ-GIZLENDI>, ip#1) as binary), 256), 1, 16) END AS ip_takma#194, hour(zaman#297 + INTERVAL '03' HOUR, Some(Etc/UTC)) AS saat_tr#231, regexp_replace(regexp_replace(yol#3, ^/urun/\d+$, /urun/{id}, 1), ^/api/stok/\d+$, /api/stok/{id}, 1) AS yol_sablon#244, RLIKE(ajan#7, (?i)bot|curl) AS ajan_bot#258]
+Input [11]: [ip#1, yontem#2, yol#3, durum#4, bayt#5L, sure_ms#6, ajan#7, zaman#297, ip#172, ulke#173, kurum_turu#174]
+
+(12) AdaptiveSparkPlan
+Output [14]: [yontem#2, yol#3, durum#4, bayt#5L, sure_ms#6, ajan#7, tarih#219, zaman#297, ulke#173, kurum_turu#174, ip_takma#194, saat_tr#231, yol_sablon#244, ajan_bot#258]
+Arguments: isFinalPlan=false
+
+

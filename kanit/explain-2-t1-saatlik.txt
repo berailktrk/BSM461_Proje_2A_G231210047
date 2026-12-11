@@ -1,0 +1,59 @@
+# T1: saatlik trafik deseni ve bot oranı
+
+== Physical Plan ==
+AdaptiveSparkPlan (9)
++- Sort (8)
+   +- Exchange (7)
+      +- Project (6)
+         +- HashAggregate (5)
+            +- Exchange (4)
+               +- HashAggregate (3)
+                  +- Project (2)
+                     +- Scan parquet  (1)
+
+
+(1) Scan parquet 
+Output [4]: [kurum_turu#56, saat_tr#58, ajan_bot#60, tarih#61]
+Batched: true
+Location: PreparedDeltaFileIndex [s3a://tablolar/log]
+ReadSchema: struct<kurum_turu:string,saat_tr:int,ajan_bot:boolean>
+
+(2) Project
+Output [3]: [kurum_turu#56, saat_tr#58, ajan_bot#60]
+Input [4]: [kurum_turu#56, saat_tr#58, ajan_bot#60, tarih#61]
+
+(3) HashAggregate
+Input [3]: [kurum_turu#56, saat_tr#58, ajan_bot#60]
+Keys [1]: [saat_tr#58]
+Functions [3]: [partial_count(1), partial_sum(cast((ajan_bot#60 OR (kurum_turu#56 = veri-merkezi)) as int)), partial_sum(cast(ajan_bot#60 as int))]
+Aggregate Attributes [3]: [count#1102L, sum#1103L, sum#1104L]
+Results [4]: [saat_tr#58, count#1105L, sum#1106L, sum#1107L]
+
+(4) Exchange
+Input [4]: [saat_tr#58, count#1105L, sum#1106L, sum#1107L]
+Arguments: hashpartitioning(saat_tr#58, 8), ENSURE_REQUIREMENTS, [plan_id=279]
+
+(5) HashAggregate
+Input [4]: [saat_tr#58, count#1105L, sum#1106L, sum#1107L]
+Keys [1]: [saat_tr#58]
+Functions [3]: [count(1), sum(cast((ajan_bot#60 OR (kurum_turu#56 = veri-merkezi)) as int)), sum(cast(ajan_bot#60 as int))]
+Aggregate Attributes [3]: [count(1)#973L, sum(cast((ajan_bot#60 OR (kurum_turu#56 = veri-merkezi)) as int))#975L, sum(cast(ajan_bot#60 as int))#977L]
+Results [4]: [saat_tr#58, count(1)#973L AS istek#974L, sum(cast((ajan_bot#60 OR (kurum_turu#56 = veri-merkezi)) as int))#975L AS bot_istek#976L, sum(cast(ajan_bot#60 as int))#977L AS ajan_bot_istek#978L]
+
+(6) Project
+Output [6]: [saat_tr#58, istek#974L, bot_istek#976L, ajan_bot_istek#978L, round((cast(istek#974L as double) / 14.0), 1) AS gunluk_ort_istek#983, round((cast(bot_istek#976L as double) / cast(istek#974L as double)), 4) AS bot_orani#989]
+Input [4]: [saat_tr#58, istek#974L, bot_istek#976L, ajan_bot_istek#978L]
+
+(7) Exchange
+Input [6]: [saat_tr#58, istek#974L, bot_istek#976L, ajan_bot_istek#978L, gunluk_ort_istek#983, bot_orani#989]
+Arguments: rangepartitioning(saat_tr#58 ASC NULLS FIRST, 8), ENSURE_REQUIREMENTS, [plan_id=283]
+
+(8) Sort
+Input [6]: [saat_tr#58, istek#974L, bot_istek#976L, ajan_bot_istek#978L, gunluk_ort_istek#983, bot_orani#989]
+Arguments: [saat_tr#58 ASC NULLS FIRST], true, 0
+
+(9) AdaptiveSparkPlan
+Output [6]: [saat_tr#58, istek#974L, bot_istek#976L, ajan_bot_istek#978L, gunluk_ort_istek#983, bot_orani#989]
+Arguments: isFinalPlan=false
+
+

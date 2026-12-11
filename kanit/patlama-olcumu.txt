@@ -1,0 +1,28 @@
+[11:41:28] yığın hazır; akış işi sıfırlanıyor (ana)
+✓ 7 nesne içe aktarıldı → http://localhost:5601/app/dashboards#/view/pano-web-log
+[11:50:02] akış + üretici: hiz 6000 × 1500 s
+akış işi hazır; üretici: --hiz 6000 --sure 1500 
+→ Kafka 'web-loglari' · acks=all · idempotent=açık
+→ Kafka 'web-loglari' konusuna saniyede ~6000 olay · geç oranı 0.01 (en fazla 2 dk) · Ctrl+C ile dur
+✓ toplam 9.000.000 olay
+duvar_suresi_s=2044
+'web-loglari' 6 bölüm, 9017931 mesaj: [2256951, 3949133, 711199, 932509, 659333, 508806]  en dolu/ort = 2.63
+    akış işi Kafka'yı boşalttı
+    K1 Kafka mesajı 9017931 · bronz satırı 9017931 · bronzda farklı (bölüm,ofset) 9017931
+       → kayıp 0 · çift yazılan 0
+    K2 kapanmış pencerelerin kapsadığı tekil olay 7875892 · dakika_sayim toplamı 7875892 → watermark'ın dışarıda bıraktığı 0 (%0.000); zamanı bozuk 0
+[12:26:49] uyarılar (ilk ve son):
+🔴 UYARI batch=5 pencere 11:46:00–11:51:00 5xx oranı 0.229 > 0.18 (17935/78216) basıldı 11:51:02 gecikme_s=2.1
+🔴 UYARI batch=303 pencere 12:09:00–12:14:00 5xx oranı 0.230 > 0.18 (288680/1252417) basıldı 12:16:01 gecikme_s=121.4
+[12:26:49] uyarı sayısı: 692
+arama_bot_urun: p50 17.6 ms · p99 22.0 ms · max 22.1 ms · ES took p99 20 ms
+toplama_5xx_yol: p50 1.8 ms · p99 6.7 ms · max 7.4 ms · ES took p99 3 ms
+pano_dakikalik: p50 39.0 ms · p99 76.8 ms · max 89.4 ms · ES took p99 66 ms
+→ kanit/es-sorgular.txt
+sorgu         batch     girdi  p50 ms  p95 ms  max ms  en çok durum geç atılan
+bronz            69   9017931    8608   12640   15127             0          0
+dakika_sayim     70   9017931   11476   17262   19973       2054060          0
+es_olay         395   8936424    3226    8094   15790             0          0
+uyari           406   9017931    4523    7129    9625            17          0
+yavas_yol       406   8968768    3110    5451    9424            70          0
+[12:27:06] bitti — Kibana görüntüsü için yığın ayakta bırakıldı; kilit log'de

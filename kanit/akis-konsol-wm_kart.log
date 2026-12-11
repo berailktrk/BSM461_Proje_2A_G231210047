@@ -1,0 +1,93 @@
+01:50:18 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+01:50:18 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+01:50:19 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+01:50:19 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+01:50:20 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+01:50:25 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5728 milliseconds
+01:50:27 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7190 milliseconds
+01:50:30 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5554 milliseconds
+🔴 UYARI batch=2 pencere 01:45:30–01:50:30 5xx oranı 0.230 > 0.18 (2761/12022)
+01:50:40 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5138 milliseconds
+🔴 UYARI batch=3 pencere 01:45:30–01:50:30 5xx oranı 0.229 > 0.18 (2768/12093)
+01:50:41 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6083 milliseconds
+🔴 UYARI batch=4 pencere 01:45:30–01:50:30 5xx oranı 0.227 > 0.18 (2776/12213)
+01:50:46 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5646 milliseconds
+🔴 UYARI batch=5 pencere 01:45:30–01:50:30 5xx oranı 0.227 > 0.18 (2788/12304)
+01:50:53 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6843 milliseconds
+🔴 UYARI batch=6 pencere 01:45:30–01:50:30 5xx oranı 0.225 > 0.18 (2796/12448)
+01:50:59 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5683 milliseconds
+🔴 UYARI batch=7 pencere 01:45:30–01:50:30 5xx oranı 0.223 > 0.18 (2804/12548)
+01:51:05 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5799 milliseconds
+🔴 UYARI batch=8 pencere 01:46:00–01:51:00 5xx oranı 0.229 > 0.18 (15640/68237)
+🔴 UYARI batch=8 pencere 01:45:30–01:50:30 5xx oranı 0.222 > 0.18 (2817/12670)
+01:51:10 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5874 milliseconds
+🔴 UYARI batch=9 pencere 01:46:00–01:51:00 5xx oranı 0.229 > 0.18 (15647/68346)
+🔴 UYARI batch=9 pencere 01:45:30–01:50:30 5xx oranı 0.221 > 0.18 (2824/12768)
+🔴 UYARI batch=10 pencere 01:46:00–01:51:00 5xx oranı 0.229 > 0.18 (15658/68434)
+🔴 UYARI batch=10 pencere 01:45:30–01:50:30 5xx oranı 0.220 > 0.18 (2832/12844)
+01:51:20 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5322 milliseconds
+🔴 UYARI batch=11 pencere 01:46:00–01:51:00 5xx oranı 0.229 > 0.18 (15671/68541)
+🔴 UYARI batch=11 pencere 01:45:30–01:50:30 5xx oranı 0.220 > 0.18 (2841/12929)
+🔴 UYARI batch=12 pencere 01:46:00–01:51:00 5xx oranı 0.229 > 0.18 (15684/68627)
+🔴 UYARI batch=12 pencere 01:45:30–01:50:30 5xx oranı 0.219 > 0.18 (2848/12994)
+🔴 UYARI batch=13 pencere 01:46:00–01:51:00 5xx oranı 0.228 > 0.18 (15699/68720)
+🔴 UYARI batch=13 pencere 01:45:30–01:50:30 5xx oranı 0.219 > 0.18 (2856/13064)
+01:51:36 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6003 milliseconds
+01:51:36 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6844 milliseconds
+🔴 UYARI batch=14 pencere 01:46:00–01:51:00 5xx oranı 0.228 > 0.18 (15714/68839)
+🔴 UYARI batch=14 pencere 01:45:30–01:50:30 5xx oranı 0.218 > 0.18 (2861/13143)
+🔴 UYARI batch=15 pencere 01:46:00–01:51:00 5xx oranı 0.228 > 0.18 (15729/68922)
+🔴 UYARI batch=15 pencere 01:45:30–01:50:30 5xx oranı 0.217 > 0.18 (2870/13198)
+01:51:51 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5616 milliseconds
+🔴 UYARI batch=16 pencere 01:46:00–01:51:00 5xx oranı 0.228 > 0.18 (15740/68999)
+🔴 UYARI batch=16 pencere 01:45:30–01:50:30 5xx oranı 0.217 > 0.18 (2873/13240)
+01:51:52 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7597 milliseconds
+🔴 UYARI batch=17 pencere 01:46:00–01:51:00 5xx oranı 0.228 > 0.18 (15764/69132)
+🔴 UYARI batch=17 pencere 01:45:30–01:50:30 5xx oranı 0.217 > 0.18 (2885/13316)
+🔴 UYARI batch=18 pencere 01:46:00–01:51:00 5xx oranı 0.228 > 0.18 (15774/69192)
+🔴 UYARI batch=18 pencere 01:45:30–01:50:30 5xx oranı 0.217 > 0.18 (2890/13348)
+🔴 UYARI batch=19 pencere 01:46:00–01:51:00 5xx oranı 0.228 > 0.18 (15794/69255)
+🔴 UYARI batch=19 pencere 01:45:30–01:50:30 5xx oranı 0.217 > 0.18 (2901/13381)
+01:52:06 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6418 milliseconds
+🔴 UYARI batch=20 pencere 01:46:00–01:51:00 5xx oranı 0.228 > 0.18 (15806/69294)
+🔴 UYARI batch=20 pencere 01:45:30–01:50:30 5xx oranı 0.217 > 0.18 (2909/13405)
+01:52:11 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6449 milliseconds
+🔴 UYARI batch=21 pencere 01:46:00–01:51:00 5xx oranı 0.228 > 0.18 (15824/69375)
+🔴 UYARI batch=21 pencere 01:45:30–01:50:30 5xx oranı 0.217 > 0.18 (2914/13437)
+01:52:17 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5775 milliseconds
+🔴 UYARI batch=22 pencere 01:46:00–01:51:00 5xx oranı 0.228 > 0.18 (15840/69443)
+🔴 UYARI batch=22 pencere 01:45:30–01:50:30 5xx oranı 0.217 > 0.18 (2919/13460)
+01:52:22 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5711 milliseconds
+🔴 UYARI batch=23 pencere 01:46:00–01:51:00 5xx oranı 0.228 > 0.18 (15851/69493)
+🔴 UYARI batch=23 pencere 01:45:30–01:50:30 5xx oranı 0.217 > 0.18 (2921/13472)
+01:52:28 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5752 milliseconds
+🔴 UYARI batch=24 pencere 01:46:00–01:51:00 5xx oranı 0.228 > 0.18 (15861/69545)
+🔴 UYARI batch=24 pencere 01:45:30–01:50:30 5xx oranı 0.217 > 0.18 (2923/13479)
+01:52:34 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5718 milliseconds
+01:52:37 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7662 milliseconds
+🔴 UYARI batch=25 pencere 01:46:00–01:51:00 5xx oranı 0.228 > 0.18 (15871/69581)
+🔴 UYARI batch=26 pencere 01:46:00–01:51:00 5xx oranı 0.228 > 0.18 (15876/69603)
+🔴 UYARI batch=27 pencere 01:46:00–01:51:00 5xx oranı 0.228 > 0.18 (15882/69620)
+01:52:48 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5612 milliseconds
+🔴 UYARI batch=28 pencere 01:46:00–01:51:00 5xx oranı 0.228 > 0.18 (15882/69624)
+🔴 UYARI batch=29 pencere 01:46:00–01:51:00 5xx oranı 0.228 > 0.18 (15885/69636)
+🔴 UYARI batch=30 pencere 01:46:00–01:51:00 5xx oranı 0.228 > 0.18 (15885/69641)
+🔴 UYARI batch=31 pencere 01:46:00–01:51:00 5xx oranı 0.228 > 0.18 (15887/69645)
+01:53:05 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5894 milliseconds
+01:53:11 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6837 milliseconds
+01:53:22 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5726 milliseconds
+01:53:40 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5372 milliseconds
+01:53:41 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6380 milliseconds
+01:53:46 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5780 milliseconds
+01:53:51 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5800 milliseconds
+01:53:51 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5756 milliseconds
+01:54:05 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5516 milliseconds
+01:54:11 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5958 milliseconds
+01:54:16 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5473 milliseconds
+01:54:22 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5815 milliseconds
+01:54:28 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5612 milliseconds
+01:54:34 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5752 milliseconds
+01:54:39 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5763 milliseconds
+01:54:45 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5247 milliseconds
+01:54:45 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5782 milliseconds
+01:54:50 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5249 milliseconds

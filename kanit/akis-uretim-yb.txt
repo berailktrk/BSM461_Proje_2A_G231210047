@@ -1,0 +1,3 @@
+→ Kafka 'web-loglari' · acks=all · idempotent=açık
+→ Kafka 'web-loglari' konusuna saniyede ~2000 olay · geç oranı 0.01 (en fazla 2 dk) · Ctrl+C ile dur
+✓ toplam 480.000 olay

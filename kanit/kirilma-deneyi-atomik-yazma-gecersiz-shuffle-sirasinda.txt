@@ -1,0 +1,17 @@
+════ delta: 1) tam yazma (sürüm 1) ════
+yazma aşaması 38 s sürdü → ikinci yazmada YAZMA_BASLADI'dan 19 s sonra SIGKILL
+════ delta: 2) ikinci yazma (sürüm 2) — yarıda kesiliyor ════
+SIGKILL gönderildi (yazma başladıktan 19 s sonra)
+çıkış kodu: 137 (137 = SIGKILL ile öldü)
+════ parquet: 1) tam yazma (sürüm 1) ════
+yazma aşaması 34 s sürdü → ikinci yazmada YAZMA_BASLADI'dan 17 s sonra SIGKILL
+════ parquet: 2) ikinci yazma (sürüm 2) — yarıda kesiliyor ════
+SIGKILL gönderildi (yazma başladıktan 17 s sonra)
+çıkış kodu: 137 (137 = SIGKILL ile öldü)
+════ 3) kesmeden sonra durum ════
+[kesme_sonrasi] delta    okunabildi · 17,953,404 satır · içindeki yazma sürümleri [1] · diskte 192 .parquet dosyası
+           delta geçmişi: v3 WRITE
+           delta geçmişi: v2 WRITE
+           delta geçmişi: v1 WRITE
+           delta geçmişi: v0 WRITE
+[kesme_sonrasi] parquet  okunabildi · 17,953,404 satır · içindeki yazma sürümleri [1] · diskte 48 .parquet dosyası

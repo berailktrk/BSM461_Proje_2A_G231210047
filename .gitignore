@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+spark-warehouse/
+.gizli/
+.spark-olaylar/
+__pycache__/
+rapor/*.docx
+rapor/*.pdf
+rapor/imza/

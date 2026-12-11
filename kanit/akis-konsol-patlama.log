@@ -1,0 +1,961 @@
+11:50:25 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+11:50:26 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+11:50:26 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+11:50:27 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+11:50:27 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+11:50:32 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6013 milliseconds
+11:50:34 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7414 milliseconds
+11:50:42 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 9466 milliseconds
+11:50:44 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 9437 milliseconds
+11:50:47 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 12059 milliseconds
+11:50:53 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 9303 milliseconds
+11:50:55 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 9495 milliseconds
+11:51:00 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5109 milliseconds
+11:51:02 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 15792 milliseconds
+🔴 UYARI batch=5 pencere 11:46:00–11:51:00 5xx oranı 0.229 > 0.18 (17935/78216) basıldı 11:51:02 gecikme_s=2.1
+🔴 UYARI batch=6 pencere 11:46:00–11:51:00 5xx oranı 0.229 > 0.18 (17948/78355) basıldı 11:51:06 gecikme_s=6.3
+🔴 UYARI batch=7 pencere 11:46:00–11:51:00 5xx oranı 0.229 > 0.18 (17963/78528) basıldı 11:51:10 gecikme_s=10.8
+11:51:16 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 13989 milliseconds
+11:51:16 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5077 milliseconds
+🔴 UYARI batch=8 pencere 11:46:00–11:51:00 5xx oranı 0.228 > 0.18 (17985/78716) basıldı 11:51:15 gecikme_s=15.4
+🔴 UYARI batch=9 pencere 11:46:00–11:51:00 5xx oranı 0.228 > 0.18 (18010/78904) basıldı 11:51:20 gecikme_s=20.4
+11:51:24 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7551 milliseconds
+🔴 UYARI batch=10 pencere 11:46:00–11:51:00 5xx oranı 0.228 > 0.18 (18040/79116) basıldı 11:51:25 gecikme_s=25.5
+11:51:29 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5406 milliseconds
+11:51:35 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5955 milliseconds
+🔴 UYARI batch=11 pencere 11:46:00–11:51:00 5xx oranı 0.228 > 0.18 (18078/79339) basıldı 11:51:33 gecikme_s=33.9
+11:51:36 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6848 milliseconds
+🔴 UYARI batch=12 pencere 11:46:00–11:51:00 5xx oranı 0.228 > 0.18 (18126/79598) basıldı 11:51:37 gecikme_s=37.2
+🔴 UYARI batch=13 pencere 11:46:00–11:51:00 5xx oranı 0.228 > 0.18 (18155/79772) basıldı 11:51:41 gecikme_s=41.2
+🔴 UYARI batch=14 pencere 11:46:00–11:51:00 5xx oranı 0.227 > 0.18 (18190/79970) basıldı 11:51:45 gecikme_s=45.2
+11:51:50 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5691 milliseconds
+🔴 UYARI batch=15 pencere 11:46:00–11:51:00 5xx oranı 0.227 > 0.18 (18224/80155) basıldı 11:51:50 gecikme_s=50.2
+🔴 UYARI batch=16 pencere 11:46:00–11:51:00 5xx oranı 0.227 > 0.18 (18263/80349) basıldı 11:51:56 gecikme_s=56.2
+🔴 UYARI batch=17 pencere 11:46:00–11:51:00 5xx oranı 0.227 > 0.18 (18300/80508) basıldı 11:52:01 gecikme_s=61.4
+11:52:05 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5447 milliseconds
+🔴 UYARI batch=18 pencere 11:46:00–11:51:00 5xx oranı 0.227 > 0.18 (18318/80629) basıldı 11:52:05 gecikme_s=65.8
+🔴 UYARI batch=19 pencere 11:46:00–11:51:00 5xx oranı 0.227 > 0.18 (18357/80754) basıldı 11:52:10 gecikme_s=70.2
+🔴 UYARI batch=20 pencere 11:46:00–11:51:00 5xx oranı 0.227 > 0.18 (18383/80881) basıldı 11:52:15 gecikme_s=75.2
+🔴 UYARI batch=21 pencere 11:46:00–11:51:00 5xx oranı 0.227 > 0.18 (18406/81010) basıldı 11:52:21 gecikme_s=81.2
+11:52:25 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5620 milliseconds
+🔴 UYARI batch=22 pencere 11:46:00–11:51:00 5xx oranı 0.227 > 0.18 (18444/81146) basıldı 11:52:25 gecikme_s=85.8
+🔴 UYARI batch=23 pencere 11:46:00–11:51:00 5xx oranı 0.227 > 0.18 (18464/81215) basıldı 11:52:30 gecikme_s=90.3
+11:52:35 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5508 milliseconds
+🔴 UYARI batch=24 pencere 11:46:00–11:51:00 5xx oranı 0.227 > 0.18 (18484/81283) basıldı 11:52:36 gecikme_s=96.3
+🔴 UYARI batch=25 pencere 11:46:00–11:51:00 5xx oranı 0.227 > 0.18 (18504/81346) basıldı 11:52:42 gecikme_s=102.2
+11:52:45 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5734 milliseconds
+🔴 UYARI batch=26 pencere 11:46:00–11:51:00 5xx oranı 0.227 > 0.18 (18515/81389) basıldı 11:52:46 gecikme_s=106.0
+🔴 UYARI batch=27 pencere 11:46:00–11:51:00 5xx oranı 0.228 > 0.18 (18523/81412) basıldı 11:52:50 gecikme_s=110.2
+🔴 UYARI batch=28 pencere 11:46:00–11:51:00 5xx oranı 0.227 > 0.18 (18524/81427) basıldı 11:52:55 gecikme_s=115.2
+🔴 UYARI batch=29 pencere 11:46:00–11:51:00 5xx oranı 0.227 > 0.18 (18525/81434) basıldı 11:53:01 gecikme_s=121.3
+11:53:05 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5427 milliseconds
+11:53:35 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5188 milliseconds
+11:53:35 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5199 milliseconds
+11:53:37 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7362 milliseconds
+11:53:50 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5387 milliseconds
+11:54:08 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 8096 milliseconds
+11:54:11 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6811 milliseconds
+11:54:20 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5514 milliseconds
+11:54:20 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5572 milliseconds
+11:54:25 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5168 milliseconds
+11:54:30 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5364 milliseconds
+11:54:37 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7962 milliseconds
+11:54:44 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6053 milliseconds
+11:55:06 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6538 milliseconds
+11:55:07 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7403 milliseconds
+11:55:13 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6421 milliseconds
+11:55:24 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5836 milliseconds
+11:55:38 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 8359 milliseconds
+11:55:40 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5016 milliseconds
+11:55:40 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5090 milliseconds
+11:55:44 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6001 milliseconds
+11:55:46 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6850 milliseconds
+11:55:52 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5360 milliseconds
+11:56:02 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5897 milliseconds
+11:56:07 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7377 milliseconds
+11:56:08 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6133 milliseconds
+11:56:10 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5133 milliseconds
+11:56:14 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5862 milliseconds
+11:56:15 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 8049 milliseconds
+11:56:23 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5738 milliseconds
+11:56:36 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6046 milliseconds
+11:56:40 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5064 milliseconds
+11:56:41 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5311 milliseconds
+11:56:43 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 8700 milliseconds
+11:56:55 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5915 milliseconds
+11:57:06 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6418 milliseconds
+11:57:06 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6444 milliseconds
+11:57:10 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5417 milliseconds
+11:57:26 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6975 milliseconds
+11:57:41 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6137 milliseconds
+11:57:42 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7115 milliseconds
+11:57:50 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5086 milliseconds
+11:58:05 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5212 milliseconds
+11:58:35 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5263 milliseconds
+11:58:37 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7976 milliseconds
+11:58:40 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5424 milliseconds
+11:58:44 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6549 milliseconds
+11:59:06 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6917 milliseconds
+11:59:25 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5943 milliseconds
+11:59:35 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5205 milliseconds
+11:59:40 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5186 milliseconds
+11:59:40 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5216 milliseconds
+11:59:41 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6159 milliseconds
+11:59:46 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5221 milliseconds
+11:59:56 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6859 milliseconds
+12:00:06 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6290 milliseconds
+12:00:09 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 9121 milliseconds
+12:00:12 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5952 milliseconds
+12:00:14 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5102 milliseconds
+12:00:37 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7169 milliseconds
+12:00:38 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 8532 milliseconds
+12:00:44 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5912 milliseconds
+12:00:45 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5582 milliseconds
+12:01:01 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6660 milliseconds
+🔴 UYARI batch=125 pencere 11:56:00–12:01:00 5xx oranı 0.190 > 0.18 (235640/1241535) basıldı 12:01:02 gecikme_s=2.2
+12:01:09 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 9705 milliseconds
+12:01:10 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5390 milliseconds
+🔴 UYARI batch=126 pencere 11:56:00–12:01:00 5xx oranı 0.190 > 0.18 (235704/1241714) basıldı 12:01:07 gecikme_s=7.2
+12:01:12 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6319 milliseconds
+🔴 UYARI batch=127 pencere 11:56:00–12:01:00 5xx oranı 0.190 > 0.18 (235793/1241901) basıldı 12:01:12 gecikme_s=12.9
+🔴 UYARI batch=128 pencere 11:56:00–12:01:00 5xx oranı 0.190 > 0.18 (235839/1242012) basıldı 12:01:16 gecikme_s=16.3
+🔴 UYARI batch=129 pencere 11:56:00–12:01:00 5xx oranı 0.190 > 0.18 (235928/1242237) basıldı 12:01:21 gecikme_s=21.4
+🔴 UYARI batch=130 pencere 11:56:00–12:01:00 5xx oranı 0.190 > 0.18 (236005/1242390) basıldı 12:01:26 gecikme_s=26.2
+🔴 UYARI batch=131 pencere 11:56:30–12:01:30 5xx oranı 0.263 > 0.18 (326307/1241303) basıldı 12:01:30 gecikme_s=0.3
+🔴 UYARI batch=131 pencere 11:56:00–12:01:00 5xx oranı 0.190 > 0.18 (236140/1242622) basıldı 12:01:30 gecikme_s=30.3
+12:01:35 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5364 milliseconds
+12:01:35 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5943 milliseconds
+🔴 UYARI batch=132 pencere 11:56:30–12:01:30 5xx oranı 0.263 > 0.18 (326408/1241491) basıldı 12:01:35 gecikme_s=5.7
+🔴 UYARI batch=132 pencere 11:56:00–12:01:00 5xx oranı 0.190 > 0.18 (236240/1242807) basıldı 12:01:35 gecikme_s=35.7
+12:01:41 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5627 milliseconds
+🔴 UYARI batch=133 pencere 11:56:30–12:01:30 5xx oranı 0.263 > 0.18 (326504/1241646) basıldı 12:01:41 gecikme_s=11.4
+🔴 UYARI batch=133 pencere 11:56:00–12:01:00 5xx oranı 0.190 > 0.18 (236327/1242946) basıldı 12:01:41 gecikme_s=41.4
+12:01:46 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6975 milliseconds
+🔴 UYARI batch=134 pencere 11:56:30–12:01:30 5xx oranı 0.263 > 0.18 (326708/1241948) basıldı 12:01:47 gecikme_s=17.2
+🔴 UYARI batch=134 pencere 11:56:00–12:01:00 5xx oranı 0.190 > 0.18 (236478/1243182) basıldı 12:01:47 gecikme_s=47.2
+🔴 UYARI batch=135 pencere 11:56:30–12:01:30 5xx oranı 0.263 > 0.18 (326818/1242104) basıldı 12:01:51 gecikme_s=21.2
+🔴 UYARI batch=135 pencere 11:56:00–12:01:00 5xx oranı 0.190 > 0.18 (236569/1243314) basıldı 12:01:51 gecikme_s=51.2
+12:01:55 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5643 milliseconds
+🔴 UYARI batch=136 pencere 11:56:30–12:01:30 5xx oranı 0.263 > 0.18 (327014/1242374) basıldı 12:01:55 gecikme_s=25.8
+🔴 UYARI batch=136 pencere 11:56:00–12:01:00 5xx oranı 0.190 > 0.18 (236709/1243514) basıldı 12:01:55 gecikme_s=55.8
+12:02:05 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5453 milliseconds
+🔴 UYARI batch=137 pencere 11:56:30–12:01:30 5xx oranı 0.263 > 0.18 (327204/1242618) basıldı 12:02:04 gecikme_s=34.8
+🔴 UYARI batch=137 pencere 11:56:00–12:01:00 5xx oranı 0.190 > 0.18 (236839/1243682) basıldı 12:02:04 gecikme_s=64.8
+🔴 UYARI batch=137 pencere 11:57:00–12:02:00 5xx oranı 0.340 > 0.18 (421931/1241341) basıldı 12:02:04 gecikme_s=4.8
+12:02:09 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 9403 milliseconds
+12:02:13 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 8087 milliseconds
+🔴 UYARI batch=138 pencere 11:56:30–12:01:30 5xx oranı 0.263 > 0.18 (327469/1242937) basıldı 12:02:10 gecikme_s=40.1
+🔴 UYARI batch=138 pencere 11:56:00–12:01:00 5xx oranı 0.191 > 0.18 (237017/1243898) basıldı 12:02:10 gecikme_s=70.1
+🔴 UYARI batch=138 pencere 11:57:00–12:02:00 5xx oranı 0.340 > 0.18 (422203/1241673) basıldı 12:02:10 gecikme_s=10.1
+🔴 UYARI batch=139 pencere 11:56:30–12:01:30 5xx oranı 0.264 > 0.18 (327560/1243059) basıldı 12:02:13 gecikme_s=43.5
+🔴 UYARI batch=139 pencere 11:56:00–12:01:00 5xx oranı 0.191 > 0.18 (237072/1243971) basıldı 12:02:13 gecikme_s=73.5
+🔴 UYARI batch=139 pencere 11:57:00–12:02:00 5xx oranı 0.340 > 0.18 (422307/1241810) basıldı 12:02:13 gecikme_s=13.5
+🔴 UYARI batch=140 pencere 11:56:30–12:01:30 5xx oranı 0.264 > 0.18 (327602/1243109) basıldı 12:02:15 gecikme_s=45.5
+🔴 UYARI batch=140 pencere 11:56:00–12:01:00 5xx oranı 0.191 > 0.18 (237100/1244006) basıldı 12:02:15 gecikme_s=75.5
+🔴 UYARI batch=140 pencere 11:57:00–12:02:00 5xx oranı 0.340 > 0.18 (422354/1241868) basıldı 12:02:15 gecikme_s=15.5
+🔴 UYARI batch=141 pencere 11:56:30–12:01:30 5xx oranı 0.264 > 0.18 (327744/1243297) basıldı 12:02:21 gecikme_s=51.4
+🔴 UYARI batch=141 pencere 11:56:00–12:01:00 5xx oranı 0.191 > 0.18 (237179/1244111) basıldı 12:02:21 gecikme_s=81.4
+🔴 UYARI batch=141 pencere 11:57:00–12:02:00 5xx oranı 0.340 > 0.18 (422541/1242106) basıldı 12:02:21 gecikme_s=21.4
+12:02:26 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6293 milliseconds
+🔴 UYARI batch=142 pencere 11:56:30–12:01:30 5xx oranı 0.264 > 0.18 (327884/1243473) basıldı 12:02:26 gecikme_s=56.6
+🔴 UYARI batch=142 pencere 11:56:00–12:01:00 5xx oranı 0.191 > 0.18 (237262/1244210) basıldı 12:02:26 gecikme_s=86.6
+🔴 UYARI batch=142 pencere 11:57:00–12:02:00 5xx oranı 0.340 > 0.18 (422730/1242341) basıldı 12:02:26 gecikme_s=26.6
+12:02:35 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5020 milliseconds
+12:02:36 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6386 milliseconds
+🔴 UYARI batch=143 pencere 11:56:30–12:01:30 5xx oranı 0.264 > 0.18 (327971/1243587) basıldı 12:02:32 gecikme_s=62.5
+🔴 UYARI batch=143 pencere 11:56:00–12:01:00 5xx oranı 0.191 > 0.18 (237306/1244270) basıldı 12:02:32 gecikme_s=92.5
+🔴 UYARI batch=143 pencere 11:57:30–12:02:30 5xx oranı 0.415 > 0.18 (513126/1235273) basıldı 12:02:32 gecikme_s=2.5
+🔴 UYARI batch=143 pencere 11:57:00–12:02:00 5xx oranı 0.340 > 0.18 (422865/1242516) basıldı 12:02:32 gecikme_s=32.5
+12:02:37 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7757 milliseconds
+🔴 UYARI batch=144 pencere 11:56:30–12:01:30 5xx oranı 0.264 > 0.18 (328146/1243794) basıldı 12:02:38 gecikme_s=68.2
+🔴 UYARI batch=144 pencere 11:56:00–12:01:00 5xx oranı 0.191 > 0.18 (237395/1244378) basıldı 12:02:38 gecikme_s=98.2
+🔴 UYARI batch=144 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (513399/1235604) basıldı 12:02:38 gecikme_s=8.2
+🔴 UYARI batch=144 pencere 11:57:00–12:02:00 5xx oranı 0.340 > 0.18 (423126/1242833) basıldı 12:02:38 gecikme_s=38.2
+12:02:43 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6191 milliseconds
+🔴 UYARI batch=145 pencere 11:56:30–12:01:30 5xx oranı 0.264 > 0.18 (328249/1243925) basıldı 12:02:44 gecikme_s=74.1
+🔴 UYARI batch=145 pencere 11:56:00–12:01:00 5xx oranı 0.191 > 0.18 (237434/1244431) basıldı 12:02:44 gecikme_s=104.1
+🔴 UYARI batch=145 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (513613/1235862) basıldı 12:02:44 gecikme_s=14.1
+🔴 UYARI batch=145 pencere 11:57:00–12:02:00 5xx oranı 0.341 > 0.18 (423311/1243058) basıldı 12:02:44 gecikme_s=44.1
+🔴 UYARI batch=146 pencere 11:56:30–12:01:30 5xx oranı 0.264 > 0.18 (328340/1244042) basıldı 12:02:48 gecikme_s=78.6
+🔴 UYARI batch=146 pencere 11:56:00–12:01:00 5xx oranı 0.191 > 0.18 (237466/1244474) basıldı 12:02:48 gecikme_s=108.6
+🔴 UYARI batch=146 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (513802/1236100) basıldı 12:02:48 gecikme_s=18.6
+🔴 UYARI batch=146 pencere 11:57:00–12:02:00 5xx oranı 0.341 > 0.18 (423456/1243242) basıldı 12:02:48 gecikme_s=48.6
+🔴 UYARI batch=147 pencere 11:56:30–12:01:30 5xx oranı 0.264 > 0.18 (328376/1244091) basıldı 12:02:51 gecikme_s=81.4
+🔴 UYARI batch=147 pencere 11:56:00–12:01:00 5xx oranı 0.191 > 0.18 (237476/1244486) basıldı 12:02:51 gecikme_s=111.4
+🔴 UYARI batch=147 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (513909/1236235) basıldı 12:02:51 gecikme_s=21.4
+🔴 UYARI batch=147 pencere 11:57:00–12:02:00 5xx oranı 0.341 > 0.18 (423526/1243335) basıldı 12:02:51 gecikme_s=51.4
+🔴 UYARI batch=148 pencere 11:56:30–12:01:30 5xx oranı 0.264 > 0.18 (328462/1244199) basıldı 12:02:56 gecikme_s=86.1
+🔴 UYARI batch=148 pencere 11:56:00–12:01:00 5xx oranı 0.191 > 0.18 (237499/1244512) basıldı 12:02:56 gecikme_s=116.1
+🔴 UYARI batch=148 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (514118/1236495) basıldı 12:02:56 gecikme_s=26.1
+🔴 UYARI batch=148 pencere 11:57:00–12:02:00 5xx oranı 0.341 > 0.18 (423692/1243537) basıldı 12:02:56 gecikme_s=56.1
+12:03:05 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5500 milliseconds
+🔴 UYARI batch=149 pencere 11:56:30–12:01:30 5xx oranı 0.264 > 0.18 (328517/1244267) basıldı 12:03:02 gecikme_s=92.9
+🔴 UYARI batch=149 pencere 11:56:00–12:01:00 5xx oranı 0.191 > 0.18 (237505/1244519) basıldı 12:03:02 gecikme_s=122.9
+🔴 UYARI batch=149 pencere 11:58:00–12:03:00 5xx oranı 0.494 > 0.18 (613782/1241412) basıldı 12:03:02 gecikme_s=2.9
+🔴 UYARI batch=149 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (514252/1236664) basıldı 12:03:02 gecikme_s=32.9
+🔴 UYARI batch=149 pencere 11:57:00–12:02:00 5xx oranı 0.341 > 0.18 (423785/1243652) basıldı 12:03:02 gecikme_s=62.9
+12:03:07 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7247 milliseconds
+🔴 UYARI batch=150 pencere 11:56:30–12:01:30 5xx oranı 0.264 > 0.18 (328573/1244333) basıldı 12:03:07 gecikme_s=97.9
+🔴 UYARI batch=150 pencere 11:58:00–12:03:00 5xx oranı 0.494 > 0.18 (613983/1241660) basıldı 12:03:07 gecikme_s=7.9
+🔴 UYARI batch=150 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (514447/1236904) basıldı 12:03:07 gecikme_s=37.9
+🔴 UYARI batch=150 pencere 11:57:00–12:02:00 5xx oranı 0.341 > 0.18 (423907/1243799) basıldı 12:03:07 gecikme_s=67.9
+🔴 UYARI batch=151 pencere 11:56:30–12:01:30 5xx oranı 0.264 > 0.18 (328603/1244368) basıldı 12:03:10 gecikme_s=100.9
+🔴 UYARI batch=151 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (614096/1241806) basıldı 12:03:10 gecikme_s=10.9
+🔴 UYARI batch=151 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (514548/1237038) basıldı 12:03:10 gecikme_s=40.9
+🔴 UYARI batch=151 pencere 11:57:00–12:02:00 5xx oranı 0.341 > 0.18 (423969/1243878) basıldı 12:03:10 gecikme_s=70.9
+12:03:16 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5750 milliseconds
+🔴 UYARI batch=152 pencere 11:56:30–12:01:30 5xx oranı 0.264 > 0.18 (328651/1244424) basıldı 12:03:16 gecikme_s=106.6
+🔴 UYARI batch=152 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (614355/1242115) basıldı 12:03:16 gecikme_s=16.6
+🔴 UYARI batch=152 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (514770/1237301) basıldı 12:03:16 gecikme_s=46.6
+🔴 UYARI batch=152 pencere 11:57:00–12:02:00 5xx oranı 0.341 > 0.18 (424098/1244031) basıldı 12:03:16 gecikme_s=76.6
+🔴 UYARI batch=153 pencere 11:56:30–12:01:30 5xx oranı 0.264 > 0.18 (328671/1244448) basıldı 12:03:20 gecikme_s=110.3
+🔴 UYARI batch=153 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (614468/1242244) basıldı 12:03:20 gecikme_s=20.3
+🔴 UYARI batch=153 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (514864/1237410) basıldı 12:03:20 gecikme_s=50.3
+🔴 UYARI batch=153 pencere 11:57:00–12:02:00 5xx oranı 0.341 > 0.18 (424159/1244102) basıldı 12:03:20 gecikme_s=80.3
+🔴 UYARI batch=154 pencere 11:56:30–12:01:30 5xx oranı 0.264 > 0.18 (328702/1244479) basıldı 12:03:25 gecikme_s=115.2
+🔴 UYARI batch=154 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (614678/1242509) basıldı 12:03:25 gecikme_s=25.2
+🔴 UYARI batch=154 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (515024/1237613) basıldı 12:03:25 gecikme_s=55.2
+🔴 UYARI batch=154 pencere 11:57:00–12:02:00 5xx oranı 0.341 > 0.18 (424248/1244215) basıldı 12:03:25 gecikme_s=85.2
+🔴 UYARI batch=155 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (709823/1241361) basıldı 12:03:30 gecikme_s=0.2
+🔴 UYARI batch=155 pencere 11:56:30–12:01:30 5xx oranı 0.264 > 0.18 (328704/1244482) basıldı 12:03:30 gecikme_s=120.2
+🔴 UYARI batch=155 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (614871/1242743) basıldı 12:03:30 gecikme_s=30.2
+🔴 UYARI batch=155 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (515161/1237779) basıldı 12:03:30 gecikme_s=60.2
+🔴 UYARI batch=155 pencere 11:57:00–12:02:00 5xx oranı 0.341 > 0.18 (424318/1244297) basıldı 12:03:30 gecikme_s=90.2
+12:03:39 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 9070 milliseconds
+🔴 UYARI batch=156 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (709959/1241532) basıldı 12:03:36 gecikme_s=6.6
+🔴 UYARI batch=156 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (615006/1242912) basıldı 12:03:36 gecikme_s=36.6
+🔴 UYARI batch=156 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (515257/1237898) basıldı 12:03:36 gecikme_s=66.6
+🔴 UYARI batch=156 pencere 11:57:00–12:02:00 5xx oranı 0.341 > 0.18 (424359/1244346) basıldı 12:03:36 gecikme_s=96.6
+🔴 UYARI batch=157 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (710102/1241710) basıldı 12:03:41 gecikme_s=11.4
+🔴 UYARI batch=157 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (615137/1243076) basıldı 12:03:41 gecikme_s=41.4
+🔴 UYARI batch=157 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (515342/1238007) basıldı 12:03:41 gecikme_s=71.4
+🔴 UYARI batch=157 pencere 11:57:00–12:02:00 5xx oranı 0.341 > 0.18 (424393/1244392) basıldı 12:03:41 gecikme_s=101.4
+🔴 UYARI batch=158 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (710282/1241939) basıldı 12:03:45 gecikme_s=15.2
+🔴 UYARI batch=158 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (615293/1243272) basıldı 12:03:45 gecikme_s=45.2
+🔴 UYARI batch=158 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (515441/1238134) basıldı 12:03:45 gecikme_s=75.2
+🔴 UYARI batch=158 pencere 11:57:00–12:02:00 5xx oranı 0.341 > 0.18 (424437/1244448) basıldı 12:03:45 gecikme_s=105.2
+🔴 UYARI batch=159 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (710475/1242167) basıldı 12:03:50 gecikme_s=20.2
+🔴 UYARI batch=159 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (615450/1243459) basıldı 12:03:50 gecikme_s=50.2
+🔴 UYARI batch=159 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (515536/1238245) basıldı 12:03:50 gecikme_s=80.2
+🔴 UYARI batch=159 pencere 11:57:00–12:02:00 5xx oranı 0.341 > 0.18 (424460/1244476) basıldı 12:03:50 gecikme_s=110.2
+🔴 UYARI batch=160 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (710620/1242345) basıldı 12:03:57 gecikme_s=27.2
+🔴 UYARI batch=160 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (615558/1243591) basıldı 12:03:57 gecikme_s=57.2
+🔴 UYARI batch=160 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (515583/1238304) basıldı 12:03:57 gecikme_s=87.2
+🔴 UYARI batch=160 pencere 11:57:00–12:02:00 5xx oranı 0.341 > 0.18 (424469/1244490) basıldı 12:03:57 gecikme_s=117.2
+12:04:01 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6862 milliseconds
+12:04:07 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7203 milliseconds
+🔴 UYARI batch=161 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (710887/1242680) basıldı 12:04:02 gecikme_s=32.5
+🔴 UYARI batch=161 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (615730/1243807) basıldı 12:04:02 gecikme_s=62.5
+🔴 UYARI batch=161 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (809519/1251399) basıldı 12:04:02 gecikme_s=2.5
+🔴 UYARI batch=161 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (515673/1238415) basıldı 12:04:02 gecikme_s=92.5
+🔴 UYARI batch=161 pencere 11:57:00–12:02:00 5xx oranı 0.341 > 0.18 (424476/1244502) basıldı 12:04:02 gecikme_s=122.5
+12:04:07 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5634 milliseconds
+🔴 UYARI batch=162 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (711020/1242850) basıldı 12:04:08 gecikme_s=38.1
+🔴 UYARI batch=162 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (615801/1243900) basıldı 12:04:08 gecikme_s=68.1
+🔴 UYARI batch=162 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (809658/1251577) basıldı 12:04:08 gecikme_s=8.1
+🔴 UYARI batch=162 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (515705/1238458) basıldı 12:04:08 gecikme_s=98.1
+12:04:12 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5038 milliseconds
+🔴 UYARI batch=163 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (711139/1243007) basıldı 12:04:12 gecikme_s=42.2
+🔴 UYARI batch=163 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (615874/1243998) basıldı 12:04:12 gecikme_s=72.2
+🔴 UYARI batch=163 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (809786/1251744) basıldı 12:04:12 gecikme_s=12.2
+🔴 UYARI batch=163 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (515736/1238498) basıldı 12:04:12 gecikme_s=102.2
+🔴 UYARI batch=164 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (711208/1243099) basıldı 12:04:15 gecikme_s=45.2
+🔴 UYARI batch=164 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (615921/1244058) basıldı 12:04:15 gecikme_s=75.2
+🔴 UYARI batch=164 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (809872/1251855) basıldı 12:04:15 gecikme_s=15.2
+🔴 UYARI batch=164 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (515753/1238517) basıldı 12:04:15 gecikme_s=105.2
+🔴 UYARI batch=165 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (711349/1243284) basıldı 12:04:21 gecikme_s=51.4
+🔴 UYARI batch=165 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (616005/1244172) basıldı 12:04:21 gecikme_s=81.4
+🔴 UYARI batch=165 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (810051/1252082) basıldı 12:04:21 gecikme_s=21.4
+🔴 UYARI batch=165 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (515780/1238551) basıldı 12:04:21 gecikme_s=111.4
+12:04:26 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6985 milliseconds
+🔴 UYARI batch=166 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (711523/1243501) basıldı 12:04:27 gecikme_s=57.2
+🔴 UYARI batch=166 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (616107/1244303) basıldı 12:04:27 gecikme_s=87.2
+🔴 UYARI batch=166 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (810287/1252375) basıldı 12:04:27 gecikme_s=27.2
+🔴 UYARI batch=166 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (515800/1238581) basıldı 12:04:27 gecikme_s=117.2
+🔴 UYARI batch=167 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (711640/1243648) basıldı 12:04:32 gecikme_s=62.3
+🔴 UYARI batch=167 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (903447/1243483) basıldı 12:04:32 gecikme_s=2.3
+🔴 UYARI batch=167 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (616167/1244384) basıldı 12:04:32 gecikme_s=92.3
+🔴 UYARI batch=167 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (810477/1252611) basıldı 12:04:32 gecikme_s=32.3
+🔴 UYARI batch=167 pencere 11:57:30–12:02:30 5xx oranı 0.416 > 0.18 (515801/1238582) basıldı 12:04:32 gecikme_s=122.3
+12:04:37 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5494 milliseconds
+12:04:38 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 8648 milliseconds
+🔴 UYARI batch=168 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (711725/1243753) basıldı 12:04:37 gecikme_s=67.8
+🔴 UYARI batch=168 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (903589/1243655) basıldı 12:04:37 gecikme_s=7.8
+🔴 UYARI batch=168 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (616206/1244431) basıldı 12:04:37 gecikme_s=97.8
+🔴 UYARI batch=168 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (810609/1252772) basıldı 12:04:37 gecikme_s=37.8
+12:04:43 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6239 milliseconds
+🔴 UYARI batch=169 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (711823/1243891) basıldı 12:04:43 gecikme_s=73.7
+🔴 UYARI batch=169 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (903763/1243888) basıldı 12:04:43 gecikme_s=13.7
+🔴 UYARI batch=169 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (616249/1244492) basıldı 12:04:43 gecikme_s=103.7
+🔴 UYARI batch=169 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (810761/1252980) basıldı 12:04:43 gecikme_s=43.7
+🔴 UYARI batch=170 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (711931/1244019) basıldı 12:04:48 gecikme_s=78.3
+🔴 UYARI batch=170 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (903985/1244162) basıldı 12:04:48 gecikme_s=18.3
+🔴 UYARI batch=170 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (616285/1244532) basıldı 12:04:48 gecikme_s=108.3
+🔴 UYARI batch=170 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (810948/1253208) basıldı 12:04:48 gecikme_s=48.3
+🔴 UYARI batch=171 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (711999/1244113) basıldı 12:04:52 gecikme_s=82.2
+🔴 UYARI batch=171 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (904136/1244364) basıldı 12:04:52 gecikme_s=22.2
+🔴 UYARI batch=171 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (616299/1244554) basıldı 12:04:52 gecikme_s=112.2
+🔴 UYARI batch=171 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (811063/1253362) basıldı 12:04:52 gecikme_s=52.2
+🔴 UYARI batch=172 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (712034/1244155) basıldı 12:04:56 gecikme_s=86.3
+🔴 UYARI batch=172 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (904233/1244482) basıldı 12:04:56 gecikme_s=26.3
+🔴 UYARI batch=172 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (616303/1244560) basıldı 12:04:56 gecikme_s=116.3
+🔴 UYARI batch=172 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (811131/1253447) basıldı 12:04:56 gecikme_s=56.3
+12:05:05 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5023 milliseconds
+🔴 UYARI batch=173 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (712098/1244237) basıldı 12:05:02 gecikme_s=92.6
+🔴 UYARI batch=173 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1002805/1253550) basıldı 12:05:02 gecikme_s=2.6
+🔴 UYARI batch=173 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (904411/1244713) basıldı 12:05:02 gecikme_s=32.6
+🔴 UYARI batch=173 pencere 11:58:00–12:03:00 5xx oranı 0.495 > 0.18 (616313/1244572) basıldı 12:05:02 gecikme_s=122.6
+🔴 UYARI batch=173 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (811269/1253627) basıldı 12:05:02 gecikme_s=62.6
+12:05:08 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 8929 milliseconds
+12:05:10 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 10713 milliseconds
+🔴 UYARI batch=174 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (712180/1244343) basıldı 12:05:09 gecikme_s=99.6
+🔴 UYARI batch=174 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1003067/1253879) basıldı 12:05:09 gecikme_s=9.6
+🔴 UYARI batch=174 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (904660/1245026) basıldı 12:05:09 gecikme_s=39.6
+🔴 UYARI batch=174 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (811434/1253828) basıldı 12:05:09 gecikme_s=69.6
+12:05:16 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6192 milliseconds
+🔴 UYARI batch=175 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (712208/1244378) basıldı 12:05:14 gecikme_s=104.3
+🔴 UYARI batch=175 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1003221/1254058) basıldı 12:05:14 gecikme_s=14.3
+🔴 UYARI batch=175 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (904792/1245178) basıldı 12:05:14 gecikme_s=44.3
+🔴 UYARI batch=175 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (811516/1253921) basıldı 12:05:14 gecikme_s=74.3
+12:05:19 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5997 milliseconds
+🔴 UYARI batch=176 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (712235/1244412) basıldı 12:05:20 gecikme_s=110.3
+🔴 UYARI batch=176 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1003400/1254281) basıldı 12:05:20 gecikme_s=20.3
+🔴 UYARI batch=176 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (904926/1245350) basıldı 12:05:20 gecikme_s=50.3
+🔴 UYARI batch=176 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (811587/1254018) basıldı 12:05:20 gecikme_s=80.3
+🔴 UYARI batch=177 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (712245/1244423) basıldı 12:05:23 gecikme_s=113.4
+🔴 UYARI batch=177 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1003504/1254414) basıldı 12:05:23 gecikme_s=23.4
+🔴 UYARI batch=177 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (905005/1245447) basıldı 12:05:23 gecikme_s=53.4
+🔴 UYARI batch=177 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (811627/1254068) basıldı 12:05:23 gecikme_s=83.4
+🔴 UYARI batch=178 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1003535/1254452) basıldı 12:05:25 gecikme_s=25.2
+🔴 UYARI batch=178 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (905027/1245476) basıldı 12:05:25 gecikme_s=55.2
+🔴 UYARI batch=178 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (811637/1254083) basıldı 12:05:25 gecikme_s=85.2
+🔴 UYARI batch=179 pencere 11:58:30–12:03:30 5xx oranı 0.572 > 0.18 (712250/1244429) basıldı 12:05:30 gecikme_s=120.2
+🔴 UYARI batch=179 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1003745/1254709) basıldı 12:05:30 gecikme_s=30.2
+🔴 UYARI batch=179 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (905181/1245664) basıldı 12:05:30 gecikme_s=60.2
+🔴 UYARI batch=179 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (997795/1247578) basıldı 12:05:30 gecikme_s=0.2
+🔴 UYARI batch=179 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (811719/1254183) basıldı 12:05:30 gecikme_s=90.2
+12:05:36 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6078 milliseconds
+🔴 UYARI batch=180 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1003922/1254918) basıldı 12:05:35 gecikme_s=35.9
+🔴 UYARI batch=180 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (905294/1245801) basıldı 12:05:35 gecikme_s=65.9
+🔴 UYARI batch=180 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (997978/1247796) basıldı 12:05:35 gecikme_s=5.9
+🔴 UYARI batch=180 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (811766/1254237) basıldı 12:05:35 gecikme_s=95.9
+12:05:40 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5431 milliseconds
+12:05:41 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5463 milliseconds
+🔴 UYARI batch=181 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1004061/1255089) basıldı 12:05:40 gecikme_s=40.8
+🔴 UYARI batch=181 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (905381/1245908) basıldı 12:05:40 gecikme_s=70.8
+🔴 UYARI batch=181 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (998126/1247979) basıldı 12:05:40 gecikme_s=10.8
+🔴 UYARI batch=181 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (811807/1254289) basıldı 12:05:40 gecikme_s=100.8
+12:05:45 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5402 milliseconds
+🔴 UYARI batch=182 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1004211/1255284) basıldı 12:05:46 gecikme_s=46.1
+🔴 UYARI batch=182 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (905472/1246024) basıldı 12:05:46 gecikme_s=76.1
+🔴 UYARI batch=182 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (998304/1248213) basıldı 12:05:46 gecikme_s=16.1
+🔴 UYARI batch=182 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (811844/1254340) basıldı 12:05:46 gecikme_s=106.1
+🔴 UYARI batch=183 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1004322/1255434) basıldı 12:05:51 gecikme_s=51.2
+🔴 UYARI batch=183 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (905535/1246110) basıldı 12:05:51 gecikme_s=81.2
+🔴 UYARI batch=183 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (998439/1248398) basıldı 12:05:51 gecikme_s=21.2
+🔴 UYARI batch=183 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (811862/1254364) basıldı 12:05:51 gecikme_s=111.2
+🔴 UYARI batch=184 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1004443/1255588) basıldı 12:05:57 gecikme_s=57.2
+🔴 UYARI batch=184 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (905611/1246204) basıldı 12:05:57 gecikme_s=87.2
+🔴 UYARI batch=184 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (998597/1248601) basıldı 12:05:57 gecikme_s=27.2
+🔴 UYARI batch=184 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (811879/1254383) basıldı 12:05:57 gecikme_s=117.2
+🔴 UYARI batch=185 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1004586/1255766) basıldı 12:06:02 gecikme_s=62.7
+🔴 UYARI batch=185 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (905684/1246295) basıldı 12:06:02 gecikme_s=92.7
+🔴 UYARI batch=185 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1002496/1253485) basıldı 12:06:02 gecikme_s=2.7
+🔴 UYARI batch=185 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (998789/1248848) basıldı 12:06:02 gecikme_s=32.7
+🔴 UYARI batch=185 pencere 11:59:00–12:04:00 5xx oranı 0.647 > 0.18 (811885/1254391) basıldı 12:06:02 gecikme_s=122.7
+12:06:07 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7465 milliseconds
+12:06:07 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7590 milliseconds
+🔴 UYARI batch=186 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1004736/1255950) basıldı 12:06:07 gecikme_s=67.9
+🔴 UYARI batch=186 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (905755/1246381) basıldı 12:06:07 gecikme_s=97.9
+🔴 UYARI batch=186 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1002764/1253813) basıldı 12:06:07 gecikme_s=7.9
+🔴 UYARI batch=186 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (999047/1249164) basıldı 12:06:07 gecikme_s=37.9
+12:06:13 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6163 milliseconds
+🔴 UYARI batch=187 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1004800/1256031) basıldı 12:06:12 gecikme_s=72.1
+🔴 UYARI batch=187 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (905783/1246415) basıldı 12:06:12 gecikme_s=102.1
+🔴 UYARI batch=187 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1002892/1253978) basıldı 12:06:12 gecikme_s=12.1
+🔴 UYARI batch=187 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (999156/1249302) basıldı 12:06:12 gecikme_s=42.1
+12:06:15 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5071 milliseconds
+🔴 UYARI batch=188 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1004860/1256104) basıldı 12:06:16 gecikme_s=76.3
+🔴 UYARI batch=188 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (905804/1246440) basıldı 12:06:16 gecikme_s=106.3
+🔴 UYARI batch=188 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1002999/1254106) basıldı 12:06:16 gecikme_s=16.3
+🔴 UYARI batch=188 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (999254/1249419) basıldı 12:06:16 gecikme_s=46.3
+🔴 UYARI batch=189 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1004950/1256222) basıldı 12:06:20 gecikme_s=80.1
+🔴 UYARI batch=189 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (905834/1246479) basıldı 12:06:20 gecikme_s=110.1
+🔴 UYARI batch=189 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1003211/1254364) basıldı 12:06:20 gecikme_s=20.1
+🔴 UYARI batch=189 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (999416/1249620) basıldı 12:06:20 gecikme_s=50.1
+🔴 UYARI batch=190 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1005019/1256319) basıldı 12:06:25 gecikme_s=85.1
+🔴 UYARI batch=190 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (905849/1246499) basıldı 12:06:25 gecikme_s=115.1
+🔴 UYARI batch=190 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1003397/1254598) basıldı 12:06:25 gecikme_s=25.1
+🔴 UYARI batch=190 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (999549/1249791) basıldı 12:06:25 gecikme_s=55.1
+12:06:30 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5138 milliseconds
+🔴 UYARI batch=191 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1012576/1265355) basıldı 12:06:30 gecikme_s=0.3
+🔴 UYARI batch=191 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1005096/1256419) basıldı 12:06:30 gecikme_s=90.3
+🔴 UYARI batch=191 pencere 11:59:30–12:04:30 5xx oranı 0.727 > 0.18 (905855/1246505) basıldı 12:06:30 gecikme_s=120.3
+🔴 UYARI batch=191 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1003608/1254871) basıldı 12:06:30 gecikme_s=30.3
+🔴 UYARI batch=191 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (999703/1249982) basıldı 12:06:30 gecikme_s=60.3
+12:06:35 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5421 milliseconds
+12:06:36 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6179 milliseconds
+🔴 UYARI batch=192 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1012707/1265516) basıldı 12:06:35 gecikme_s=5.8
+🔴 UYARI batch=192 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1005142/1256474) basıldı 12:06:35 gecikme_s=95.8
+🔴 UYARI batch=192 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1003732/1255024) basıldı 12:06:35 gecikme_s=35.8
+🔴 UYARI batch=192 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (999793/1250090) basıldı 12:06:35 gecikme_s=65.8
+12:06:40 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5821 milliseconds
+🔴 UYARI batch=193 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1012844/1265698) basıldı 12:06:41 gecikme_s=11.2
+🔴 UYARI batch=193 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1005174/1256516) basıldı 12:06:41 gecikme_s=101.2
+🔴 UYARI batch=193 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1003855/1255189) basıldı 12:06:41 gecikme_s=41.2
+🔴 UYARI batch=193 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (999867/1250189) basıldı 12:06:41 gecikme_s=71.2
+12:06:45 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5096 milliseconds
+🔴 UYARI batch=194 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1013026/1265934) basıldı 12:06:46 gecikme_s=16.2
+🔴 UYARI batch=194 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1005211/1256562) basıldı 12:06:46 gecikme_s=106.2
+🔴 UYARI batch=194 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1004007/1255383) basıldı 12:06:46 gecikme_s=46.2
+🔴 UYARI batch=194 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (999973/1250325) basıldı 12:06:46 gecikme_s=76.2
+🔴 UYARI batch=195 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1013173/1266104) basıldı 12:06:50 gecikme_s=20.3
+🔴 UYARI batch=195 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1005232/1256585) basıldı 12:06:50 gecikme_s=110.3
+🔴 UYARI batch=195 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1004125/1255520) basıldı 12:06:50 gecikme_s=50.3
+🔴 UYARI batch=195 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (1000038/1250402) basıldı 12:06:50 gecikme_s=80.3
+🔴 UYARI batch=196 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1013337/1266319) basıldı 12:06:56 gecikme_s=26.2
+🔴 UYARI batch=196 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1005250/1256604) basıldı 12:06:56 gecikme_s=116.2
+🔴 UYARI batch=196 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1004262/1255696) basıldı 12:06:56 gecikme_s=56.2
+🔴 UYARI batch=196 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (1000118/1250495) basıldı 12:06:56 gecikme_s=86.2
+12:07:00 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5742 milliseconds
+🔴 UYARI batch=197 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1013539/1266566) basıldı 12:07:00 gecikme_s=31.0
+🔴 UYARI batch=197 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1008433/1259895) basıldı 12:07:00 gecikme_s=1.0
+🔴 UYARI batch=197 pencere 12:00:00–12:05:00 5xx oranı 0.800 > 0.18 (1005255/1256609) basıldı 12:07:00 gecikme_s=121.0
+🔴 UYARI batch=197 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1004408/1255871) basıldı 12:07:00 gecikme_s=61.0
+🔴 UYARI batch=197 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (1000196/1250590) basıldı 12:07:00 gecikme_s=91.0
+12:07:06 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6848 milliseconds
+🔴 UYARI batch=198 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1013619/1266669) basıldı 12:07:05 gecikme_s=35.5
+🔴 UYARI batch=198 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1008519/1260008) basıldı 12:07:05 gecikme_s=5.5
+🔴 UYARI batch=198 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1004459/1255936) basıldı 12:07:05 gecikme_s=65.5
+🔴 UYARI batch=198 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (1000224/1250623) basıldı 12:07:05 gecikme_s=95.5
+12:07:12 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5859 milliseconds
+🔴 UYARI batch=199 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1013758/1266837) basıldı 12:07:10 gecikme_s=40.5
+🔴 UYARI batch=199 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1008667/1260186) basıldı 12:07:10 gecikme_s=10.5
+🔴 UYARI batch=199 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1004546/1256042) basıldı 12:07:10 gecikme_s=70.5
+🔴 UYARI batch=199 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (1000260/1250664) basıldı 12:07:10 gecikme_s=100.5
+12:07:20 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5210 milliseconds
+🔴 UYARI batch=200 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1013902/1267018) basıldı 12:07:15 gecikme_s=45.4
+🔴 UYARI batch=200 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1008827/1260389) basıldı 12:07:15 gecikme_s=15.4
+🔴 UYARI batch=200 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1004629/1256147) basıldı 12:07:15 gecikme_s=75.4
+12:07:21 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6475 milliseconds
+🔴 UYARI batch=200 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (1000292/1250702) basıldı 12:07:15 gecikme_s=105.4
+🔴 UYARI batch=201 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1014058/1267210) basıldı 12:07:21 gecikme_s=51.9
+🔴 UYARI batch=201 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1009020/1260624) basıldı 12:07:21 gecikme_s=21.9
+🔴 UYARI batch=201 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1004724/1256266) basıldı 12:07:21 gecikme_s=81.9
+🔴 UYARI batch=201 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (1000321/1250738) basıldı 12:07:21 gecikme_s=111.9
+🔴 UYARI batch=202 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1014124/1267294) basıldı 12:07:25 gecikme_s=55.5
+🔴 UYARI batch=202 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1009108/1260736) basıldı 12:07:25 gecikme_s=25.5
+🔴 UYARI batch=202 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1004758/1256309) basıldı 12:07:25 gecikme_s=85.5
+🔴 UYARI batch=202 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (1000326/1250745) basıldı 12:07:25 gecikme_s=115.5
+12:07:30 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5233 milliseconds
+🔴 UYARI batch=203 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1014247/1267450) basıldı 12:07:30 gecikme_s=60.8
+🔴 UYARI batch=203 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1009288/1260961) basıldı 12:07:30 gecikme_s=30.8
+🔴 UYARI batch=203 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1007764/1259189) basıldı 12:07:30 gecikme_s=0.8
+12:07:35 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5384 milliseconds
+🔴 UYARI batch=203 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1004825/1256395) basıldı 12:07:30 gecikme_s=90.8
+🔴 UYARI batch=203 pencere 12:00:30–12:05:30 5xx oranı 0.800 > 0.18 (1000329/1250749) basıldı 12:07:30 gecikme_s=120.8
+12:07:35 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5473 milliseconds
+12:07:40 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5531 milliseconds
+🔴 UYARI batch=204 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1014336/1267568) basıldı 12:07:36 gecikme_s=66.5
+🔴 UYARI batch=204 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1009431/1261145) basıldı 12:07:36 gecikme_s=36.5
+🔴 UYARI batch=204 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1007914/1259380) basıldı 12:07:36 gecikme_s=6.5
+🔴 UYARI batch=204 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1004871/1256460) basıldı 12:07:36 gecikme_s=96.5
+12:07:41 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5869 milliseconds
+12:07:46 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5387 milliseconds
+🔴 UYARI batch=205 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1014423/1267677) basıldı 12:07:41 gecikme_s=71.9
+🔴 UYARI batch=205 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1009567/1261319) basıldı 12:07:41 gecikme_s=41.9
+🔴 UYARI batch=205 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1008064/1259569) basıldı 12:07:41 gecikme_s=11.9
+🔴 UYARI batch=205 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1004910/1256509) basıldı 12:07:41 gecikme_s=101.9
+🔴 UYARI batch=206 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1014535/1267819) basıldı 12:07:46 gecikme_s=76.8
+🔴 UYARI batch=206 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1009743/1261542) basıldı 12:07:46 gecikme_s=46.8
+🔴 UYARI batch=206 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1008288/1259847) basıldı 12:07:46 gecikme_s=16.8
+🔴 UYARI batch=206 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1004951/1256560) basıldı 12:07:46 gecikme_s=106.8
+12:07:51 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5410 milliseconds
+🔴 UYARI batch=207 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1014631/1267935) basıldı 12:07:52 gecikme_s=82.3
+🔴 UYARI batch=207 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1009899/1261733) basıldı 12:07:52 gecikme_s=52.3
+🔴 UYARI batch=207 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1008486/1260090) basıldı 12:07:52 gecikme_s=22.3
+🔴 UYARI batch=207 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1004978/1256594) basıldı 12:07:52 gecikme_s=112.3
+🔴 UYARI batch=208 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1014672/1267990) basıldı 12:07:56 gecikme_s=86.3
+🔴 UYARI batch=208 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1009971/1261825) basıldı 12:07:56 gecikme_s=56.3
+🔴 UYARI batch=208 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1008582/1260211) basıldı 12:07:56 gecikme_s=26.3
+🔴 UYARI batch=208 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1004985/1256607) basıldı 12:07:56 gecikme_s=116.3
+12:08:01 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6167 milliseconds
+🔴 UYARI batch=209 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1014763/1268100) basıldı 12:08:01 gecikme_s=91.6
+🔴 UYARI batch=209 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1010129/1262018) basıldı 12:08:01 gecikme_s=61.6
+🔴 UYARI batch=209 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (998656/1247345) basıldı 12:08:01 gecikme_s=1.6
+12:08:05 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5713 milliseconds
+🔴 UYARI batch=209 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1008812/1260497) basıldı 12:08:01 gecikme_s=31.6
+🔴 UYARI batch=209 pencere 12:01:00–12:06:00 5xx oranı 0.800 > 0.18 (1004991/1256616) basıldı 12:08:01 gecikme_s=121.6
+🔴 UYARI batch=210 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1014802/1268153) basıldı 12:08:06 gecikme_s=96.4
+🔴 UYARI batch=210 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1010205/1262122) basıldı 12:08:06 gecikme_s=66.4
+🔴 UYARI batch=210 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (998771/1247499) basıldı 12:08:06 gecikme_s=6.4
+🔴 UYARI batch=210 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1008921/1260644) basıldı 12:08:06 gecikme_s=36.4
+12:08:12 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6579 milliseconds
+🔴 UYARI batch=211 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1014870/1268235) basıldı 12:08:12 gecikme_s=102.5
+🔴 UYARI batch=211 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1010355/1262307) basıldı 12:08:12 gecikme_s=72.5
+🔴 UYARI batch=211 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (999029/1247821) basıldı 12:08:12 gecikme_s=12.5
+🔴 UYARI batch=211 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1009157/1260940) basıldı 12:08:12 gecikme_s=42.5
+🔴 UYARI batch=212 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1014913/1268283) basıldı 12:08:16 gecikme_s=106.4
+🔴 UYARI batch=212 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1010455/1262424) basıldı 12:08:16 gecikme_s=76.4
+🔴 UYARI batch=212 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (999187/1248015) basıldı 12:08:16 gecikme_s=16.4
+🔴 UYARI batch=212 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1009297/1261112) basıldı 12:08:16 gecikme_s=46.4
+🔴 UYARI batch=213 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1014929/1268302) basıldı 12:08:20 gecikme_s=110.2
+🔴 UYARI batch=213 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1010509/1262496) basıldı 12:08:20 gecikme_s=80.2
+🔴 UYARI batch=213 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (999305/1248174) basıldı 12:08:20 gecikme_s=20.2
+🔴 UYARI batch=213 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1009392/1261236) basıldı 12:08:20 gecikme_s=50.2
+🔴 UYARI batch=214 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1014951/1268328) basıldı 12:08:27 gecikme_s=117.2
+🔴 UYARI batch=214 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1010605/1262620) basıldı 12:08:27 gecikme_s=87.2
+🔴 UYARI batch=214 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (999495/1248422) basıldı 12:08:27 gecikme_s=27.2
+🔴 UYARI batch=214 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1009538/1261424) basıldı 12:08:27 gecikme_s=57.2
+12:08:33 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 8023 milliseconds
+12:08:36 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6571 milliseconds
+12:08:39 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 9363 milliseconds
+🔴 UYARI batch=215 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1003312/1253464) basıldı 12:08:33 gecikme_s=3.7
+🔴 UYARI batch=215 pencere 12:01:30–12:06:30 5xx oranı 0.800 > 0.18 (1014955/1268335) basıldı 12:08:33 gecikme_s=123.7
+🔴 UYARI batch=215 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1010692/1262723) basıldı 12:08:33 gecikme_s=93.7
+🔴 UYARI batch=215 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (999749/1248731) basıldı 12:08:33 gecikme_s=33.7
+🔴 UYARI batch=215 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1009723/1261638) basıldı 12:08:33 gecikme_s=63.7
+12:08:40 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7182 milliseconds
+🔴 UYARI batch=216 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1003487/1253676) basıldı 12:08:40 gecikme_s=10.9
+🔴 UYARI batch=216 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1010737/1262775) basıldı 12:08:40 gecikme_s=100.9
+🔴 UYARI batch=216 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (999907/1248924) basıldı 12:08:40 gecikme_s=40.9
+🔴 UYARI batch=216 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1009820/1261757) basıldı 12:08:40 gecikme_s=70.9
+🔴 UYARI batch=217 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1003674/1253902) basıldı 12:08:46 gecikme_s=16.3
+🔴 UYARI batch=217 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1010770/1262819) basıldı 12:08:46 gecikme_s=106.3
+🔴 UYARI batch=217 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (1000068/1249121) basıldı 12:08:46 gecikme_s=46.3
+🔴 UYARI batch=217 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1009924/1261886) basıldı 12:08:46 gecikme_s=76.3
+🔴 UYARI batch=218 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1003854/1254131) basıldı 12:08:51 gecikme_s=21.3
+🔴 UYARI batch=218 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1010790/1262845) basıldı 12:08:51 gecikme_s=111.3
+🔴 UYARI batch=218 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (1000209/1249306) basıldı 12:08:51 gecikme_s=51.3
+🔴 UYARI batch=218 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1010004/1261992) basıldı 12:08:51 gecikme_s=81.3
+12:08:57 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7223 milliseconds
+🔴 UYARI batch=219 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1004086/1254428) basıldı 12:08:57 gecikme_s=27.4
+🔴 UYARI batch=219 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1010801/1262860) basıldı 12:08:57 gecikme_s=117.4
+🔴 UYARI batch=219 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (1000373/1249518) basıldı 12:08:57 gecikme_s=57.4
+🔴 UYARI batch=219 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1010095/1262116) basıldı 12:08:57 gecikme_s=87.4
+12:09:05 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5028 milliseconds
+🔴 UYARI batch=220 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (995078/1243325) basıldı 12:09:00 gecikme_s=0.3
+🔴 UYARI batch=220 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1004185/1254546) basıldı 12:09:00 gecikme_s=30.3
+🔴 UYARI batch=220 pencere 12:02:00–12:07:00 5xx oranı 0.800 > 0.18 (1010802/1262861) basıldı 12:09:00 gecikme_s=120.3
+🔴 UYARI batch=220 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (1000447/1249606) basıldı 12:09:00 gecikme_s=60.3
+🔴 UYARI batch=220 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1010135/1262160) basıldı 12:09:00 gecikme_s=90.3
+12:09:05 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5884 milliseconds
+12:09:10 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5015 milliseconds
+12:09:10 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5977 milliseconds
+🔴 UYARI batch=221 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (995256/1243541) basıldı 12:09:06 gecikme_s=7.0
+🔴 UYARI batch=221 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1004360/1254758) basıldı 12:09:06 gecikme_s=37.0
+🔴 UYARI batch=221 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (1000571/1249753) basıldı 12:09:06 gecikme_s=67.0
+🔴 UYARI batch=221 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1010199/1262236) basıldı 12:09:06 gecikme_s=97.0
+12:09:12 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6474 milliseconds
+🔴 UYARI batch=222 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (995458/1243797) basıldı 12:09:12 gecikme_s=12.6
+🔴 UYARI batch=222 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1004542/1254988) basıldı 12:09:12 gecikme_s=42.6
+🔴 UYARI batch=222 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (1000688/1249897) basıldı 12:09:12 gecikme_s=72.6
+🔴 UYARI batch=222 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1010252/1262298) basıldı 12:09:12 gecikme_s=102.6
+🔴 UYARI batch=223 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (995541/1243899) basıldı 12:09:15 gecikme_s=15.3
+🔴 UYARI batch=223 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1004611/1255073) basıldı 12:09:15 gecikme_s=45.3
+🔴 UYARI batch=223 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (1000725/1249944) basıldı 12:09:15 gecikme_s=75.3
+🔴 UYARI batch=223 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1010263/1262313) basıldı 12:09:15 gecikme_s=105.3
+12:09:20 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5546 milliseconds
+🔴 UYARI batch=224 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (995773/1244192) basıldı 12:09:20 gecikme_s=20.8
+🔴 UYARI batch=224 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1004795/1255308) basıldı 12:09:20 gecikme_s=50.8
+🔴 UYARI batch=224 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (1000843/1250098) basıldı 12:09:20 gecikme_s=80.8
+🔴 UYARI batch=224 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1010294/1262355) basıldı 12:09:20 gecikme_s=110.8
+🔴 UYARI batch=225 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (995902/1244364) basıldı 12:09:25 gecikme_s=25.2
+🔴 UYARI batch=225 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1004884/1255432) basıldı 12:09:25 gecikme_s=55.2
+🔴 UYARI batch=225 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (1000894/1250167) basıldı 12:09:25 gecikme_s=85.2
+🔴 UYARI batch=225 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1010305/1262368) basıldı 12:09:25 gecikme_s=115.2
+🔴 UYARI batch=226 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (996077/1244595) basıldı 12:09:32 gecikme_s=32.6
+🔴 UYARI batch=226 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1005007/1255590) basıldı 12:09:32 gecikme_s=62.6
+🔴 UYARI batch=226 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1001403/1251400) basıldı 12:09:32 gecikme_s=2.6
+🔴 UYARI batch=226 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (1000962/1250250) basıldı 12:09:32 gecikme_s=92.6
+🔴 UYARI batch=226 pencere 12:02:30–12:07:30 5xx oranı 0.800 > 0.18 (1010312/1262375) basıldı 12:09:32 gecikme_s=122.6
+12:09:36 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6487 milliseconds
+12:09:39 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 9920 milliseconds
+🔴 UYARI batch=227 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (996237/1244796) basıldı 12:09:37 gecikme_s=37.3
+🔴 UYARI batch=227 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1005112/1255720) basıldı 12:09:37 gecikme_s=67.3
+🔴 UYARI batch=227 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1001569/1251607) basıldı 12:09:37 gecikme_s=7.3
+🔴 UYARI batch=227 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (1001006/1250304) basıldı 12:09:37 gecikme_s=97.3
+12:09:41 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5301 milliseconds
+12:09:44 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5079 milliseconds
+🔴 UYARI batch=228 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (996357/1244947) basıldı 12:09:42 gecikme_s=42.2
+🔴 UYARI batch=228 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1005171/1255804) basıldı 12:09:42 gecikme_s=72.2
+🔴 UYARI batch=228 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1001701/1251774) basıldı 12:09:42 gecikme_s=12.2
+🔴 UYARI batch=228 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (1001034/1250340) basıldı 12:09:42 gecikme_s=102.2
+🔴 UYARI batch=229 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (996488/1245117) basıldı 12:09:46 gecikme_s=46.8
+🔴 UYARI batch=229 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1005255/1255916) basıldı 12:09:46 gecikme_s=76.8
+🔴 UYARI batch=229 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1001856/1251971) basıldı 12:09:46 gecikme_s=16.8
+🔴 UYARI batch=229 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (1001062/1250382) basıldı 12:09:46 gecikme_s=106.8
+🔴 UYARI batch=230 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (996598/1245248) basıldı 12:09:50 gecikme_s=50.2
+🔴 UYARI batch=230 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1005318/1255991) basıldı 12:09:50 gecikme_s=80.2
+🔴 UYARI batch=230 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1001998/1252139) basıldı 12:09:50 gecikme_s=20.2
+🔴 UYARI batch=230 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (1001080/1250405) basıldı 12:09:50 gecikme_s=110.2
+12:09:55 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5025 milliseconds
+🔴 UYARI batch=231 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (996715/1245387) basıldı 12:09:55 gecikme_s=55.3
+🔴 UYARI batch=231 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1005386/1256070) basıldı 12:09:55 gecikme_s=85.3
+🔴 UYARI batch=231 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1002149/1252329) basıldı 12:09:55 gecikme_s=25.3
+🔴 UYARI batch=231 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (1001093/1250421) basıldı 12:09:55 gecikme_s=115.3
+🔴 UYARI batch=232 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (996838/1245536) basıldı 12:10:00 gecikme_s=60.2
+🔴 UYARI batch=232 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1005441/1256140) basıldı 12:10:00 gecikme_s=90.2
+🔴 UYARI batch=232 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1002327/1252552) basıldı 12:10:00 gecikme_s=30.2
+🔴 UYARI batch=232 pencere 12:03:00–12:08:00 5xx oranı 0.801 > 0.18 (1001102/1250430) basıldı 12:10:00 gecikme_s=120.2
+🔴 UYARI batch=232 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (993167/1241336) basıldı 12:10:00 gecikme_s=0.2
+12:10:08 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 8430 milliseconds
+🔴 UYARI batch=233 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (996939/1245661) basıldı 12:10:05 gecikme_s=65.9
+🔴 UYARI batch=233 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1005492/1256202) basıldı 12:10:05 gecikme_s=95.9
+🔴 UYARI batch=233 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1002491/1252749) basıldı 12:10:05 gecikme_s=35.9
+🔴 UYARI batch=233 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (993335/1241537) basıldı 12:10:05 gecikme_s=5.9
+12:10:11 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6340 milliseconds
+12:10:13 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5278 milliseconds
+🔴 UYARI batch=234 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (997026/1245779) basıldı 12:10:11 gecikme_s=71.6
+🔴 UYARI batch=234 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1005535/1256255) basıldı 12:10:11 gecikme_s=101.6
+🔴 UYARI batch=234 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1002640/1252947) basıldı 12:10:11 gecikme_s=41.6
+🔴 UYARI batch=234 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (993499/1241754) basıldı 12:10:11 gecikme_s=11.6
+12:10:17 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5865 milliseconds
+🔴 UYARI batch=235 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (997122/1245905) basıldı 12:10:17 gecikme_s=77.4
+🔴 UYARI batch=235 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1005567/1256300) basıldı 12:10:17 gecikme_s=107.4
+🔴 UYARI batch=235 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1002806/1253155) basıldı 12:10:17 gecikme_s=47.4
+🔴 UYARI batch=235 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (993687/1241998) basıldı 12:10:17 gecikme_s=17.4
+🔴 UYARI batch=236 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (997167/1245963) basıldı 12:10:20 gecikme_s=80.2
+🔴 UYARI batch=236 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1005583/1256319) basıldı 12:10:20 gecikme_s=110.2
+🔴 UYARI batch=236 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1002872/1253249) basıldı 12:10:20 gecikme_s=50.2
+🔴 UYARI batch=236 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (993768/1242111) basıldı 12:10:20 gecikme_s=20.2
+🔴 UYARI batch=237 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (997240/1246054) basıldı 12:10:26 gecikme_s=86.3
+🔴 UYARI batch=237 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1005598/1256341) basıldı 12:10:26 gecikme_s=116.3
+🔴 UYARI batch=237 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1003010/1253418) basıldı 12:10:26 gecikme_s=56.3
+🔴 UYARI batch=237 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (993964/1242355) basıldı 12:10:26 gecikme_s=26.3
+12:10:36 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6449 milliseconds
+🔴 UYARI batch=238 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (997309/1246138) basıldı 12:10:31 gecikme_s=91.5
+🔴 UYARI batch=238 pencere 12:03:30–12:08:30 5xx oranı 0.800 > 0.18 (1005604/1256347) basıldı 12:10:31 gecikme_s=121.5
+🔴 UYARI batch=238 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1003144/1253584) basıldı 12:10:31 gecikme_s=61.5
+🔴 UYARI batch=238 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (994160/1242595) basıldı 12:10:31 gecikme_s=31.5
+🔴 UYARI batch=238 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (926667/1247223) basıldı 12:10:31 gecikme_s=1.5
+12:10:37 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7171 milliseconds
+12:10:41 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5483 milliseconds
+🔴 UYARI batch=239 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (997358/1246201) basıldı 12:10:38 gecikme_s=98.0
+🔴 UYARI batch=239 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1003247/1253724) basıldı 12:10:38 gecikme_s=68.0
+🔴 UYARI batch=239 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (994344/1242835) basıldı 12:10:38 gecikme_s=38.0
+🔴 UYARI batch=239 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (926855/1247477) basıldı 12:10:38 gecikme_s=8.0
+12:10:43 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6287 milliseconds
+🔴 UYARI batch=240 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (997392/1246245) basıldı 12:10:43 gecikme_s=104.0
+🔴 UYARI batch=240 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1003344/1253850) basıldı 12:10:43 gecikme_s=74.0
+🔴 UYARI batch=240 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (994515/1243051) basıldı 12:10:43 gecikme_s=44.0
+🔴 UYARI batch=240 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (927034/1247715) basıldı 12:10:43 gecikme_s=14.0
+12:10:47 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5307 milliseconds
+🔴 UYARI batch=241 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (997407/1246263) basıldı 12:10:47 gecikme_s=107.0
+🔴 UYARI batch=241 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1003399/1253917) basıldı 12:10:47 gecikme_s=77.0
+🔴 UYARI batch=241 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (994605/1243159) basıldı 12:10:47 gecikme_s=47.0
+🔴 UYARI batch=241 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (927129/1247839) basıldı 12:10:47 gecikme_s=17.0
+🔴 UYARI batch=242 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (997418/1246275) basıldı 12:10:51 gecikme_s=111.2
+🔴 UYARI batch=242 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1003456/1253987) basıldı 12:10:51 gecikme_s=81.2
+🔴 UYARI batch=242 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (994707/1243279) basıldı 12:10:51 gecikme_s=51.2
+🔴 UYARI batch=242 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (927236/1247985) basıldı 12:10:51 gecikme_s=21.2
+12:10:56 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6607 milliseconds
+🔴 UYARI batch=243 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (997435/1246300) basıldı 12:10:56 gecikme_s=116.8
+🔴 UYARI batch=243 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1003551/1254105) basıldı 12:10:56 gecikme_s=86.8
+🔴 UYARI batch=243 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (994876/1243493) basıldı 12:10:56 gecikme_s=56.8
+🔴 UYARI batch=243 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (927419/1248267) basıldı 12:10:56 gecikme_s=26.8
+🔴 UYARI batch=244 pencere 12:06:00–12:11:00 5xx oranı 0.688 > 0.18 (854165/1241246) basıldı 12:11:00 gecikme_s=0.4
+🔴 UYARI batch=244 pencere 12:04:00–12:09:00 5xx oranı 0.800 > 0.18 (997437/1246304) basıldı 12:11:00 gecikme_s=120.4
+🔴 UYARI batch=244 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1003596/1254167) basıldı 12:11:00 gecikme_s=90.4
+🔴 UYARI batch=244 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (994964/1243607) basıldı 12:11:00 gecikme_s=60.4
+🔴 UYARI batch=244 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (927517/1248438) basıldı 12:11:00 gecikme_s=30.4
+12:11:07 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7463 milliseconds
+🔴 UYARI batch=245 pencere 12:06:00–12:11:00 5xx oranı 0.688 > 0.18 (854279/1241441) basıldı 12:11:05 gecikme_s=5.9
+🔴 UYARI batch=245 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1003637/1254219) basıldı 12:11:05 gecikme_s=95.9
+🔴 UYARI batch=245 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (995055/1243722) basıldı 12:11:05 gecikme_s=65.9
+🔴 UYARI batch=245 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (927629/1248628) basıldı 12:11:05 gecikme_s=35.9
+12:11:10 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5717 milliseconds
+🔴 UYARI batch=246 pencere 12:06:00–12:11:00 5xx oranı 0.688 > 0.18 (854379/1241627) basıldı 12:11:10 gecikme_s=11.0
+🔴 UYARI batch=246 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1003678/1254272) basıldı 12:11:10 gecikme_s=101.0
+🔴 UYARI batch=246 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (995137/1243829) basıldı 12:11:10 gecikme_s=71.0
+🔴 UYARI batch=246 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (927724/1248800) basıldı 12:11:10 gecikme_s=41.0
+🔴 UYARI batch=247 pencere 12:06:00–12:11:00 5xx oranı 0.688 > 0.18 (854506/1241867) basıldı 12:11:15 gecikme_s=15.9
+🔴 UYARI batch=247 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1003711/1254315) basıldı 12:11:15 gecikme_s=105.9
+🔴 UYARI batch=247 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (995234/1243957) basıldı 12:11:15 gecikme_s=75.9
+🔴 UYARI batch=247 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (927838/1249001) basıldı 12:11:15 gecikme_s=45.9
+🔴 UYARI batch=248 pencere 12:06:00–12:11:00 5xx oranı 0.688 > 0.18 (854606/1242060) basıldı 12:11:22 gecikme_s=22.4
+🔴 UYARI batch=248 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1003728/1254339) basıldı 12:11:22 gecikme_s=112.4
+🔴 UYARI batch=248 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (995307/1244054) basıldı 12:11:22 gecikme_s=82.4
+🔴 UYARI batch=248 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (927932/1249165) basıldı 12:11:22 gecikme_s=52.4
+12:11:26 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6081 milliseconds
+🔴 UYARI batch=249 pencere 12:06:00–12:11:00 5xx oranı 0.688 > 0.18 (854721/1242306) basıldı 12:11:26 gecikme_s=26.4
+🔴 UYARI batch=249 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1003742/1254360) basıldı 12:11:26 gecikme_s=116.4
+🔴 UYARI batch=249 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (995391/1244161) basıldı 12:11:26 gecikme_s=86.4
+🔴 UYARI batch=249 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (928034/1249347) basıldı 12:11:26 gecikme_s=56.4
+🔴 UYARI batch=250 pencere 12:06:00–12:11:00 5xx oranı 0.688 > 0.18 (854823/1242539) basıldı 12:11:31 gecikme_s=31.3
+🔴 UYARI batch=250 pencere 12:04:30–12:09:30 5xx oranı 0.800 > 0.18 (1003747/1254366) basıldı 12:11:31 gecikme_s=121.3
+🔴 UYARI batch=250 pencere 12:06:30–12:11:30 5xx oranı 0.610 > 0.18 (753935/1235437) basıldı 12:11:31 gecikme_s=1.3
+🔴 UYARI batch=250 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (995464/1244245) basıldı 12:11:31 gecikme_s=91.3
+🔴 UYARI batch=250 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (928123/1249497) basıldı 12:11:31 gecikme_s=61.3
+🔴 UYARI batch=251 pencere 12:06:00–12:11:00 5xx oranı 0.688 > 0.18 (854884/1242683) basıldı 12:11:35 gecikme_s=35.8
+🔴 UYARI batch=251 pencere 12:06:30–12:11:30 5xx oranı 0.610 > 0.18 (753996/1235587) basıldı 12:11:35 gecikme_s=5.8
+🔴 UYARI batch=251 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (995504/1244297) basıldı 12:11:35 gecikme_s=95.8
+🔴 UYARI batch=251 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (928170/1249592) basıldı 12:11:35 gecikme_s=65.8
+12:11:40 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5144 milliseconds
+12:11:41 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6073 milliseconds
+12:11:41 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6084 milliseconds
+🔴 UYARI batch=252 pencere 12:06:00–12:11:00 5xx oranı 0.688 > 0.18 (854935/1242806) basıldı 12:11:40 gecikme_s=40.5
+🔴 UYARI batch=252 pencere 12:06:30–12:11:30 5xx oranı 0.610 > 0.18 (754047/1235719) basıldı 12:11:40 gecikme_s=10.5
+🔴 UYARI batch=252 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (995533/1244331) basıldı 12:11:40 gecikme_s=100.5
+🔴 UYARI batch=252 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (928208/1249666) basıldı 12:11:40 gecikme_s=70.5
+🔴 UYARI batch=253 pencere 12:06:00–12:11:00 5xx oranı 0.688 > 0.18 (855013/1243017) basıldı 12:11:46 gecikme_s=46.3
+🔴 UYARI batch=253 pencere 12:06:30–12:11:30 5xx oranı 0.610 > 0.18 (754125/1235974) basıldı 12:11:46 gecikme_s=16.3
+🔴 UYARI batch=253 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (995569/1244379) basıldı 12:11:46 gecikme_s=106.3
+🔴 UYARI batch=253 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (928268/1249812) basıldı 12:11:46 gecikme_s=76.3
+🔴 UYARI batch=254 pencere 12:06:00–12:11:00 5xx oranı 0.688 > 0.18 (855085/1243229) basıldı 12:11:51 gecikme_s=51.2
+🔴 UYARI batch=254 pencere 12:06:30–12:11:30 5xx oranı 0.610 > 0.18 (754198/1236237) basıldı 12:11:51 gecikme_s=21.2
+🔴 UYARI batch=254 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (995602/1244425) basıldı 12:11:51 gecikme_s=111.2
+🔴 UYARI batch=254 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (928315/1249934) basıldı 12:11:51 gecikme_s=81.2
+12:11:55 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5001 milliseconds
+🔴 UYARI batch=255 pencere 12:06:00–12:11:00 5xx oranı 0.688 > 0.18 (855130/1243378) basıldı 12:11:55 gecikme_s=55.2
+🔴 UYARI batch=255 pencere 12:06:30–12:11:30 5xx oranı 0.610 > 0.18 (754244/1236435) basıldı 12:11:55 gecikme_s=25.2
+🔴 UYARI batch=255 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (995614/1244441) basıldı 12:11:55 gecikme_s=115.2
+🔴 UYARI batch=255 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (928343/1250017) basıldı 12:11:55 gecikme_s=85.2
+🔴 UYARI batch=256 pencere 12:06:00–12:11:00 5xx oranı 0.688 > 0.18 (855179/1243551) basıldı 12:12:02 gecikme_s=62.6
+🔴 UYARI batch=256 pencere 12:06:30–12:11:30 5xx oranı 0.610 > 0.18 (754296/1236690) basıldı 12:12:02 gecikme_s=32.6
+🔴 UYARI batch=256 pencere 12:05:00–12:10:00 5xx oranı 0.800 > 0.18 (995616/1244446) basıldı 12:12:02 gecikme_s=122.6
+🔴 UYARI batch=256 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (928371/1250106) basıldı 12:12:02 gecikme_s=92.6
+🔴 UYARI batch=256 pencere 12:07:00–12:12:00 5xx oranı 0.533 > 0.18 (662744/1243153) basıldı 12:12:02 gecikme_s=2.6
+12:12:07 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7195 milliseconds
+12:12:08 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 8232 milliseconds
+12:12:10 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5662 milliseconds
+🔴 UYARI batch=257 pencere 12:06:00–12:11:00 5xx oranı 0.688 > 0.18 (855225/1243739) basıldı 12:12:07 gecikme_s=67.6
+🔴 UYARI batch=257 pencere 12:06:30–12:11:30 5xx oranı 0.610 > 0.18 (754346/1236970) basıldı 12:12:07 gecikme_s=37.6
+🔴 UYARI batch=257 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (928397/1250206) basıldı 12:12:07 gecikme_s=97.6
+🔴 UYARI batch=257 pencere 12:07:00–12:12:00 5xx oranı 0.533 > 0.18 (662811/1243911) basıldı 12:12:07 gecikme_s=7.6
+12:12:12 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5056 milliseconds
+🔴 UYARI batch=258 pencere 12:06:00–12:11:00 5xx oranı 0.688 > 0.18 (855244/1243849) basıldı 12:12:12 gecikme_s=72.4
+🔴 UYARI batch=258 pencere 12:06:30–12:11:30 5xx oranı 0.610 > 0.18 (754367/1237142) basıldı 12:12:12 gecikme_s=42.4
+🔴 UYARI batch=258 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (928405/1250247) basıldı 12:12:12 gecikme_s=102.4
+🔴 UYARI batch=258 pencere 12:07:00–12:12:00 5xx oranı 0.533 > 0.18 (662835/1244100) basıldı 12:12:12 gecikme_s=12.4
+🔴 UYARI batch=259 pencere 12:06:00–12:11:00 5xx oranı 0.688 > 0.18 (855267/1243919) basıldı 12:12:15 gecikme_s=75.2
+🔴 UYARI batch=259 pencere 12:06:30–12:11:30 5xx oranı 0.610 > 0.18 (754391/1237264) basıldı 12:12:15 gecikme_s=45.2
+🔴 UYARI batch=259 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (928415/1250270) basıldı 12:12:15 gecikme_s=105.2
+🔴 UYARI batch=259 pencere 12:07:00–12:12:00 5xx oranı 0.533 > 0.18 (662862/1244256) basıldı 12:12:15 gecikme_s=15.2
+🔴 UYARI batch=260 pencere 12:06:00–12:11:00 5xx oranı 0.688 > 0.18 (855291/1244028) basıldı 12:12:20 gecikme_s=80.3
+🔴 UYARI batch=260 pencere 12:06:30–12:11:30 5xx oranı 0.610 > 0.18 (754415/1237452) basıldı 12:12:20 gecikme_s=50.3
+🔴 UYARI batch=260 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (928422/1250310) basıldı 12:12:20 gecikme_s=110.3
+🔴 UYARI batch=260 pencere 12:07:00–12:12:00 5xx oranı 0.533 > 0.18 (662887/1244490) basıldı 12:12:20 gecikme_s=20.3
+🔴 UYARI batch=261 pencere 12:06:00–12:11:00 5xx oranı 0.687 > 0.18 (855312/1244120) basıldı 12:12:27 gecikme_s=87.4
+🔴 UYARI batch=261 pencere 12:06:30–12:11:30 5xx oranı 0.610 > 0.18 (754440/1237624) basıldı 12:12:27 gecikme_s=57.4
+🔴 UYARI batch=261 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (928424/1250325) basıldı 12:12:27 gecikme_s=117.4
+🔴 UYARI batch=261 pencere 12:07:00–12:12:00 5xx oranı 0.533 > 0.18 (662914/1244720) basıldı 12:12:27 gecikme_s=27.4
+🔴 UYARI batch=262 pencere 12:06:00–12:11:00 5xx oranı 0.687 > 0.18 (855336/1244200) basıldı 12:12:30 gecikme_s=90.4
+🔴 UYARI batch=262 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572098/1253238) basıldı 12:12:30 gecikme_s=0.4
+🔴 UYARI batch=262 pencere 12:06:30–12:11:30 5xx oranı 0.610 > 0.18 (754465/1237787) basıldı 12:12:30 gecikme_s=60.4
+🔴 UYARI batch=262 pencere 12:05:30–12:10:30 5xx oranı 0.743 > 0.18 (928426/1250332) basıldı 12:12:30 gecikme_s=120.4
+🔴 UYARI batch=262 pencere 12:07:00–12:12:00 5xx oranı 0.533 > 0.18 (662941/1244956) basıldı 12:12:30 gecikme_s=30.4
+🔴 UYARI batch=263 pencere 12:06:00–12:11:00 5xx oranı 0.687 > 0.18 (855346/1244239) basıldı 12:12:36 gecikme_s=96.4
+🔴 UYARI batch=263 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572111/1253394) basıldı 12:12:36 gecikme_s=6.4
+🔴 UYARI batch=263 pencere 12:06:30–12:11:30 5xx oranı 0.609 > 0.18 (754477/1237882) basıldı 12:12:36 gecikme_s=66.4
+🔴 UYARI batch=263 pencere 12:07:00–12:12:00 5xx oranı 0.532 > 0.18 (662954/1245109) basıldı 12:12:36 gecikme_s=36.4
+12:12:40 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 10863 milliseconds
+12:12:40 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5859 milliseconds
+🔴 UYARI batch=264 pencere 12:06:00–12:11:00 5xx oranı 0.687 > 0.18 (855361/1244288) basıldı 12:12:41 gecikme_s=101.4
+🔴 UYARI batch=264 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572131/1253600) basıldı 12:12:41 gecikme_s=11.4
+🔴 UYARI batch=264 pencere 12:06:30–12:11:30 5xx oranı 0.609 > 0.18 (754492/1238000) basıldı 12:12:41 gecikme_s=71.4
+🔴 UYARI batch=264 pencere 12:07:00–12:12:00 5xx oranı 0.532 > 0.18 (662973/1245296) basıldı 12:12:41 gecikme_s=41.4
+12:12:47 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6519 milliseconds
+🔴 UYARI batch=265 pencere 12:06:00–12:11:00 5xx oranı 0.687 > 0.18 (855371/1244339) basıldı 12:12:47 gecikme_s=107.6
+🔴 UYARI batch=265 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572148/1253853) basıldı 12:12:47 gecikme_s=17.6
+🔴 UYARI batch=265 pencere 12:06:30–12:11:30 5xx oranı 0.609 > 0.18 (754506/1238137) basıldı 12:12:47 gecikme_s=77.6
+🔴 UYARI batch=265 pencere 12:07:00–12:12:00 5xx oranı 0.532 > 0.18 (662988/1245515) basıldı 12:12:47 gecikme_s=47.6
+🔴 UYARI batch=266 pencere 12:06:00–12:11:00 5xx oranı 0.687 > 0.18 (855376/1244365) basıldı 12:12:51 gecikme_s=111.4
+🔴 UYARI batch=266 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572162/1254058) basıldı 12:12:51 gecikme_s=21.4
+🔴 UYARI batch=266 pencere 12:06:30–12:11:30 5xx oranı 0.609 > 0.18 (754516/1238241) basıldı 12:12:51 gecikme_s=81.4
+🔴 UYARI batch=266 pencere 12:07:00–12:12:00 5xx oranı 0.532 > 0.18 (662999/1245674) basıldı 12:12:51 gecikme_s=51.4
+🔴 UYARI batch=267 pencere 12:06:00–12:11:00 5xx oranı 0.687 > 0.18 (855379/1244382) basıldı 12:12:56 gecikme_s=116.2
+🔴 UYARI batch=267 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572172/1254239) basıldı 12:12:56 gecikme_s=26.2
+🔴 UYARI batch=267 pencere 12:06:30–12:11:30 5xx oranı 0.609 > 0.18 (754522/1238315) basıldı 12:12:56 gecikme_s=86.2
+🔴 UYARI batch=267 pencere 12:07:00–12:12:00 5xx oranı 0.532 > 0.18 (663006/1245805) basıldı 12:12:56 gecikme_s=56.2
+🔴 UYARI batch=268 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480465/1253312) basıldı 12:13:03 gecikme_s=3.7
+🔴 UYARI batch=268 pencere 12:06:00–12:11:00 5xx oranı 0.687 > 0.18 (855379/1244388) basıldı 12:13:03 gecikme_s=123.7
+🔴 UYARI batch=268 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572181/1254483) basıldı 12:13:03 gecikme_s=33.7
+🔴 UYARI batch=268 pencere 12:06:30–12:11:30 5xx oranı 0.609 > 0.18 (754525/1238407) basıldı 12:13:03 gecikme_s=93.7
+🔴 UYARI batch=268 pencere 12:07:00–12:12:00 5xx oranı 0.532 > 0.18 (663012/1245978) basıldı 12:13:03 gecikme_s=63.7
+12:13:07 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7819 milliseconds
+12:13:09 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 9007 milliseconds
+🔴 UYARI batch=269 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480477/1253607) basıldı 12:13:08 gecikme_s=8.2
+🔴 UYARI batch=269 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572193/1254762) basıldı 12:13:08 gecikme_s=38.2
+🔴 UYARI batch=269 pencere 12:06:30–12:11:30 5xx oranı 0.609 > 0.18 (754527/1238499) basıldı 12:13:08 gecikme_s=98.2
+🔴 UYARI batch=269 pencere 12:07:00–12:12:00 5xx oranı 0.532 > 0.18 (663020/1246179) basıldı 12:13:08 gecikme_s=68.2
+🔴 UYARI batch=270 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480484/1253782) basıldı 12:13:12 gecikme_s=12.2
+🔴 UYARI batch=270 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572200/1254919) basıldı 12:13:12 gecikme_s=42.2
+🔴 UYARI batch=270 pencere 12:06:30–12:11:30 5xx oranı 0.609 > 0.18 (754529/1238533) basıldı 12:13:12 gecikme_s=102.2
+🔴 UYARI batch=270 pencere 12:07:00–12:12:00 5xx oranı 0.532 > 0.18 (663023/1246267) basıldı 12:13:12 gecikme_s=72.2
+🔴 UYARI batch=271 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480489/1253905) basıldı 12:13:15 gecikme_s=15.1
+🔴 UYARI batch=271 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572204/1255024) basıldı 12:13:15 gecikme_s=45.1
+🔴 UYARI batch=271 pencere 12:06:30–12:11:30 5xx oranı 0.609 > 0.18 (754529/1238552) basıldı 12:13:15 gecikme_s=105.1
+🔴 UYARI batch=271 pencere 12:07:00–12:12:00 5xx oranı 0.532 > 0.18 (663025/1246324) basıldı 12:13:15 gecikme_s=75.1
+🔴 UYARI batch=272 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480504/1254134) basıldı 12:13:21 gecikme_s=21.3
+🔴 UYARI batch=272 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572216/1255200) basıldı 12:13:21 gecikme_s=51.3
+🔴 UYARI batch=272 pencere 12:06:30–12:11:30 5xx oranı 0.609 > 0.18 (754534/1238585) basıldı 12:13:21 gecikme_s=111.3
+🔴 UYARI batch=272 pencere 12:07:00–12:12:00 5xx oranı 0.532 > 0.18 (663033/1246425) basıldı 12:13:21 gecikme_s=81.3
+12:13:26 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6828 milliseconds
+🔴 UYARI batch=273 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480524/1254424) basıldı 12:13:27 gecikme_s=27.0
+🔴 UYARI batch=273 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572229/1255417) basıldı 12:13:27 gecikme_s=57.0
+🔴 UYARI batch=273 pencere 12:06:30–12:11:30 5xx oranı 0.609 > 0.18 (754534/1238608) basıldı 12:13:27 gecikme_s=117.0
+🔴 UYARI batch=273 pencere 12:07:00–12:12:00 5xx oranı 0.532 > 0.18 (663039/1246552) basıldı 12:13:27 gecikme_s=87.0
+12:13:35 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5894 milliseconds
+🔴 UYARI batch=274 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480529/1254542) basıldı 12:13:32 gecikme_s=32.6
+🔴 UYARI batch=274 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572233/1255496) basıldı 12:13:32 gecikme_s=62.6
+🔴 UYARI batch=274 pencere 12:06:30–12:11:30 5xx oranı 0.609 > 0.18 (754534/1238610) basıldı 12:13:32 gecikme_s=122.6
+🔴 UYARI batch=274 pencere 12:08:30–12:13:30 5xx oranı 0.305 > 0.18 (379933/1247486) basıldı 12:13:32 gecikme_s=2.6
+🔴 UYARI batch=274 pencere 12:07:00–12:12:00 5xx oranı 0.532 > 0.18 (663042/1246591) basıldı 12:13:32 gecikme_s=92.6
+12:13:36 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6939 milliseconds
+12:13:42 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6553 milliseconds
+🔴 UYARI batch=275 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480540/1254776) basıldı 12:13:38 gecikme_s=38.2
+🔴 UYARI batch=275 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572239/1255647) basıldı 12:13:38 gecikme_s=68.2
+🔴 UYARI batch=275 pencere 12:08:30–12:13:30 5xx oranı 0.305 > 0.18 (379945/1247727) basıldı 12:13:38 gecikme_s=8.2
+🔴 UYARI batch=275 pencere 12:07:00–12:12:00 5xx oranı 0.532 > 0.18 (663045/1246659) basıldı 12:13:38 gecikme_s=98.2
+12:13:44 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7815 milliseconds
+🔴 UYARI batch=276 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480554/1255061) basıldı 12:13:44 gecikme_s=45.0
+🔴 UYARI batch=276 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572246/1255835) basıldı 12:13:44 gecikme_s=75.0
+🔴 UYARI batch=276 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (379961/1248049) basıldı 12:13:44 gecikme_s=15.0
+🔴 UYARI batch=276 pencere 12:07:00–12:12:00 5xx oranı 0.532 > 0.18 (663049/1246732) basıldı 12:13:44 gecikme_s=105.0
+🔴 UYARI batch=277 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480558/1255192) basıldı 12:13:48 gecikme_s=49.0
+🔴 UYARI batch=277 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572249/1255913) basıldı 12:13:48 gecikme_s=79.0
+🔴 UYARI batch=277 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (379965/1248213) basıldı 12:13:48 gecikme_s=19.0
+🔴 UYARI batch=277 pencere 12:07:00–12:12:00 5xx oranı 0.532 > 0.18 (663051/1246757) basıldı 12:13:48 gecikme_s=109.0
+🔴 UYARI batch=278 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480559/1255232) basıldı 12:13:51 gecikme_s=51.2
+🔴 UYARI batch=278 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572249/1255941) basıldı 12:13:51 gecikme_s=81.2
+🔴 UYARI batch=278 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (379967/1248271) basıldı 12:13:51 gecikme_s=21.2
+🔴 UYARI batch=278 pencere 12:07:00–12:12:00 5xx oranı 0.532 > 0.18 (663051/1246760) basıldı 12:13:51 gecikme_s=111.2
+🔴 UYARI batch=279 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480564/1255397) basıldı 12:13:55 gecikme_s=55.7
+🔴 UYARI batch=279 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572253/1256024) basıldı 12:13:55 gecikme_s=85.7
+🔴 UYARI batch=279 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (379974/1248503) basıldı 12:13:55 gecikme_s=25.7
+🔴 UYARI batch=279 pencere 12:07:00–12:12:00 5xx oranı 0.532 > 0.18 (663052/1246773) basıldı 12:13:55 gecikme_s=115.7
+🔴 UYARI batch=280 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480564/1255526) basıldı 12:14:01 gecikme_s=61.2
+🔴 UYARI batch=280 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288525/1248756) basıldı 12:14:01 gecikme_s=1.2
+🔴 UYARI batch=280 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572253/1256100) basıldı 12:14:01 gecikme_s=91.2
+12:14:07 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7130 milliseconds
+🔴 UYARI batch=280 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (379975/1248690) basıldı 12:14:01 gecikme_s=31.2
+🔴 UYARI batch=280 pencere 12:07:00–12:12:00 5xx oranı 0.532 > 0.18 (663052/1246779) basıldı 12:14:01 gecikme_s=121.2
+12:14:07 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7827 milliseconds
+🔴 UYARI batch=281 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480570/1255718) basıldı 12:14:07 gecikme_s=67.9
+🔴 UYARI batch=281 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288547/1249428) basıldı 12:14:07 gecikme_s=7.9
+🔴 UYARI batch=281 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572257/1256198) basıldı 12:14:07 gecikme_s=97.9
+🔴 UYARI batch=281 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (379985/1248986) basıldı 12:14:07 gecikme_s=37.9
+🔴 UYARI batch=282 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480573/1255826) basıldı 12:14:11 gecikme_s=71.5
+🔴 UYARI batch=282 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288551/1249603) basıldı 12:14:11 gecikme_s=11.5
+🔴 UYARI batch=282 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572258/1256244) basıldı 12:14:11 gecikme_s=101.5
+🔴 UYARI batch=282 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (379989/1249141) basıldı 12:14:11 gecikme_s=41.5
+🔴 UYARI batch=283 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480574/1255929) basıldı 12:14:15 gecikme_s=75.8
+🔴 UYARI batch=283 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288555/1249799) basıldı 12:14:15 gecikme_s=15.8
+🔴 UYARI batch=283 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572258/1256283) basıldı 12:14:15 gecikme_s=105.8
+🔴 UYARI batch=283 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (379993/1249309) basıldı 12:14:15 gecikme_s=45.8
+🔴 UYARI batch=284 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480579/1256036) basıldı 12:14:21 gecikme_s=81.3
+🔴 UYARI batch=284 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288570/1250006) basıldı 12:14:21 gecikme_s=21.3
+🔴 UYARI batch=284 pencere 12:07:30–12:12:30 5xx oranı 0.456 > 0.18 (572258/1256315) basıldı 12:14:21 gecikme_s=111.3
+🔴 UYARI batch=284 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (380004/1249486) basıldı 12:14:21 gecikme_s=51.3
+🔴 UYARI batch=285 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480583/1256137) basıldı 12:14:26 gecikme_s=86.3
+🔴 UYARI batch=285 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288581/1250236) basıldı 12:14:26 gecikme_s=26.3
+🔴 UYARI batch=285 pencere 12:07:30–12:12:30 5xx oranı 0.455 > 0.18 (572260/1256336) basıldı 12:14:26 gecikme_s=116.3
+🔴 UYARI batch=285 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (380013/1249668) basıldı 12:14:26 gecikme_s=56.3
+12:14:36 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6181 milliseconds
+12:14:36 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6786 milliseconds
+🔴 UYARI batch=286 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480588/1256221) basıldı 12:14:33 gecikme_s=93.7
+🔴 UYARI batch=286 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288591/1250485) basıldı 12:14:33 gecikme_s=33.7
+🔴 UYARI batch=286 pencere 12:07:30–12:12:30 5xx oranı 0.455 > 0.18 (572260/1256343) basıldı 12:14:33 gecikme_s=123.7
+🔴 UYARI batch=286 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (380021/1249832) basıldı 12:14:33 gecikme_s=63.7
+12:14:39 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 9626 milliseconds
+🔴 UYARI batch=287 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480595/1256332) basıldı 12:14:39 gecikme_s=100.0
+🔴 UYARI batch=287 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288602/1250829) basıldı 12:14:39 gecikme_s=40.0
+🔴 UYARI batch=287 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (380030/1250051) basıldı 12:14:39 gecikme_s=70.0
+12:14:44 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5255 milliseconds
+🔴 UYARI batch=288 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480597/1256388) basıldı 12:14:45 gecikme_s=105.0
+🔴 UYARI batch=288 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288615/1251058) basıldı 12:14:45 gecikme_s=45.0
+🔴 UYARI batch=288 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (380035/1250199) basıldı 12:14:45 gecikme_s=75.0
+12:14:50 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5191 milliseconds
+🔴 UYARI batch=289 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480597/1256429) basıldı 12:14:50 gecikme_s=110.3
+🔴 UYARI batch=289 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288621/1251250) basıldı 12:14:50 gecikme_s=50.3
+🔴 UYARI batch=289 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (380037/1250301) basıldı 12:14:50 gecikme_s=80.3
+12:14:56 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6242 milliseconds
+🔴 UYARI batch=290 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480597/1256446) basıldı 12:14:56 gecikme_s=116.5
+🔴 UYARI batch=290 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288630/1251468) basıldı 12:14:56 gecikme_s=56.5
+🔴 UYARI batch=290 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (380040/1250426) basıldı 12:14:56 gecikme_s=86.5
+🔴 UYARI batch=291 pencere 12:08:00–12:13:00 5xx oranı 0.383 > 0.18 (480597/1256450) basıldı 12:15:00 gecikme_s=120.2
+🔴 UYARI batch=291 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288637/1251594) basıldı 12:15:00 gecikme_s=60.2
+🔴 UYARI batch=291 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (380042/1250493) basıldı 12:15:00 gecikme_s=90.2
+🔴 UYARI batch=292 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288642/1251698) basıldı 12:15:05 gecikme_s=65.8
+🔴 UYARI batch=292 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (380044/1250545) basıldı 12:15:05 gecikme_s=95.8
+12:15:09 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 9138 milliseconds
+🔴 UYARI batch=293 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288647/1251814) basıldı 12:15:10 gecikme_s=70.3
+🔴 UYARI batch=293 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (380047/1250591) basıldı 12:15:10 gecikme_s=100.3
+🔴 UYARI batch=294 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288651/1251927) basıldı 12:15:16 gecikme_s=76.7
+🔴 UYARI batch=294 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (380047/1250633) basıldı 12:15:16 gecikme_s=106.7
+12:15:20 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5615 milliseconds
+🔴 UYARI batch=295 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288658/1252052) basıldı 12:15:20 gecikme_s=80.9
+🔴 UYARI batch=295 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (380051/1250673) basıldı 12:15:20 gecikme_s=110.9
+🔴 UYARI batch=296 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288662/1252125) basıldı 12:15:25 gecikme_s=85.2
+🔴 UYARI batch=296 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (380051/1250689) basıldı 12:15:25 gecikme_s=115.2
+🔴 UYARI batch=297 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288668/1252208) basıldı 12:15:32 gecikme_s=92.6
+🔴 UYARI batch=297 pencere 12:08:30–12:13:30 5xx oranı 0.304 > 0.18 (380053/1250696) basıldı 12:15:32 gecikme_s=122.6
+12:15:36 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6566 milliseconds
+12:15:36 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6650 milliseconds
+12:15:40 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 10487 milliseconds
+🔴 UYARI batch=298 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288674/1252285) basıldı 12:15:37 gecikme_s=97.0
+12:15:45 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5056 milliseconds
+🔴 UYARI batch=299 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288678/1252331) basıldı 12:15:44 gecikme_s=104.7
+12:15:48 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6829 milliseconds
+🔴 UYARI batch=300 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288680/1252380) basıldı 12:15:48 gecikme_s=108.5
+🔴 UYARI batch=301 pencere 12:09:00–12:14:00 5xx oranı 0.231 > 0.18 (288680/1252387) basıldı 12:15:50 gecikme_s=110.8
+🔴 UYARI batch=302 pencere 12:09:00–12:14:00 5xx oranı 0.230 > 0.18 (288680/1252409) basıldı 12:15:55 gecikme_s=115.4
+🔴 UYARI batch=303 pencere 12:09:00–12:14:00 5xx oranı 0.230 > 0.18 (288680/1252417) basıldı 12:16:01 gecikme_s=121.4
+12:16:05 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5183 milliseconds
+12:16:05 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5653 milliseconds
+12:16:08 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 8777 milliseconds
+12:16:10 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5394 milliseconds
+12:16:13 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5177 milliseconds
+12:16:35 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5806 milliseconds
+12:16:40 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5283 milliseconds
+12:16:42 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6560 milliseconds
+12:16:44 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 14950 milliseconds
+12:16:48 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5874 milliseconds
+12:16:50 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5521 milliseconds
+12:16:53 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5638 milliseconds
+12:17:02 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5337 milliseconds
+12:17:20 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5276 milliseconds
+12:17:25 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5695 milliseconds
+12:17:32 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6704 milliseconds
+12:17:56 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6386 milliseconds
+12:18:11 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6452 milliseconds
+12:18:11 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6500 milliseconds
+12:18:30 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5351 milliseconds
+12:18:35 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5033 milliseconds
+12:18:41 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6453 milliseconds
+12:18:52 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5708 milliseconds
+12:19:00 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5332 milliseconds
+12:19:11 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6546 milliseconds
+12:19:26 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6398 milliseconds
+12:19:51 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6325 milliseconds
+12:19:57 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5726 milliseconds
+12:20:05 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5725 milliseconds
+12:20:07 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5445 milliseconds
+12:20:17 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5601 milliseconds
+12:20:23 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5668 milliseconds
+12:20:28 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5745 milliseconds
+12:20:48 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5409 milliseconds
+12:21:03 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5585 milliseconds
+12:21:10 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5451 milliseconds
+12:21:12 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5400 milliseconds
+12:21:22 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5492 milliseconds
+12:21:36 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5553 milliseconds
+12:21:36 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6603 milliseconds
+12:21:56 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6434 milliseconds
+12:22:12 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 7490 milliseconds
+12:22:22 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5401 milliseconds
+12:22:50 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5989 milliseconds
+12:22:56 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5843 milliseconds
+12:23:07 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5687 milliseconds
+12:23:17 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5511 milliseconds
+12:23:41 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 6469 milliseconds
+12:23:47 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5701 milliseconds
+12:23:52 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5616 milliseconds
+12:23:58 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5635 milliseconds
+12:24:10 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5640 milliseconds
+12:24:25 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5395 milliseconds
+12:24:38 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 8547 milliseconds
+12:24:40 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5936 milliseconds
+12:24:46 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5173 milliseconds
+12:24:48 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5253 milliseconds

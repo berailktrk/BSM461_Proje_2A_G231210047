@@ -1,0 +1,80 @@
+# Tuzlanmış iki aşamalı toplama (ip_takma + tuz → ip_takma)
+
+== Physical Plan ==
+AdaptiveSparkPlan (12)
++- HashAggregate (11)
+   +- Exchange (10)
+      +- HashAggregate (9)
+         +- HashAggregate (8)
+            +- Exchange (7)
+               +- HashAggregate (6)
+                  +- Project (5)
+                     +- InMemoryTableScan (1)
+                           +- InMemoryRelation (2)
+                                 +- * ColumnarToRow (4)
+                                    +- Scan parquet  (3)
+
+
+(1) InMemoryTableScan
+Output [2]: [ip_takma#57, sure_ms#52]
+Arguments: [ip_takma#57, sure_ms#52]
+
+(2) InMemoryRelation
+Arguments: [yontem#48, yol#49, durum#50, bayt#51L, sure_ms#52, ajan#53, zaman#54, ulke#55, kurum_turu#56, ip_takma#57, saat_tr#58, yol_sablon#59, ajan_bot#60, tarih#61], CachedRDDBuilder(org.apache.spark.sql.execution.columnar.DefaultCachedBatchSerializer@6ddec5d3,StorageLevel(disk, memory, deserialized, 1 replicas),*(1) ColumnarToRow
++- FileScan parquet [yontem#48,yol#49,durum#50,bayt#51L,sure_ms#52,ajan#53,zaman#54,ulke#55,kurum_turu#56,ip_takma#57,saat_tr#58,yol_sablon#59,ajan_bot#60,tarih#61] Batched: true, DataFilters: [], Format: Parquet, Location: PreparedDeltaFileIndex(1 paths)[s3a://tablolar/log], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<yontem:string,yol:string,durum:int,bayt:bigint,sure_ms:double,ajan:string,zaman:timestamp,...
+,None)
+
+(3) Scan parquet 
+Output [14]: [yontem#48, yol#49, durum#50, bayt#51L, sure_ms#52, ajan#53, zaman#54, ulke#55, kurum_turu#56, ip_takma#57, saat_tr#58, yol_sablon#59, ajan_bot#60, tarih#61]
+Batched: true
+Location: PreparedDeltaFileIndex [s3a://tablolar/log]
+ReadSchema: struct<yontem:string,yol:string,durum:int,bayt:bigint,sure_ms:double,ajan:string,zaman:timestamp,ulke:string,kurum_turu:string,ip_takma:string,saat_tr:int,yol_sablon:string,ajan_bot:boolean>
+
+(4) ColumnarToRow [codegen id : 1]
+Input [14]: [yontem#48, yol#49, durum#50, bayt#51L, sure_ms#52, ajan#53, zaman#54, ulke#55, kurum_turu#56, ip_takma#57, saat_tr#58, yol_sablon#59, ajan_bot#60, tarih#61]
+
+(5) Project
+Output [3]: [sure_ms#52, ip_takma#57, cast((rand(461) * 8.0) as int) AS tuz#7253]
+Input [2]: [ip_takma#57, sure_ms#52]
+
+(6) HashAggregate
+Input [3]: [sure_ms#52, ip_takma#57, tuz#7253]
+Keys [2]: [ip_takma#57, tuz#7253]
+Functions [3]: [partial_count(1), partial_sum(sure_ms#52), partial_count(sure_ms#52)]
+Aggregate Attributes [3]: [count#8290L, sum#8291, count#8292L]
+Results [5]: [ip_takma#57, tuz#7253, count#8293L, sum#8294, count#8295L]
+
+(7) Exchange
+Input [5]: [ip_takma#57, tuz#7253, count#8293L, sum#8294, count#8295L]
+Arguments: hashpartitioning(ip_takma#57, tuz#7253, 8), ENSURE_REQUIREMENTS, [plan_id=1632]
+
+(8) HashAggregate
+Input [5]: [ip_takma#57, tuz#7253, count#8293L, sum#8294, count#8295L]
+Keys [2]: [ip_takma#57, tuz#7253]
+Functions [3]: [count(1), sum(sure_ms#52), count(sure_ms#52)]
+Aggregate Attributes [3]: [count(1)#8050L, sum(sure_ms#52)#8052, count(sure_ms#52)#8054L]
+Results [4]: [ip_takma#57, count(1)#8050L AS i#8051L, sum(sure_ms#52)#8052 AS s#8053, count(sure_ms#52)#8054L AS c#8055L]
+
+(9) HashAggregate
+Input [4]: [ip_takma#57, i#8051L, s#8053, c#8055L]
+Keys [1]: [ip_takma#57]
+Functions [3]: [partial_sum(i#8051L), partial_sum(s#8053), partial_sum(c#8055L)]
+Aggregate Attributes [3]: [sum#8284L, sum#8285, sum#8286L]
+Results [4]: [ip_takma#57, sum#8287L, sum#8288, sum#8289L]
+
+(10) Exchange
+Input [4]: [ip_takma#57, sum#8287L, sum#8288, sum#8289L]
+Arguments: hashpartitioning(ip_takma#57, 8), ENSURE_REQUIREMENTS, [plan_id=1636]
+
+(11) HashAggregate
+Input [4]: [ip_takma#57, sum#8287L, sum#8288, sum#8289L]
+Keys [1]: [ip_takma#57]
+Functions [3]: [sum(i#8051L), sum(s#8053), sum(c#8055L)]
+Aggregate Attributes [3]: [sum(i#8051L)#8066L, sum(s#8053)#8068, sum(c#8055L)#8069L]
+Results [3]: [ip_takma#57, sum(i#8051L)#8066L AS istek#8067L, (sum(s#8053)#8068 / cast(sum(c#8055L)#8069L as double)) AS ort#8070]
+
+(12) AdaptiveSparkPlan
+Output [3]: [ip_takma#57, istek#8067L, ort#8070]
+Arguments: isFinalPlan=false
+
+

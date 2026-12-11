@@ -1,0 +1,60 @@
+# T2: 5xx veren istekleri yola göre say, çoktan aza sırala
+
+== Physical Plan ==
+AdaptiveSparkPlan (9)
++- Sort (8)
+   +- Exchange (7)
+      +- HashAggregate (6)
+         +- Exchange (5)
+            +- HashAggregate (4)
+               +- Project (3)
+                  +- Filter (2)
+                     +- Scan parquet  (1)
+
+
+(1) Scan parquet 
+Output [3]: [durum#50, yol_sablon#59, tarih#61]
+Batched: true
+Location: PreparedDeltaFileIndex [s3a://tablolar/log]
+PushedFilters: [IsNotNull(durum), GreaterThanOrEqual(durum,500)]
+ReadSchema: struct<durum:int,yol_sablon:string>
+
+(2) Filter
+Input [3]: [durum#50, yol_sablon#59, tarih#61]
+Condition : (isnotnull(durum#50) AND (durum#50 >= 500))
+
+(3) Project
+Output [1]: [yol_sablon#59]
+Input [3]: [durum#50, yol_sablon#59, tarih#61]
+
+(4) HashAggregate
+Input [1]: [yol_sablon#59]
+Keys [1]: [yol_sablon#59]
+Functions [1]: [partial_count(1)]
+Aggregate Attributes [1]: [count#1383L]
+Results [2]: [yol_sablon#59, count#1384L]
+
+(5) Exchange
+Input [2]: [yol_sablon#59, count#1384L]
+Arguments: hashpartitioning(yol_sablon#59, 8), ENSURE_REQUIREMENTS, [plan_id=345]
+
+(6) HashAggregate
+Input [2]: [yol_sablon#59, count#1384L]
+Keys [1]: [yol_sablon#59]
+Functions [1]: [count(1)]
+Aggregate Attributes [1]: [count(1)#1219L]
+Results [2]: [yol_sablon#59, count(1)#1219L AS count#1220L]
+
+(7) Exchange
+Input [2]: [yol_sablon#59, count#1220L]
+Arguments: rangepartitioning(count#1220L DESC NULLS LAST, 8), ENSURE_REQUIREMENTS, [plan_id=348]
+
+(8) Sort
+Input [2]: [yol_sablon#59, count#1220L]
+Arguments: [count#1220L DESC NULLS LAST], true, 0
+
+(9) AdaptiveSparkPlan
+Output [2]: [yol_sablon#59, count#1220L]
+Arguments: isFinalPlan=false
+
+
