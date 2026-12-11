@@ -127,4 +127,4 @@ Bütün sayılar [`kanit/olcumler.csv`](kanit/olcumler.csv)'den. Makine: Docker 
 IP adresi kişisel veri sayılabilir (KVKK). Toplu hatta `ip` → tuzlu SHA-256'nın ilk 16 karakteri (`ip_takma`);
 tuz `.gizli/ip_tuz` dosyasında, ilk çalıştırmada üretilir ve depoya girmez (`.gitignore`). Akış hattında ES'e
 IP yerine yalnızca /24 ağ öneki (`ip_ag`, ör. `10.70.235.0/24`) yazılır; önek de bir kuruma/haneye
-bağlanabileceği için kalan risk raporun 10. bölümünde tartışılır.
+bağlanabileceği için kalan risk raporun 10. bölümünde   tartışılır.
